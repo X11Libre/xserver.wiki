@@ -1,5 +1,3 @@
-# Are we XLibre yet?
-
 This page lists distributions supporting XLibre so that you can make an informed choice. 
 
 ## Yes
