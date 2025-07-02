@@ -15,8 +15,14 @@ Those that are working with several drivers shall have separate entries.
 
 ## NVidia
 
-| Model | Driver | Remarks |
-|-|-|-|
+| Model | Kernel Driver | X Driver | Remarks |
+|-|-|-|-|
+| RTX 40 series | NVidia Open Kernel Module | NVidia | |
+| | | modesetting | no acceleration (glamor) |
+| | NVidia Proprietary | NVidia | |
+| | | modesetting | no acceleration (glamor) |
+| | nouveau | modesetting | no acceleration (glamor) |
+
 
 ## Misc older onboard chips
 
