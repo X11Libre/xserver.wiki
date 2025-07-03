@@ -5,7 +5,7 @@ This page lists distributions supporting XLibre so that you can make an informed
 | Distribution | XLibre Support | Links |
 |-|-|-|
 |Arch Linux (AUR)|:white_check_mark: Available|https://aur.archlinux.org/packages/xlibre-server-common|
-|Artix Linux|:white_check_mark: Supportive|https://artixlinux.org/download.php#testing (including Live ISOs)|
+|Artix Linux|:white_check_mark: Supportive|https://wiki.artixlinux.org/Site/XlibreOnArtix|
 |Devuan|:white_check_mark: Supportive|https://x.com/DevuanOrg/status/1935307141511794726|
 |Gentoo|:white_check_mark: Available|https://github.com/X11Libre/ports-gentoo|
 |macOS|:white_check_mark: Builds (XQuartz)|https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc|
