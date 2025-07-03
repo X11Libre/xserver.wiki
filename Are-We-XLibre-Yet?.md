@@ -19,7 +19,6 @@ This page lists distributions supporting XLibre so that you can make an informed
 |-|-|-|
 |Alpine Linux|:exclamation: Not supportive|https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092 (but developing another [X server](https://github.com/kaniini/wayback))|
 |Chimera Linux|:exclamation: Not supportive|https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF|
-|Debian|:exclamation: Not supportive|The project does not like nazis|
 |Fedora|:exclamation: Not supportive|[Discussion](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330), [X11 removal](https://pagure.io/fesco/issue/3408)
 |Kubuntu|:exclamation: Removed X11|https://www.theregister.com/2025/06/24/mixed_news_for_x11/|
 |MidnightBSD|:exclamation: "not gonna do it"|https://x.com/midnightbsd/status/1939122911303909876|
@@ -33,6 +32,7 @@ This page lists distributions supporting XLibre so that you can make an informed
 |-|-|-|
 |FreeBSD|:question: Unclear|https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/ Porting in progress: https://github.com/b-aaz/xlibre-ports|
 |helloSystem|:question: Unclear|https://github.com/helloSystem/iso/issues/575|
+|Debian|:question: Unclear|Despite uncited edits by users not verified as represntatives of the Debian project there has been no official statement on the matter. Discussion on Debian forums indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14 https://forums.debian.net/viewtopic.php?t=162963|
 |Linux Mint|:question: Unclear|https://forums.linuxmint.com/viewtopic.php?t=448452 ("Let us wait and see how things will evolve")|
 |MX Linux|:question: Unclear|https://forum.mxlinux.org/viewtopic.php?p=823169#p823169 ("Topic Locked - out of control")|
 |OpenBSD|:question: Unclear|They have their own fork called [Xenocara](https://en.wikipedia.org/wiki/Xenocara)|
