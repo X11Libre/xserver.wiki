@@ -13,13 +13,13 @@ Those that are working with several drivers shall have separate entries.
 |UHD Graphics 620|modesetting||
 ||intel||
 
-## NVidia
+## Nvidia
 
 | Model | Kernel Driver | X Driver | Remarks |
 |-|-|-|-|
-| RTX 40 series | NVidia Open Kernel Module | NVidia | |
+| RTX 40 series | Nvidia Open Kernel Module | Nvidia | |
 | | | modesetting | no acceleration (glamor) |
-| | NVidia Proprietary | NVidia | |
+| | Nvidia Proprietary | Nvidia | |
 | | | modesetting | no acceleration (glamor) |
 | | nouveau | modesetting | no acceleration (glamor) |
 
