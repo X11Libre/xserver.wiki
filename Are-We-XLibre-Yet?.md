@@ -35,7 +35,7 @@ This page lists distributions supporting XLibre so that you can make an informed
 |Debian|:question: Unclear|Despite uncited edits by users not verified as representatives of the Debian project there has been no official statement on the matter. Discussion on Debian forums indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14 https://forums.debian.net/viewtopic.php?t=162963|
 |Linux Mint|:question: Unclear|https://forums.linuxmint.com/viewtopic.php?t=448452 ("Let us wait and see how things will evolve")|
 |MX Linux|:question: Unclear|https://forum.mxlinux.org/viewtopic.php?p=823169#p823169 ("Topic Locked - out of control")|
-|OpenBSD|:question: Unclear|They have their own fork called [Xenocara](https://en.wikipedia.org/wiki/Xenocara)|
+|OpenBSD|:question: Unclear|They have their own build infrastructure called [Xenocara](https://en.wikipedia.org/wiki/Xenocara) that tracks X.Org. https://www.xenocara.org/.|
 |openSUSE|:question: Unclear|https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990 https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11|
 |...|:question: Unclear|...|
 
