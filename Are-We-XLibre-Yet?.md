@@ -37,6 +37,7 @@ This page lists distributions supporting XLibre so that you can make an informed
 |MX Linux|:question: Unclear|https://forum.mxlinux.org/viewtopic.php?p=823169#p823169 ("Topic Locked - out of control")|
 |OpenBSD|:question: Unclear|They have their own build infrastructure called [Xenocara](https://en.wikipedia.org/wiki/Xenocara) that tracks X.Org. https://www.xenocara.org/.|
 |openSUSE|:question: Unclear|https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990 https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11|
+|NixOS|:question: Unclear|Some discussions are available [here](https://github.com/nixos/nixpkgs/issues/419940), but it is not clear if the use of XLibre is possible within NixOS, and if it compatible, it would be preferable to have a guide for it.|
 |...|:question: Unclear|...|
 
 ## References
