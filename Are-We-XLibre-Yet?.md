@@ -20,7 +20,7 @@ This page lists distributions supporting XLibre so that you can make an informed
 |Alpine Linux|:exclamation: Not supportive|https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092 (but developing a [X11 compatibility layer](https://github.com/kaniini/wayback))|
 |Chimera Linux|:exclamation: Not supportive|https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF|
 |Fedora|:exclamation: Not supportive|[Discussion](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330), [X11 removal](https://pagure.io/fesco/issue/3408)
-|Kubuntu|:exclamation: Removed X11|https://www.theregister.com/2025/06/24/mixed_news_for_x11/|
+|Kubuntu|:exclamation: Removed X11 default session for new installs|https://www.neowin.net/news/end-of-an-era-kubuntu-is-removing-default-support-for-x11-in-new-installs/|
 |MidnightBSD|:exclamation: "not gonna do it"|https://x.com/midnightbsd/status/1939122911303909876|
 |Ubuntu|:exclamation: Removed X11 (had no choice since Gnome removed X11)|https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538|
 |Void Linux|:exclamation: Not supportive|https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994252667|
