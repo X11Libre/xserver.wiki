@@ -41,6 +41,19 @@ This page lists distributions supporting XLibre so that you can make an informed
 |Slackware|:question: Unclear|https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522|
 |...|:question: Unclear|...|
 
+### Legend
+
+<dl>
+<dt>:white_check_mark: Supportive</dt>
+<dd>The maintainers of the distribution created packages for XLibre themselves and maintain them.</dd>
+<dt>:white_check_mark: Available</dt>
+<dd>There is a third-party repository hosting and maintaining XLibre packages.</dd>
+<dt>:exclamation: Not supportive</dt>
+<dd>The maintainers of the distribution expressed concerns about packaging XLibre or do not want to add it.</dd>
+<dt>:question: Unclear</dt>
+<dd>There has been some discussion whether to create packages for XLibre but there is no decision yet.</dd>
+</dl>
+
 ## References
 
 * https://linuxiac.com/the-curious-case-of-xlibre-xserver/
