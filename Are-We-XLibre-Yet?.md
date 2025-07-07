@@ -1,6 +1,8 @@
-This page lists distributions supporting XLibre so that you can make an informed choice. 
+This page lists distributions and desktop environments supporting XLibre so that you can make an informed choice. 
 
-## First-party support
+## Distributions
+
+### First-party support
 
 The maintainers of the distribution created packages for XLibre themselves and maintain them.
 
@@ -13,7 +15,7 @@ The maintainers of the distribution created packages for XLibre themselves and m
 |Vipnix Linux|:white_check_mark: Supportive|https://github.com/vipnix/livecd https://vipnix.com.br/site/livecd-vipnix/|
 |...|:white_check_mark: Supportive|...|
 
-## Third-party support
+### Third-party support
 
 There is a third-party repository hosting and maintaining XLibre packages.
 
@@ -24,7 +26,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 |macOS|:white_check_mark:&nbsp;Builds (XQuartz)|https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc|
 |...|:white_check_mark: Available|...|
 
-## No support
+### No support
 
 The maintainers of the distribution expressed concerns about packaging XLibre or do not want to add it.
 
@@ -39,7 +41,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre or
 |Void Linux|:exclamation: Not supportive|https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994252667|
 |...|:exclamation: Not supportive|...|
 
-## Unclear
+### Unclear
 
 There has been some discussion whether to create packages for XLibre but there is no decision yet.
 
@@ -55,6 +57,23 @@ There has been some discussion whether to create packages for XLibre but there i
 |NixOS|:question: Unclear|Some discussions are available [here](https://github.com/nixos/nixpkgs/issues/419940), but it is not clear if the use of XLibre is possible within NixOS, and if it compatible, it would be preferable to have a guide for it.|
 |Slackware|:question: Unclear|https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522|
 |...|:question: Unclear|...|
+
+## Desktop environments
+
+This section lists X11 support, it does not have to be specifically for XLibre but for the X11 protocol in general.
+
+### Support
+
+* :white_check_mark: **KDE** - KDE Plasma 6 will keep supporting X11 for the foreseeable future https://mail.kde.org/pipermail/plasma-devel/2025-March/123654.html
+
+### No support
+
+* :exclamation: **Budgie** - "Budgie 10.10 will be Wayland only. All of the x11 code has been removed from the main branch." https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905
+* :exclamation: **GNOME** - GNOME 50 will remove X11 support entirely https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/
+
+### Unclear
+
+* :question:...
 
 ## References
 
