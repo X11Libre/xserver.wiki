@@ -1,20 +1,32 @@
 This page lists distributions supporting XLibre so that you can make an informed choice. 
 
-## Yes
+## First-party support
+
+The maintainers of the distribution created packages for XLibre themselves and maintain them.
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Arch Linux (AUR)|:white_check_mark: Available|https://aur.archlinux.org/packages/xlibre-server-common|
 |Artix Linux|:white_check_mark: Supportive|https://wiki.artixlinux.org/Site/XlibreOnArtix|
 |Devuan|:white_check_mark: Supportive|https://x.com/DevuanOrg/status/1935307141511794726|
-|Gentoo|:white_check_mark: Available|https://github.com/X11Libre/ports-gentoo|
-|macOS|:white_check_mark: Builds (XQuartz)|https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc|
 |OpenMandriva|:white_check_mark: Supportive|https://github.com/OpenMandrivaAssociation/xlibre/tree/master|
 |Stormux|:white_check_mark: Supportive|https://stormux.org/posts/2025-06-18-migration-to-xlibre/|
 |Vipnix Linux|:white_check_mark: Supportive|https://github.com/vipnix/livecd https://vipnix.com.br/site/livecd-vipnix/|
 |...|:white_check_mark: Supportive|...|
 
-## No
+## Third-party support
+
+There is a third-party repository hosting and maintaining XLibre packages.
+
+| Distribution | XLibre Support | Links |
+|-|-|-|
+|Arch Linux (AUR)|:white_check_mark: Available|https://aur.archlinux.org/packages/xlibre-server-common|
+|Gentoo|:white_check_mark: Available|https://github.com/X11Libre/ports-gentoo|
+|macOS|:white_check_mark: Builds (XQuartz)|https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc|
+|...|:white_check_mark: Available|...|
+
+## No support
+
+The maintainers of the distribution expressed concerns about packaging XLibre or do not want to add it.
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
@@ -29,6 +41,8 @@ This page lists distributions supporting XLibre so that you can make an informed
 
 ## Unclear
 
+There has been some discussion whether to create packages for XLibre but there is no decision yet.
+
 | Distribution | XLibre Support | Links |
 |-|-|-|
 |FreeBSD|:question: Unclear|https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/ Porting in progress: https://github.com/b-aaz/xlibre-ports|
@@ -41,19 +55,6 @@ This page lists distributions supporting XLibre so that you can make an informed
 |NixOS|:question: Unclear|Some discussions are available [here](https://github.com/nixos/nixpkgs/issues/419940), but it is not clear if the use of XLibre is possible within NixOS, and if it compatible, it would be preferable to have a guide for it.|
 |Slackware|:question: Unclear|https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522|
 |...|:question: Unclear|...|
-
-### Legend
-
-<dl>
-<dt>:white_check_mark: Supportive</dt>
-<dd>The maintainers of the distribution created packages for XLibre themselves and maintain them.</dd>
-<dt>:white_check_mark: Available</dt>
-<dd>There is a third-party repository hosting and maintaining XLibre packages.</dd>
-<dt>:exclamation: Not supportive</dt>
-<dd>The maintainers of the distribution expressed concerns about packaging XLibre or do not want to add it.</dd>
-<dt>:question: Unclear</dt>
-<dd>There has been some discussion whether to create packages for XLibre but there is no decision yet.</dd>
-</dl>
 
 ## References
 
