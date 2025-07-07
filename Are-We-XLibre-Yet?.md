@@ -6,7 +6,7 @@ The maintainers of the distribution created packages for XLibre themselves and m
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Artix Linux|:white_check_mark: Supportive|https://wiki.artixlinux.org/Site/XlibreOnArtix|
+|Artix Linux|:white_check_mark:&nbsp;Supportive|https://wiki.artixlinux.org/Site/XlibreOnArtix|
 |Devuan|:white_check_mark: Supportive|https://x.com/DevuanOrg/status/1935307141511794726|
 |OpenMandriva|:white_check_mark: Supportive|https://github.com/OpenMandrivaAssociation/xlibre/tree/master|
 |Stormux|:white_check_mark: Supportive|https://stormux.org/posts/2025-06-18-migration-to-xlibre/|
@@ -19,9 +19,9 @@ There is a third-party repository hosting and maintaining XLibre packages.
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Arch Linux (AUR)|:white_check_mark: Available|https://aur.archlinux.org/packages/xlibre-server-common|
+|Arch Linux (AUR)|:white_check_mark:&nbsp;Available|https://aur.archlinux.org/packages/xlibre-server-common|
 |Gentoo|:white_check_mark: Available|https://github.com/X11Libre/ports-gentoo|
-|macOS|:white_check_mark: Builds (XQuartz)|https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc|
+|macOS|:white_check_mark:&nbsp;Builds (XQuartz)|https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc|
 |...|:white_check_mark: Available|...|
 
 ## No support
@@ -30,7 +30,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre or
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Alpine Linux|:exclamation: Not supportive|https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092 (but developing a [X11 compatibility layer](https://github.com/kaniini/wayback))|
+|Alpine Linux|:exclamation:&nbsp;Not supportive|https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092 (but developing a [X11 compatibility layer](https://github.com/kaniini/wayback))|
 |Chimera Linux|:exclamation: Not supportive|https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF|
 |Fedora|:exclamation: Not supportive|[Discussion](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330), [X11 removal](https://pagure.io/fesco/issue/3408)
 |Kubuntu|:exclamation: Removed X11 default session for new installs|https://www.neowin.net/news/end-of-an-era-kubuntu-is-removing-default-support-for-x11-in-new-installs/|
@@ -45,7 +45,7 @@ There has been some discussion whether to create packages for XLibre but there i
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|FreeBSD|:question: Unclear|https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/ Porting in progress: https://github.com/b-aaz/xlibre-ports|
+|FreeBSD|:question:&nbsp;Unclear|https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/ Porting in progress: https://github.com/b-aaz/xlibre-ports|
 |helloSystem|:question: Unclear|https://github.com/helloSystem/iso/issues/575|
 |Debian|:question: Unclear|Despite uncited edits by users not verified as representatives of the Debian project there has been no official statement on the matter. Discussion on Debian forums indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14 https://forums.debian.net/viewtopic.php?t=162963|
 |Linux Mint|:question: Unclear|https://forums.linuxmint.com/viewtopic.php?t=448452 ("Let us wait and see how things will evolve")|
