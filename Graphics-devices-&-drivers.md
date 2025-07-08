@@ -5,6 +5,7 @@ Those that are working with several drivers shall have separate entries.
 
 | Model | Driver | Remarks |
 |-|-|-|
+| Radeon RX 5000 series | amdgpu ||
 
 ## Intel
 
