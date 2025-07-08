@@ -64,16 +64,22 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 
 ### Support
 
-* :white_check_mark: **KDE** - KDE Plasma 6 will keep supporting X11 for the foreseeable future https://mail.kde.org/pipermail/plasma-devel/2025-March/123654.html
+| DE | Remarks |
+|-|-|
+| :white_check_mark: **KDE** | KDE Plasma 6 will keep supporting X11 for the foreseeable future: https://mail.kde.org/pipermail/plasma-devel/2025-March/123654.html |
 
 ### No support
 
-* :exclamation: **Budgie** - "Budgie 10.10 will be Wayland only. All of the x11 code has been removed from the main branch." https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905
-* :exclamation: **GNOME** - GNOME 50 will remove X11 support entirely https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/
+| DE | Remarks |
+|-|-|
+| :exclamation: **Budgie** | "Budgie 10.10 will be Wayland only. All of the x11 code has been removed from the main branch." https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905 |
+| :exclamation: **GNOME** | GNOME 50 will remove X11 support entirely: https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/ |
 
 ### Unclear
 
-* :question:...
+| DE | Remarks |
+|-|-|
+| :question:... ||
 
 ## References
 
