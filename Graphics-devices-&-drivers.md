@@ -11,7 +11,8 @@ Those that are working with several drivers shall have separate entries.
 | Model | Driver | Remarks |
 |-|-|-|
 |UHD Graphics 620|modesetting||
-|HD Graphics 4000|modesetting, intel|Modesetting performs better and has no tearing.|
+|HD Graphics 4000|modesetting|Performs better than the DDX intel driver and has no tearing.|
+|HD Graphics 4000|intel||
 
 ## Nvidia
 
