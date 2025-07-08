@@ -5,15 +5,15 @@ Those that are working with several drivers shall have separate entries.
 
 | Model | Driver | Remarks |
 |-|-|-|
-| Radeon RX 5000 series | amdgpu ||
+| Radeon RX 5000 series | [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) ||
 
 ## Intel
 
 | Model | Driver | Remarks |
 |-|-|-|
 |UHD Graphics 620|modesetting||
-|HD Graphics 4000|modesetting|Performs better than the DDX intel driver and has no tearing.|
-|HD Graphics 4000|intel||
+|HD Graphics 4000|modesetting|Performs better than the DDX intel driver below and has no tearing.|
+|HD Graphics 4000|[intel](https://github.com/X11Libre/xf86-video-intel)||
 
 ## Nvidia
 
