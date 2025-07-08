@@ -66,7 +66,9 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 
 | DE | Remarks |
 |-|-|
+| :white_check_mark: **Cinnamon** | Cinnamon is X11 by default, with Cinnamon on wayland at an alpha stage and still a work in progress: https://forums.linuxmint.com/viewtopic.php?t=411761 |
 | :white_check_mark: **KDE** | KDE Plasma 6 will keep supporting X11 for the foreseeable future: https://mail.kde.org/pipermail/plasma-devel/2025-March/123654.html |
+
 
 ### No support
 
