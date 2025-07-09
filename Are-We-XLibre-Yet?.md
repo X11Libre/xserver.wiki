@@ -60,7 +60,7 @@ There has been some discussion whether to create packages for XLibre but there i
 
 ## Desktop environments
 
-This section lists X11 support, it does not have to be specifically for XLibre but for the X11 protocol in general.
+This section lists X11 support, it does not have to be specifically for XLibre but for the X11 protocol in general. This section is a "Work in Progress" and there is a discussion at [Create a separate "XLibre and Desktop Environments" wiki page · X11Libre · Discussion #190](https://github.com/orgs/X11Libre/discussions/190) to move this to a separate page called "XLibre and Desktop Environments".
 
 ### Support
 
