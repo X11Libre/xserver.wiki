@@ -28,11 +28,12 @@ There is a third-party repository hosting and maintaining XLibre packages.
 
 ### No support
 
-The maintainers of the distribution expressed concerns about packaging XLibre or do not want to add it.
+The maintainers of the distribution expressed concerns about packaging XLibre, do not want to add it or removed X11.
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
 |Alpine Linux|:exclamation:&nbsp;Not&nbsp;supportive|https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092 (but developing a [X11 compatibility layer](https://github.com/kaniini/wayback))|
+|Bazzite|:exclamation: Removed X11|"X11 has been removed, it will not be coming back and no support will be provided if it is somehow re-added." https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/|
 |Chimera Linux|:exclamation: Not supportive|https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF|
 |Fedora|:exclamation: Not supportive|[Discussion](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330), [X11 removal](https://pagure.io/fesco/issue/3408)
 |Kubuntu|:exclamation: Removed X11 default session for new installs|https://www.neowin.net/news/end-of-an-era-kubuntu-is-removing-default-support-for-x11-in-new-installs/|
