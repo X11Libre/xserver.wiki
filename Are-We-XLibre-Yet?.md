@@ -1,4 +1,4 @@
-This page lists distributions and desktop environments supporting XLibre so that you can make an informed choice. 
+This page lists Linux and Unix-like distributions supporting XLibre and desktop environments supporting X11 so that you can make an informed choice. 
 
 ## Distributions
 
@@ -80,7 +80,7 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 | :exclamation:&nbsp;**Budgie** | "Budgie 10.10 will be Wayland only. All of the x11 code has been removed from the main branch." https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905 |
 | :exclamation:&nbsp;**GNOME** | GNOME 50 will remove X11 support entirely: https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/ |
 
-### Unclear Support for X11
+### Unclear support for X11
 
 | DE | Remarks |
 |-|-|
