@@ -24,7 +24,9 @@ Those that are working with several drivers shall have separate entries.
 | | Nvidia Proprietary | Nvidia | |
 | | | modesetting | no acceleration (glamor) |
 | | nouveau | modesetting | no acceleration (glamor) |
-
+| Geforce 1050 Ti | Nvidia Proprietary | Nvidia 570-575 |
+| Geforce GT 710 | Nvidia Proprietary | Nvidia 470 | |
+| Geforce GT 710 | nouveau | xlibre-video-nouveau | |
 
 ## Misc older onboard chips
 
