@@ -64,23 +64,23 @@ There has been some discussion whether to create packages for XLibre but there i
 
 This section lists X11 support, it does not have to be specifically for XLibre but for the X11 protocol in general. This section is a "Work in Progress" and there is a discussion at [Create a separate "XLibre and Desktop Environments" wiki page · X11Libre · Discussion #190](https://github.com/orgs/X11Libre/discussions/190) to move this to a separate page called "XLibre and Desktop Environments".
 
-### Support
+### Support for X11
 
 | DE | Remarks |
 |-|-|
 | :white_check_mark:&nbsp;**Cinnamon** | Cinnamon is X11 by default, with Cinnamon on wayland at an alpha stage and still a work in progress: https://forums.linuxmint.com/viewtopic.php?t=411761 |
+| :white_check_mark:&nbsp;**KDE** | KDE Plasma 6 will keep supporting X11 for the foreseeable future: https://mail.kde.org/pipermail/plasma-devel/2025-March/123654.html . KDE lists XLibre in their "Packages to avoid installing" section: "alternative X11 servers, like X11Libre. We only support Xorg's xserver, both for Xwayland and for the X11 session." https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing |
 | :white_check_mark: **MATE** | Similar to Cinnamon, MATE is X11 by default and has a WIP wayland session: https://github.com/mate-desktop/mate-wayland-session. |
 | :white_check_mark: **XFCE** | Similar to Cinnamon, XFCE is X11 by default and has a WIP wayland session: https://wiki.xfce.org/releng/wayland_roadmap. |
 
-### No support
+### No support for X11
 
 | DE | Remarks |
 |-|-|
 | :exclamation:&nbsp;**Budgie** | "Budgie 10.10 will be Wayland only. All of the x11 code has been removed from the main branch." https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905 |
 | :exclamation:&nbsp;**GNOME** | GNOME 50 will remove X11 support entirely: https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/ |
-| :exclamation:&nbsp;**KDE**   | "Packages to avoid installing: alternative X11 servers, like X11Libre. We only support Xorg's xserver, both for Xwayland and for the X11 session." https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing |
 
-### Unclear
+### Unclear Support for X11
 
 | DE | Remarks |
 |-|-|
