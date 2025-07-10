@@ -25,8 +25,9 @@ Those that are working with several drivers shall have separate entries.
 | | | modesetting | no acceleration (glamor) |
 | | nouveau | modesetting | no acceleration (glamor) |
 | Geforce 1050 Ti | Nvidia Proprietary | Nvidia 570-575 |
-| Geforce GT 710 | Nvidia Proprietary | Nvidia 470 | patch not yet in master |
 | Geforce GT 710 | nouveau | xlibre-video-nouveau | |
+| Geforce GT 710 | Nvidia Proprietary | Nvidia 470 | X starts, patch not yet in master, still buggy |
+| Quadro K1000m (Kepler) | Nvidia Proprietary | Nvidia 470 | X starts, patch not yet in master, still buggy |
 
 ## Misc older onboard chips
 
