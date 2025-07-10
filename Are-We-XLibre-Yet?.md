@@ -10,6 +10,7 @@ The maintainers of the distribution created packages for XLibre themselves and m
 |-|-|-|
 |Artix Linux|:white_check_mark:&nbsp;Supportive|https://wiki.artixlinux.org/Site/XlibreOnArtix|
 |Devuan|:white_check_mark: Supportive|https://x.com/DevuanOrg/status/1935307141511794726|
+|Illumarine|:white_check_mark: Supportive|https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html|
 |OpenMandriva|:white_check_mark: Supportive|https://github.com/OpenMandrivaAssociation/xlibre/tree/master|
 |Stormux|:white_check_mark: Supportive|https://stormux.org/posts/2025-06-18-migration-to-xlibre/|
 |Vipnix Linux|:white_check_mark: Supportive|https://github.com/vipnix/livecd https://vipnix.com.br/site/livecd-vipnix/|
