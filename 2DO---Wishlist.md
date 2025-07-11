@@ -11,4 +11,5 @@ A yet unsorted whishlist
 ### inline's for translating bytes to units and back
 
 * units_bytes_to_card32() and units_card32_to_bytes()
+* units_bytes_to_card16() and units_card16_to_bytes()
 * use these where ever those conversions take place (look for multiplication and division)
