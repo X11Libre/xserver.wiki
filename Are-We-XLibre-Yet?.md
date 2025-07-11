@@ -91,4 +91,5 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 * https://linuxiac.com/the-curious-case-of-xlibre-xserver/
 * [XLibre: The Middle Finger to IBM That Could Save Linux](https://www.youtube.com/watch?v=rwTo6wvX768)
 * [Dedoimedo: Long live Xorg, I mean Xlibre!](https://www.dedoimedo.com/computers/xlibre.html)
+* [Comparison of X Window System desktop environments - Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_X_Window_System_desktop_environments)
 * https://github.com/orgs/X11Libre/discussions
