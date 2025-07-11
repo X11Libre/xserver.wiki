@@ -10,6 +10,7 @@ The maintainers of the distribution created packages for XLibre themselves and m
 |-|-|-|
 |Artix Linux|:white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries :white_check_mark:&nbsp;ISOs|https://wiki.artixlinux.org/Site/XlibreOnArtix|
 |Devuan|:white_check_mark: Supportive|https://xcancel.com/DevuanOrg/status/1935307141511794726|
+|FreeBSD|:white_check_mark:&nbsp;Ports (3rd party) :white_check_mark:Packages (3rd party)|https://github.com/b-aaz/xlibre-ports https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/|
 |Illumarine|:white_check_mark: Supportive|https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html|
 |OpenMandriva|:white_check_mark: Supportive|https://github.com/OpenMandrivaAssociation/xlibre/tree/master|
 |Stormux|:white_check_mark: Supportive|https://stormux.org/posts/2025-06-18-migration-to-xlibre/|
@@ -52,7 +53,6 @@ There has been some discussion whether to create packages for XLibre but there i
 | Distribution | XLibre Support | Links |
 |-|-|-|
 |Debian|:question: Unclear|Despite uncited edits by users not verified as representatives of the Debian project there has been no official statement on the matter. Discussion on Debian forums indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14 https://forums.debian.net/viewtopic.php?t=162963|
-|FreeBSD|:question:&nbsp;Unclear|https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/ Porting in progress: https://github.com/b-aaz/xlibre-ports|
 |helloSystem|:question: Unclear|https://github.com/helloSystem/iso/issues/575|
 |Linux Mint|:question: Unclear|https://forums.linuxmint.com/viewtopic.php?t=448452 ("Let us wait and see how things will evolve")|
 |MX Linux|:question: Unclear|https://forum.mxlinux.org/viewtopic.php?p=823169#p823169 ("Topic Locked - out of control")|
