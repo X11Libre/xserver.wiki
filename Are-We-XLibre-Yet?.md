@@ -71,6 +71,7 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 | :white_check_mark:&nbsp;**Cinnamon** | Cinnamon is X11 by default, with Cinnamon on wayland at an alpha stage and still a work in progress: https://forums.linuxmint.com/viewtopic.php?t=411761 |
 | :white_check_mark:&nbsp;**KDE** | KDE Plasma 6 will keep supporting X11 for the foreseeable future: https://mail.kde.org/pipermail/plasma-devel/2025-March/123654.html . KDE lists XLibre in their "Packages to avoid installing" section: "alternative X11 servers, like X11Libre. We only support Xorg's xserver, both for Xwayland and for the X11 session." https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing |
 | :white_check_mark: **MATE** | Similar to Cinnamon, MATE is X11 by default and has a WIP wayland session: https://github.com/mate-desktop/mate-wayland-session. |
+| :white_check_mark: **TDE** | The Trinity Desktop Environment (TDE) is X11 only and there are no publicly available plans to implement Wayland support |
 | :white_check_mark: **XFCE** | Similar to Cinnamon, XFCE is X11 by default and has a WIP wayland session: https://wiki.xfce.org/releng/wayland_roadmap. |
 
 ### No support for X11
