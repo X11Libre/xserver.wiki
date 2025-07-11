@@ -10,7 +10,6 @@ The maintainers of the distribution created packages for XLibre themselves and m
 |-|-|-|
 |Artix Linux|:white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries :white_check_mark:&nbsp;ISOs|https://wiki.artixlinux.org/Site/XlibreOnArtix|
 |Devuan|:white_check_mark: Supportive|https://xcancel.com/DevuanOrg/status/1935307141511794726|
-|FreeBSD|:white_check_mark:&nbsp;Ports (3rd party) :white_check_mark:Packages (3rd party)|https://github.com/b-aaz/xlibre-ports https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/|
 |Illumarine|:white_check_mark: Supportive|https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html|
 |OpenMandriva|:white_check_mark: Supportive|https://github.com/OpenMandrivaAssociation/xlibre/tree/master|
 |Stormux|:white_check_mark: Supportive|https://stormux.org/posts/2025-06-18-migration-to-xlibre/|
@@ -25,6 +24,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 |-|-|-|
 |Arch Based & Arch (XLibre)|:white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries|https://github.com/X11Libre/pkgbuilds-arch-based|
 |Arch Linux (AUR)|:white_check_mark:&nbsp;Pkgbuilds|https://aur.archlinux.org/packages/xlibre-server-common|
+|FreeBSD|:white_check_mark:&nbsp;Ports :white_check_mark:&nbsp;Packages|https://github.com/b-aaz/xlibre-ports<br> https://forums.freebsd.org/threads/so-long-xorg-thanks-for-all-the-fish-hello-xlibre.98054/|
 |Gentoo|:white_check_mark: Overlays|https://github.com/X11Libre/ports-gentoo|
 |macOS|:white_check_mark:&nbsp;Builds (XQuartz)|https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc|
 |...|:white_check_mark: Available|...|
