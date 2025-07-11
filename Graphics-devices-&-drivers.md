@@ -20,9 +20,9 @@ Those that are working with several drivers shall have separate entries.
 | Model | Kernel Driver | X Driver | Remarks |
 |-|-|-|-|
 | RTX 40 series | Nvidia Open Kernel Module | Nvidia | |
-| | | modesetting | no acceleration (glamor) |
+| | | modesetting | buggy |
 | | Nvidia Proprietary | Nvidia | |
-| | | modesetting | no acceleration (glamor) |
+| | | modesetting | buggy |
 | | nouveau | modesetting | no acceleration (glamor) |
 | Geforce 1050 Ti | Nvidia Proprietary | Nvidia 570-575 |
 | Geforce GT 710 | nouveau | xlibre-video-nouveau | |
