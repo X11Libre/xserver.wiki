@@ -39,7 +39,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 |Fedora|:exclamation: Not supportive|[Discussion](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330), [X11 removal](https://pagure.io/fesco/issue/3408)
 |Kubuntu|:exclamation: Removed X11 default session for new installs|https://www.neowin.net/news/end-of-an-era-kubuntu-is-removing-default-support-for-x11-in-new-installs/|
 |MidnightBSD|:exclamation: "not gonna do it"|https://x.com/midnightbsd/status/1939122911303909876|
-|NixOS|:exclamation: Not supportive|Some discussions are available [here](https://github.com/nixos/nixpkgs/issues/419940), but the maintainers there have little to no support for it.|
+|NixOS|:exclamation: Not supportive|Some discussions are available [here](https://github.com/nixos/nixpkgs/issues/419940) and the conversation has been locked. The maintainers there have little to no support for it.|
 |Ubuntu|:exclamation: Removed X11 (had no choice since Gnome removed X11)|https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538|
 |Void Linux|:exclamation: Not supportive|https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994252667|
 |...|:exclamation: Not supportive|...|
