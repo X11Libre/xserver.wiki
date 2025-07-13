@@ -70,6 +70,7 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 | DE | Remarks |
 |-|-|
 | :white_check_mark:&nbsp;**Cinnamon** | Cinnamon is X11 by default, with Cinnamon on wayland at an alpha stage and still a work in progress: https://forums.linuxmint.com/viewtopic.php?t=411761 |
+| :white_check_mark:&nbsp;**Enlightenment** | Enlightenment is a Window Manager, Compositor and Minimal Desktop for Linux (the primary platform), BSD and any other compatible UNIX system : https://www.enlightenment.org/ |
 | :white_check_mark:&nbsp;**KDE** | KDE Plasma 6 will keep supporting X11 for the foreseeable future: https://mail.kde.org/pipermail/plasma-devel/2025-March/123654.html . KDE lists XLibre in their "Packages to avoid installing" section: "alternative X11 servers, like X11Libre. We only support Xorg's xserver, both for Xwayland and for the X11 session." https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing |
 | :white_check_mark: **MATE** | Similar to Cinnamon, MATE is X11 by default and has a WIP wayland session: https://github.com/mate-desktop/mate-wayland-session. |
 | :white_check_mark: **Moksha** | Moksha is a fork of Enlightenment release E17, and focuses on stability and low resource usage.: https://www.bodhilinux.com/w/moksha-guide/. |
