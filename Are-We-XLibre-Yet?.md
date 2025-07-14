@@ -81,8 +81,8 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 | DE | Remarks |
 |-|-|
 | :exclamation:&nbsp;**Budgie** | "Budgie 10.10 will be Wayland only. All of the x11 code has been removed from the main branch." https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905 |
-| :exclamation:&nbsp;**KDE** | KDE Plasma 7 will be Wayland only: https://pointieststick.com/2025/06/21/about-plasmas-x11-session/#:~:text=Eventually%20it%E2%80%99s%20lights%20out%20for%20X11%20though%2C%20right%3F%20When%20will%20that%20happen%3F. KDE lists XLibre in their "Packages to avoid installing" section: "alternative X11 servers, like X11Libre. We only support Xorg's xserver, both for Xwayland and for the X11 session." https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing |
 | :exclamation:&nbsp;**GNOME** | GNOME 50 will remove X11 support entirely: https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/ |
+| :exclamation:&nbsp;**KDE** | KDE Plasma 7 will be Wayland only: https://pointieststick.com/2025/06/21/about-plasmas-x11-session/#:~:text=Eventually%20it%E2%80%99s%20lights%20out%20for%20X11%20though%2C%20right%3F%20When%20will%20that%20happen%3F. KDE lists XLibre in their "Packages to avoid installing" section: "alternative X11 servers, like X11Libre. We only support Xorg's xserver, both for Xwayland and for the X11 session." https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing |
 
 ### Unclear support for X11
 
