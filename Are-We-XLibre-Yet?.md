@@ -72,6 +72,7 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 | :white_check_mark:&nbsp;**Cinnamon** | Cinnamon is X11 by default, with Cinnamon on wayland at an alpha stage and still a work in progress: https://forums.linuxmint.com/viewtopic.php?t=411761 |
 | :white_check_mark:&nbsp;**Enlightenment** | Enlightenment is a Window Manager, Compositor and Minimal Desktop for Linux (the primary platform), BSD and any other compatible UNIX system : https://www.enlightenment.org/ |
 | :white_check_mark: **MATE** | Similar to Cinnamon, MATE is X11 by default and has a WIP wayland session: https://github.com/mate-desktop/mate-wayland-session. |
+| :white_check_mark: **LXQt** | LXQt is is X11 by default and has a WIP wayland session. Sources: [1](https://lxqt-project.org/blog/2024/04/15/wayland_faq/) [2](https://lxqt-project.org/release/2024/11/05/release-lxqt-2-1-0/) |
 | :white_check_mark: **Moksha** | Moksha is a fork of Enlightenment release E17, and focuses on stability and low resource usage.: https://www.bodhilinux.com/w/moksha-guide/. |
 | :white_check_mark: **TDE** | The Trinity Desktop Environment (TDE) is X11 only and there are no publicly available plans to implement Wayland support |
 | :white_check_mark: **XFCE** | Similar to Cinnamon, XFCE is X11 by default and has a WIP wayland session: https://wiki.xfce.org/releng/wayland_roadmap. |
