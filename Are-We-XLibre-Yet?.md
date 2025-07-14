@@ -35,7 +35,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Alpine Linux|:exclamation:&nbsp;Not&nbsp;supportive|https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092 (but developing a [X11 compatibility layer](https://github.com/kaniini/wayback))|
+|Alpine Linux|:exclamation:&nbsp;Not&nbsp;supportive|https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092 (but developing a [X11 compatibility layer](https://gitlab.freedesktop.org/wayback/wayback))|
 |Bazzite|:exclamation: Removed X11|"X11 has been removed, it will not be coming back and no support will be provided if it is somehow re-added." https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/|
 |Chimera Linux|:exclamation: Not supportive|https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF|
 |Fedora|:exclamation: Not supportive|[Discussion](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330), [X11 removal](https://pagure.io/fesco/issue/3408)
