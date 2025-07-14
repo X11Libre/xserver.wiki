@@ -52,7 +52,7 @@ There has been some discussion whether to create packages for XLibre but there i
 
 | Distribution | XLibre Support | Links |
 |-|-|-|
-|Debian|:question: Unclear|Despite uncited edits by users not verified as representatives of the Debian project there has been no official statement on the matter. Discussion on Debian forums indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14 https://forums.debian.net/viewtopic.php?t=162963|
+|Debian|:question:&nbsp;Unclear|Despite uncited edits by users not verified as representatives of the Debian project there has been no official statement on the matter. Discussion on Debian forums indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14 https://forums.debian.net/viewtopic.php?t=162963|
 |helloSystem|:question: Unclear|https://github.com/helloSystem/iso/issues/575|
 |Linux Mint|:question: Unclear|https://forums.linuxmint.com/viewtopic.php?t=448452 ("Let us wait and see how things will evolve")|
 |MX Linux|:question: Unclear|https://forum.mxlinux.org/viewtopic.php?p=823169#p823169 ("Topic Locked - out of control")|
@@ -63,9 +63,24 @@ There has been some discussion whether to create packages for XLibre but there i
 
 ## Desktop environments
 
-This section lists X11 support, it does not have to be specifically for XLibre but for the X11 protocol in general. This section is a "Work in Progress" and there is a discussion at [Create a separate "XLibre and Desktop Environments" wiki page · X11Libre · Discussion #190](https://github.com/orgs/X11Libre/discussions/190) to move this to a separate page called "XLibre and Desktop Environments".
+This section lists desktop environments and their support for X11.
 
-### Support for X11
+### Current support for X11
+
+| DE | Works on Xlibre | Remarks |
+|-|-|-|
+| Budgie | :question: but should | |
+| Cinnamon | :question: but should | |
+| Enlightenment | :question: but should | |
+| GNOME | :question: but should | |
+| KDE | :white_check_mark: works | KDE lists XLibre as [Packages to avoid installing](https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing) |
+| LXQt | :question: but should | |
+| MATE | :white_check_mark: works | |
+| Moksha | :question: but should | |
+| TDE | :question: but should | |
+| XFCE | :question: but should | |
+
+### Future support for X11
 
 | DE | Remarks |
 |-|-|
@@ -77,13 +92,13 @@ This section lists X11 support, it does not have to be specifically for XLibre b
 | :white_check_mark: **TDE** | The Trinity Desktop Environment (TDE) is X11 only and there are no publicly available plans to implement Wayland support |
 | :white_check_mark: **XFCE** | Similar to Cinnamon, XFCE is X11 by default and has a WIP wayland session: https://wiki.xfce.org/releng/wayland_roadmap. |
 
-### No support for X11
+### No future support for X11
 
 | DE | Remarks |
 |-|-|
 | :exclamation:&nbsp;**Budgie** | "Budgie 10.10 will be Wayland only. All of the x11 code has been removed from the main branch." https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905 |
 | :exclamation:&nbsp;**GNOME** | GNOME 50 will remove X11 support entirely: https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/ |
-| :exclamation:&nbsp;**KDE** | KDE Plasma 7 will be Wayland only: https://pointieststick.com/2025/06/21/about-plasmas-x11-session/#:~:text=Eventually%20it%E2%80%99s%20lights%20out%20for%20X11%20though%2C%20right%3F%20When%20will%20that%20happen%3F. KDE lists XLibre in their "Packages to avoid installing" section: "alternative X11 servers, like X11Libre. We only support Xorg's xserver, both for Xwayland and for the X11 session." https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing |
+| :exclamation:&nbsp;**KDE** | KDE Plasma 7 will be Wayland only: https://pointieststick.com/2025/06/21/about-plasmas-x11-session/. |
 
 ### Unclear support for X11
 
