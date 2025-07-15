@@ -61,42 +61,6 @@ There has been some discussion whether to create packages for XLibre but there i
 |Slackware|:question: Unclear|https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522|
 |...|:question: Unclear|...|
 
-## Display Managers
-
-This section will cover display managers.   Long time ago X11 DE use to make their own display managers but this has mostly ceased so making quite a short list.
-
-### Current support for X11
-| DM | DE | Works on Xlibre | Remarks |
-|-|-|-|-|
-| xdm | ...| :question: but should | https://gitlab.freedesktop.org/xorg/app/xdm of course there is a problem here the only has 1 current developer being the lead developer of x.org xserver so fixes for xlibre are not likely to happen. |
-| TDM | TDE |  :question: but should | Most distributions do not have TDE as install option so don't have TDM |
-| dtlogin | CDE | :question: but should | Most distributions have not been shipping CDE yes this is even less than TDE |
-| ... | ... | :question: but should | ... |
-
-### Current support for X11 but roadmap to disappear.
-
-| DM | DE | Works on Xlibre | Remarks |
-|-|-|-|-|
-| LightDM | ... | :question: but should for now | Was developed by Cannonical/Ubuntu but since the switch to gdm in 2022 development has ceased |
-| ... | ... | :question: but should for now | ... |
-
-### No future support for X11
-| DM | DE | Works on Xlibre | Remarks |
-|-|-|-|-|
-| GDM | GNOME | :exclamation: Not supportive | GNOME 50 will remove X11 support entirely: https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/ |
-| SDDM | KDE |  :exclamation: Not supportive | KDE Plasma 7 will be Wayland only: https://pointieststick.com/2025/06/21/about-plasmas-x11-session/ also it planed for Plasma 7 for SDDM to be replaced with new Plasma Display Manager.  The development version of Plasma Display manager has no X11 session support |
-| ... | ... | :exclamation: Not supportive | ... |
-
-If you look at distribution stats.  sddm is the most dominate,  gdm and lightdm are about the same amount used and the others are rounding errors.
-https://pkgstats.archlinux.de/packages?query=sddm 
-Please note that even on arch.
-
-Xlibre in for a hard road if cannot match wayback https://gitlab.freedesktop.org/wayback/wayback ability to start as Wayland session so be able to use Wayland Display Managers.   Other wise the barrier to users and distributions to take onboard Xlibre will be very high due to having to change their display manager from distribution default to use a Xlibre session going forwards.
-
-The important question is how are users going to be able to login in to use a X11 session using Xlibre?   Next question how hard is this?
-
-Lot of ways this is more important question that what X11 desktop environments will support Xlibre.
-
 ## Desktop environments
 
 This section lists desktop environments and their support for X11.
@@ -142,12 +106,43 @@ This section lists desktop environments and their support for X11.
 |-|-|
 | :question:... ||
 
+## Display Managers
+
+This section lists display managers and their support for X11.
+
+### Current support for X11
+
+| DM | DE | Works on Xlibre | Remarks |
+|-|-|-|-|
+| dtlogin | CDE | :question: but should | Rarely packaged by distributions |
+| Entrance | Enlightenment | :question: but should |  |
+| GDM | GNOME | :question: but should |  |
+| LightDM | (agnostic) | :question: but should |  |
+| SDDM | KDE/LXQt | :question: but should |  |
+| SLiM | (agnostic) | :white_check_mark: works |  |
+| TDM | TDE |  :question: but should | Rarely packaged by distributions |
+| XDM | (agnostic) | :question: but should | |
+| ... | ... | :question: but should | ... |
+
+### No future support for X11
+
+| DM | DE | Remarks |
+|-|-|-|
+| :exclamation: GDM | GNOME | GNOME 50 will remove X11 support entirely [Source](https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/) |
+
+### Unclear future support for X11
+
+| DM | DE | Remarks |
+|-|-|-|
+| :question:&nbsp;SDDM | KDE | SDDM will be replaced by the Plasma Login Manager in KDE Plasma 7 ([Source](https://blog.davidedmundson.co.uk/blog/a-roadmap-for-a-modern-plasma-login-manager/)). But the Plasma Login Manager may still be able to start an X11 session. ([Source](https://invent.kde.org/plasma/plasma-login-manager/-/blob/752fcbd2bc8e1009601b798668ea74447b771c47/CMakeLists.txt#L127)) |
+
+
 ## References
 
 * https://linuxiac.com/the-curious-case-of-xlibre-xserver/
 * [XLibre: The Middle Finger to IBM That Could Save Linux](https://www.youtube.com/watch?v=rwTo6wvX768)
 * [Dedoimedo: Long live Xorg, I mean Xlibre!](https://www.dedoimedo.com/computers/xlibre.html)
 * [Comparison of X Window System desktop environments - Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_X_Window_System_desktop_environments)
-* https://github.com/orgs/X11Libre/discussions
-Display Managers
 * https://en.wikipedia.org/wiki/X_display_manager
+* [Display manager - ArchWiki](https://wiki.archlinux.org/title/Display_manager)
+* https://github.com/orgs/X11Libre/discussions
