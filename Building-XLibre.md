@@ -33,3 +33,21 @@ meson compile
 ```
 
 You may specify the `<options>` like so: `-Dxvfb=false`. Please see the file [`meson_options.txt`](https://github.com/X11Libre/xserver/blob/master/meson_options.txt) for a list of available options.
+
+## Installing the Built Artifacts
+
+After compiling the sources you can install the compiled binaries by running:
+
+```shell
+meson install
+```
+
+In case you run this command as an unpriviliged user, the meson script will ask you to run [`sudo`](https://www.sudo.ws/). Alternatively you may also specify a destination directory for the installation by running:
+
+```shell
+DESTDIR='<destdir>' meson install
+```
+
+After the successful installation you can find the XLibre Xserver at `<destdir>/usr/local/bin/X`.
+
+WIP To run the Xserver you need some [drivers](https://github.com/orgs/X11Libre/repositories?q=xf86-) in the `<destdir>/usr/local/lib/xorg/modules/xlibre-...`.
