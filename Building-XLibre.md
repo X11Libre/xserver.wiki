@@ -42,7 +42,7 @@ After compiling the sources you can install the compiled binaries by running:
 meson install
 ```
 
-In case you run this command as an unpriviliged user, the meson script will ask you to run [`sudo`](https://www.sudo.ws/). Alternatively you may also specify a destination directory for the installation by running:
+In case you run this command as an unpriviliged user, the meson script will ask you to run [`sudo`](https://www.sudo.ws/). Alternatively you may also specify a [destination directory](https://mesonbuild.com/Installing.html) for the installation by running:
 
 ```shell
 DESTDIR='<destdir>' meson install
