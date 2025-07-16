@@ -77,7 +77,7 @@ This section lists desktop environments and their support for X11.
 | DE | Works on Xlibre | Remarks |
 |-|-|-|
 | Budgie | :question: but should | |
-| Cinnamon | :question: but should | |
+| Cinnamon | :white_check_mark: | |
 | Enlightenment | :question: but should | |
 | GNOME | :question: but should | |
 | KDE | :white_check_mark: works | KDE lists XLibre as [Packages to avoid installing](https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing) |
