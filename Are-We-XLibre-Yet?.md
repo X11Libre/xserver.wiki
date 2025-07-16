@@ -104,10 +104,11 @@ A side note: Please feel free to change the status accordingly if you use one of
 ### No future support for X11
 
 | DE | Remarks |
-|-|-|
-| :exclamation:&nbsp;**Budgie** | "Budgie 10.10 will be Wayland only. All of the x11 code has been removed from the main branch." https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905 |
-| :exclamation:&nbsp;**GNOME** | GNOME 50 will remove X11 support entirely: https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/ |
-| :exclamation:&nbsp;**KDE** | KDE Plasma 7 will be Wayland only: https://pointieststick.com/2025/06/21/about-plasmas-x11-session/. |
+| - | - |
+| :exclamation:&nbsp;**Budgie** | "Budgie 10.10+ will be Wayland only." [(Source)](https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905) |
+| :exclamation:&nbsp;**GNOME** | GNOME 50 will remove X11 support entirely [(Source)](https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/) |
+| :exclamation:&nbsp;**KDE** | KDE Plasma 7 will be Wayland only [(Source)](https://pointieststick.com/2025/06/21/about-plasmas-x11-session/) |
+| :exclamation:&nbsp;... | ... |
 
 ### Unclear support for X11
 
