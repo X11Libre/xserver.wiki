@@ -35,18 +35,18 @@ There is a third-party repository hosting and maintaining XLibre packages.
 
 The maintainers of the distribution expressed concerns about packaging XLibre, do not want to add it or removed X11.
 
-| Distribution | XLibre Support | Links |
-|-|-|-|
-|Alpine Linux|:exclamation:&nbsp;Not&nbsp;supportive|https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092 (but developing a [X11 compatibility layer](https://gitlab.freedesktop.org/wayback/wayback))|
-|Bazzite|:exclamation: Removed X11|"X11 has been removed, it will not be coming back and no support will be provided if it is somehow re-added." https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/|
-|Chimera Linux|:exclamation: Not supportive|https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF|
-|Fedora|:exclamation: Not supportive|[Discussion](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330), [X11 removal](https://pagure.io/fesco/issue/3408)
-|Kubuntu|:exclamation: Removed X11 default session for new installs|https://www.neowin.net/news/end-of-an-era-kubuntu-is-removing-default-support-for-x11-in-new-installs/|
-|MidnightBSD|:exclamation: "not gonna do it"|https://x.com/midnightbsd/status/1939122911303909876|
-|NixOS|:exclamation: Not supportive|Some discussions are available [here](https://github.com/nixos/nixpkgs/issues/419940) and the conversation has been locked. The maintainers there have little to no support for it.|
-|Ubuntu|:exclamation: Removed X11 (had no choice since Gnome removed X11)|https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538|
-|Void Linux|:exclamation: Not supportive|https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994252667|
-|...|:exclamation: Not supportive|...|
+| Distribution | XLibre Support | Remarks |
+| - | - | - |
+| Alpine Linux | :exclamation:&nbsp;Not&nbsp;supportive | Rejected for political reasons (Sources: [1](https://irclogs.alpinelinux.org/%23alpine-devel-2025-06.log) [2](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) [3](https://social.treehouse.systems/@ariadne/114768921289154195)) |
+| Bazzite | :exclamation: Not supportive | "X11 has been removed, it will not be coming back..." [(Source)](https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/) |
+| Chimera Linux | :exclamation: Not supportive | They have called XLibre maintainers names. [(Source)](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF) |
+| Fedora | :exclamation: Not supportive | Rejected proposal to replace X.Org with XLibre [(Source)](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330) |
+| Kubuntu | :exclamation: Not supportive | Removed X11 default session for new installs [(Source)](https://www.neowin.net/news/end-of-an-era-kubuntu-is-removing-default-support-for-x11-in-new-installs/) |
+| MidnightBSD | :exclamation: Not supportive | "not gonna do it" [(Source)](https://xcancel.com/midnightbsd/status/1939122911303909876) |
+| NixOS | :exclamation: Not supportive | The maintainers have little to no support for it. [(Source)](https://github.com/nixos/nixpkgs/issues/419940) |
+| Ubuntu | :exclamation: Not supportive | Removed X11 (had no choice since Gnome removed X11) [(Source)](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) |
+| Void Linux | :exclamation: Not supportive | "we do not package beta releases" [(Source)](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994252667) |
+| ... | :exclamation: Not supportive | ... |
 
 ### Unclear
 
