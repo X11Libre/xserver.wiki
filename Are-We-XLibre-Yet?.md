@@ -22,14 +22,14 @@ The maintainers of the distribution created packages for XLibre themselves and m
 There is a third-party repository hosting and maintaining XLibre packages.
 
 | Distribution | XLibre Support | Links |
-|-|-|-|
-|Arch Based & Arch (XLibre)|:white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries|https://github.com/X11Libre/pkgbuilds-arch-based|
-|Arch Linux (AUR)|:white_check_mark:&nbsp;Pkgbuilds|https://aur.archlinux.org/packages/xlibre-server-common|
-|FreeBSD|:white_check_mark:&nbsp;Ports :white_check_mark:&nbsp;Packages|https://github.com/b-aaz/xlibre-ports<br> https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/|
-|Gentoo|:white_check_mark: Overlay|https://github.com/X11Libre/ports-gentoo|
-|macOS|:white_check_mark:&nbsp;Builds (XQuartz)|https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc|
-|Slackware|:white_check_mark:&nbsp;SlackBuild + Sources|https://github.com/ONykyf/X11Libre-SlackBuild|
-|...|:white_check_mark: Available|...|
+| - | - | - |
+| Arch Based & Arch (XLibre) | :white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) |
+| Arch Linux (AUR) | :white_check_mark:&nbsp;Pkgbuilds | [xlibre-server - Arch User Repository (AUR)](https://aur.archlinux.org/packages/xlibre-server-common) |
+| FreeBSD | :white_check_mark:&nbsp;Ports :white_check_mark:&nbsp;Packages | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports)<br> [Porting X11Libre to FreeBSD - The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
+| Gentoo | :white_check_mark: Overlay | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo) |
+| macOS | :white_check_mark:&nbsp;Builds (XQuartz) | [add macos (xquartz) build job · X11Libre/xserver@f40afc8 - Github](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
+| Slackware | :white_check_mark:&nbsp;SlackBuild + Sources | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild) |
+| ... | :white_check_mark: Available | ... |
 
 ### No support
 
