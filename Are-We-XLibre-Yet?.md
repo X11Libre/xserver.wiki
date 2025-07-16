@@ -6,9 +6,9 @@ This page lists Linux and Unix-like distributions supporting XLibre and desktop 
 
 The maintainers of the distribution created packages for XLibre themselves and maintain them.
 
-| Distribution | XLibre Support | Links |
+| Distribution | XLibre Support | Remarks |
 | - | - | - |
-| Artix Linux | :white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries :white_check_mark:&nbsp;ISOs | [XlibreOnArtix - artix Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix) |
+| Artix Linux | :white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries :white_check_mark:&nbsp;ISOs | [XlibreOnArtix - artix Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix)<br>[:speech_balloon: XLibre on Artix Linux Discussion](https://github.com/orgs/X11Libre/discussions/214) |
 | Devuan | :white_check_mark: Supportive | [@DevuanOrg: "Welcome XLibre!" - XCancel](https://xcancel.com/DevuanOrg/status/1935307141511794726) |
 | Illumarine | :white_check_mark: Supportive | [XLibre and the future of Illumarine/illumos - Illumarine Blog ](https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html) |
 | OpenMandriva  |  :white_check_mark: Supportive  | [OpenMandrivaAssociation/xlibre - Github](https://github.com/OpenMandrivaAssociation/xlibre) |
@@ -21,14 +21,14 @@ The maintainers of the distribution created packages for XLibre themselves and m
 
 There is a third-party repository hosting and maintaining XLibre packages.
 
-| Distribution | XLibre Support | Links |
+| Distribution | XLibre Support | Remarks |
 | - | - | - |
-| Arch Based & Arch (XLibre) | :white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) |
+| Arch Based & Arch (XLibre) | :white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based)<br>[:speech_balloon: XLibre on Arch Linux Discussion](https://github.com/orgs/X11Libre/discussions/213) |
 | Arch Linux (AUR) | :white_check_mark:&nbsp;Pkgbuilds | [xlibre-server - Arch User Repository (AUR)](https://aur.archlinux.org/packages/xlibre-server-common) |
-| FreeBSD | :white_check_mark:&nbsp;Ports :white_check_mark:&nbsp;Packages | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports)<br> [Porting X11Libre to FreeBSD - The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
-| Gentoo | :white_check_mark: Overlay | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo) |
+| FreeBSD | :white_check_mark:&nbsp;Ports :white_check_mark:&nbsp;Packages | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports)<br>[:speech_balloon: Porting X11Libre to FreeBSD - The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
+| Gentoo | :white_check_mark: Overlay | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo)<br>[:speech_balloon: XLibre on Gentoo Linux Discussion](https://github.com/orgs/X11Libre/discussions/216) |
 | macOS | :white_check_mark:&nbsp;Builds (XQuartz) | [add macos (xquartz) build job · X11Libre/xserver@f40afc8 - Github](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
-| Slackware | :white_check_mark:&nbsp;SlackBuild + Sources | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild) |
+| Slackware | :white_check_mark:&nbsp;SlackBuild + Sources | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild)<br>[:speech_balloon: XLibre on Slackware Linux Discussion](https://github.com/orgs/X11Libre/discussions/217) |
 | ... | :white_check_mark: Available | ... |
 
 ### No support
@@ -47,11 +47,13 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 | Ubuntu | :exclamation: Not supportive | Support for GNOME on Xorg has been dropped (Sources: [1](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) [2](https://discourse.ubuntu.com/t/x11-support-for-ubuntu-25-10/61436/15)) |
 | ... | :exclamation: Not supportive | ... |
 
+Your distribution of choice does not support XLibre? Then please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
+
 ### Unclear
 
 There has been some discussion whether to create packages for XLibre but there is no decision yet.
 
-| Distribution | XLibre Support | Links |
+| Distribution | XLibre Support | Remarks |
 | - | - | - |
 | Debian | :question:&nbsp;Unclear | Discussions on Debian forums indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14 [(Source)](https://forums.debian.net/viewtopic.php?t=162963) |
 | helloSystem | :question: Unclear | Consideration of XLibre requested [(Source)](https://github.com/helloSystem/iso/issues/575) |
@@ -63,6 +65,8 @@ There has been some discussion whether to create packages for XLibre but there i
 | Void Linux | :question: Unclear | "Let's wait for some dust to settle ..." [(Source)](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994251545) |
 | Ubuntu MATE | :question: Unclear | "X11/Xorg will still be available for 25.10 & is expected for 26.04 LTS if you're using other desktop/WMs." [(Source)](https://ubuntu-mate.community/t/ubuntu-joins-the-movement-x11-officially-being-phased-out/29460/4) |
 | ... | :question: Unclear | ... |
+
+It is still unclear whether your distribution of choice will support XLibre? Then please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
 
 ## Desktop environments
 
