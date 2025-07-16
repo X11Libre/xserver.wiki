@@ -53,15 +53,15 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 There has been some discussion whether to create packages for XLibre but there is no decision yet.
 
 | Distribution | XLibre Support | Links |
-|-|-|-|
-|Debian|:question:&nbsp;Unclear|Despite uncited edits by users not verified as representatives of the Debian project there has been no official statement on the matter. Discussion on Debian forums indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14 https://forums.debian.net/viewtopic.php?t=162963|
-|helloSystem|:question: Unclear|https://github.com/helloSystem/iso/issues/575|
-|Linux Mint|:question: Unclear|https://forums.linuxmint.com/viewtopic.php?t=448452 ("Let us wait and see how things will evolve")|
-|MX Linux|:question: Unclear|https://forum.mxlinux.org/viewtopic.php?p=823169#p823169 ("Topic Locked - out of control")|
-|OpenBSD|:question: Unclear|They have their own build infrastructure called [Xenocara](https://en.wikipedia.org/wiki/Xenocara) that tracks X.Org. https://www.xenocara.org/.|
-|openSUSE|:question: Unclear|https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990 https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11|
-|Slackware|:question: Unclear|https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522|
-|...|:question: Unclear|...|
+| - | - | - |
+| Debian | :question:&nbsp;Unclear | Discussions on Debian forums indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14 [(Source)](https://forums.debian.net/viewtopic.php?t=162963) |
+| helloSystem | :question: Unclear | Consideration of XLibre requested [(Source)](https://github.com/helloSystem/iso/issues/575) |
+| Linux Mint | :question: Unclear | "Let us wait and see how things will evolve." [(Source)](https://forums.linuxmint.com/viewtopic.php?t=448452) |
+| MX Linux | :question: Unclear | "Topic Locked - out of control" [(Source)](https://forum.mxlinux.org/viewtopic.php?p=823169#p823169) |
+| OpenBSD | :question: Unclear | They have their own version of X.Org 7.7 called Xenocara [(Source)](https://www.xenocara.org/) |
+| openSUSE | :question: Unclear | There were some discussions on their forums. (Sources: [1](https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990) [2](https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11)) |
+| Slackware | :question: Unclear | Patrick Volkerding: "I try to keep an open mind." [(Source)](https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522) |
+| ... | :question: Unclear | ... |
 
 ## Desktop environments
 
