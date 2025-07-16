@@ -25,8 +25,9 @@ There is a third-party repository hosting and maintaining XLibre packages.
 |Arch Based & Arch (XLibre)|:white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries|https://github.com/X11Libre/pkgbuilds-arch-based|
 |Arch Linux (AUR)|:white_check_mark:&nbsp;Pkgbuilds|https://aur.archlinux.org/packages/xlibre-server-common|
 |FreeBSD|:white_check_mark:&nbsp;Ports :white_check_mark:&nbsp;Packages|https://github.com/b-aaz/xlibre-ports<br> https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/|
-|Gentoo|:white_check_mark: Overlays|https://github.com/X11Libre/ports-gentoo|
+|Gentoo|:white_check_mark: Overlay|https://github.com/X11Libre/ports-gentoo|
 |macOS|:white_check_mark:&nbsp;Builds (XQuartz)|https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc|
+|Slackware|:white_check_mark:&nbsp;SlackBuild + Sources|https://github.com/ONykyf/X11Libre-SlackBuild|
 |...|:white_check_mark: Available|...|
 
 ### No support
