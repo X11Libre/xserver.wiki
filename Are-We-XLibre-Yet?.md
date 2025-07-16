@@ -7,14 +7,15 @@ This page lists Linux and Unix-like distributions supporting XLibre and desktop 
 The maintainers of the distribution created packages for XLibre themselves and maintain them.
 
 | Distribution | XLibre Support | Links |
-|-|-|-|
-|Artix Linux|:white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries :white_check_mark:&nbsp;ISOs|https://wiki.artixlinux.org/Site/XlibreOnArtix|
-|Devuan|:white_check_mark: Supportive|https://xcancel.com/DevuanOrg/status/1935307141511794726|
-|Illumarine|:white_check_mark: Supportive|https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html|
-|OpenMandriva|:white_check_mark: Supportive|https://github.com/OpenMandrivaAssociation/xlibre/tree/master|
-|Stormux|:white_check_mark: Supportive|https://stormux.org/posts/2025-06-18-migration-to-xlibre/|
-|Vipnix Linux|:white_check_mark: ISOs|https://github.com/vipnix/livecd https://vipnix.com.br/site/livecd-vipnix/|
-|...|:white_check_mark: Supportive|...|
+| - | - | - |
+| Artix Linux | :white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries :white_check_mark:&nbsp;ISOs | [XlibreOnArtix - artix Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix) |
+| Devuan | :white_check_mark: Supportive | [@DevuanOrg: "Welcome XLibre!" - XCancel](https://xcancel.com/DevuanOrg/status/1935307141511794726) |
+| Illumarine | :white_check_mark: Supportive | [XLibre and the future of Illumarine/illumos - Illumarine Blog ](https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html) |
+| OpenMandriva  |  :white_check_mark: Supportive  | [OpenMandrivaAssociation/xlibre - Github](https://github.com/OpenMandrivaAssociation/xlibre) |
+| Stormux | :white_check_mark: Supportive | [Migration to Xlibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre/) |
+| Vipnix Linux | :white_check_mark: ISOs | [vipnix/livecd - Github](https://github.com/vipnix/livecd)<br>[LiveCD Vipnix - VIPNIX](https://vipnix.com.br/site/livecd-vipnix/) |
+| ... | :white_check_mark: Supportive | ... |
+
 
 ### Third-party support
 
