@@ -86,20 +86,22 @@ This section lists desktop environments and their support for X11.
 | Moksha | :question: but should | |
 | TDE | :question: but should | |
 | XFCE | :question: but should | |
+| ... | :question: but should | ... |
 
 A side note: Please feel free to change the status accordingly if you use one of the above mentioned desktop environments with XLibre.
 
 ### Future support for X11
 
 | DE | Remarks |
-|-|-|
-| :white_check_mark:&nbsp;**Cinnamon** | Cinnamon is X11 by default, with Cinnamon on wayland at an alpha stage and still a work in progress: https://forums.linuxmint.com/viewtopic.php?t=411761 |
-| :white_check_mark:&nbsp;**Enlightenment** | Enlightenment is a Window Manager, Compositor and Minimal Desktop for Linux (the primary platform), BSD and any other compatible UNIX system : https://www.enlightenment.org/ |
-| :white_check_mark: **MATE** | Similar to Cinnamon, MATE is X11 by default and has a WIP wayland session: https://github.com/mate-desktop/mate-wayland-session. |
-| :white_check_mark: **LXQt** | LXQt is is X11 by default and has a WIP wayland session. Sources: [1](https://lxqt-project.org/blog/2024/04/15/wayland_faq/) [2](https://lxqt-project.org/release/2024/11/05/release-lxqt-2-1-0/) |
-| :white_check_mark: **Moksha** | Moksha is a fork of Enlightenment release E17, and focuses on stability and low resource usage.: https://www.bodhilinux.com/w/moksha-guide/. |
-| :white_check_mark: **TDE** | The Trinity Desktop Environment (TDE) is X11 only and there are no publicly available plans to implement Wayland support |
-| :white_check_mark: **XFCE** | Similar to Cinnamon, XFCE is X11 by default and has a WIP wayland session: https://wiki.xfce.org/releng/wayland_roadmap. |
+| - | - |
+| :white_check_mark:&nbsp;**Cinnamon** | is X11 by default with work in progress Wayland support [(Source)](https://forums.linuxmint.com/viewtopic.php?t=411761) |
+| :white_check_mark:&nbsp;**Enlightenment** | is X11 by default with work in progress Wayland support (Sources [1](https://www.enlightenment.org) [2](https://www.enlightenment.org/about-wayland)) |
+| :white_check_mark: **MATE** | is X11 by default with work in progress Wayland support [(Source)](https://github.com/mate-desktop/mate-wayland-session) |
+| :white_check_mark: **LXQt** | is X11 by default with work in progress Wayland support (Sources: [1](https://lxqt-project.org/blog/2024/04/15/wayland_faq/) [2](https://lxqt-project.org/release/2024/11/05/release-lxqt-2-1-0/)) |
+| :white_check_mark: **Moksha** | Moksha is based on Enlightenment DR17 for X11 and supports Wayland clients [(Source)](https://github.com/JeffHoogland/moksha/blob/ccc2f64f37aad28b72aea14c14bbfdda5dd11cf1/configure.ac#L861) |
+| :white_check_mark: **TDE** | is X11 only without publicly available plans for Wayland support |
+| :white_check_mark: **XFCE** | is X11 by default with work in progress Wayland support [(Source)](https://wiki.xfce.org/releng/wayland_roadmap) |
+| :white_check_mark: **...** | ... |
 
 ### No future support for X11
 
@@ -124,7 +126,7 @@ This section lists display managers and their support for X11.
 
 | DM | DE | Works on Xlibre | Remarks |
 |-|-|-|-|
-| dtlogin | CDE | :question: but should | Rarely packaged by distributions, systemd logind free |
+| dtlogin | CDE | :question:&nbsp;but&nbsp;should | Rarely packaged by distributions, systemd logind free |
 | Entrance | Enlightenment | :question: but should | systemd logind free |
 | GDM | GNOME | :question: but should |  |
 | LightDM | (agnostic) | :question: but should |  |
