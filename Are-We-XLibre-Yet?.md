@@ -87,6 +87,8 @@ This section lists desktop environments and their support for X11.
 | TDE | :question: but should | |
 | XFCE | :question: but should | |
 
+A side note: Please feel free to change the status accordingly if you use one of the above mentioned desktop environments with XLibre.
+
 ### Future support for X11
 
 | DE | Remarks |
@@ -130,6 +132,8 @@ This section lists display managers and their support for X11.
 | TDM | TDE |  :question: but should | Rarely packaged by distributions, systemd logind free |
 | XDM | (agnostic) | :question: but should | |
 | ... | ... | :question: but should | ... |
+
+A side note: Please feel free to change the status accordingly if you use one of the above mentioned display managers with XLibre.
 
 ### No future support for X11
 
