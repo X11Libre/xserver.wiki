@@ -45,7 +45,6 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 | MidnightBSD | :exclamation: Not supportive | "not gonna do it" [(Source)](https://xcancel.com/midnightbsd/status/1939122911303909876) |
 | NixOS | :exclamation: Not supportive | The maintainers have little to no support for it. [(Source)](https://github.com/nixos/nixpkgs/issues/419940) |
 | Ubuntu | :exclamation: Not supportive | Removed X11 (had no choice since Gnome removed X11) [(Source)](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) |
-| Void Linux | :exclamation: Not supportive | "we do not package beta releases" [(Source)](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994252667) |
 | ... | :exclamation: Not supportive | ... |
 
 ### Unclear
@@ -61,6 +60,7 @@ There has been some discussion whether to create packages for XLibre but there i
 | OpenBSD | :question: Unclear | They have their own version of X.Org 7.7 called Xenocara [(Source)](https://www.xenocara.org/) |
 | openSUSE | :question: Unclear | There were some discussions on their forums. (Sources: [1](https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990) [2](https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11)) |
 | Slackware | :question: Unclear | Patrick Volkerding: "I try to keep an open mind." [(Source)](https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522) |
+| Void Linux | :question: Unclear | "Let's wait for some dust to settle ..." [(Source)](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994251545) |
 | ... | :question: Unclear | ... |
 
 ## Desktop environments
