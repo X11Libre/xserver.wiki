@@ -10,6 +10,7 @@ The maintainers of the distribution created packages for XLibre themselves and m
 | - | - | - |
 | Artix Linux | :white_check_mark:&nbsp;Pkgbuilds :white_check_mark:&nbsp;Binaries :white_check_mark:&nbsp;ISOs | [XlibreOnArtix - artix Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix)<br>[:speech_balloon: XLibre on Artix Linux Discussion](https://github.com/orgs/X11Libre/discussions/214) |
 | Devuan | :white_check_mark: Supportive | [@DevuanOrg: "Welcome XLibre!" - XCancel](https://xcancel.com/DevuanOrg/status/1935307141511794726) |
+| GhostBSD | :white_check_mark:&nbsp;Supportive | [Proposal](https://github.com/b-aaz/xlibre-ports/issues/9#issuecomment-3084730127)|
 | Illumarine | :white_check_mark: Supportive | [XLibre and the future of Illumarine/illumos - Illumarine Blog ](https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html) |
 | OpenMandriva  |  :white_check_mark: Supportive  | [OpenMandrivaAssociation/xlibre - Github](https://github.com/OpenMandrivaAssociation/xlibre) |
 | Stormux | :white_check_mark: Supportive | [Migration to Xlibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre/) |
