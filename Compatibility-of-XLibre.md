@@ -46,4 +46,5 @@ If you run into trouble using the proprietary Nvida driver with XLibre, please s
 * [Support for Xlibre - Graphics / Linux / Linux - NVIDIA Developer Forums](https://forums.developer.nvidia.com/t/support-for-xlibre/336200/2)
 * [Gentoo Forums :: View topic - Installed "Xlibre" and it doesn't work with Nvidia driver [Solved]](https://forums.gentoo.org/viewtopic-p-8866382.html)
 * [Nouveau vs Nvidia driver : r/kde - Reddit](https://www.reddit.com/r/kde/comments/1b1te9q/nouveau_vs_nvidia_driver/)
+* [Graphics devices & drivers · X11Libre/xserver Wiki](https://github.com/X11Libre/xserver/wiki/Graphics-devices-&-drivers)
 * [X11Libre/xf86-video-nouveau - Github](https://github.com/X11Libre/xf86-video-nouveau)
