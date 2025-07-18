@@ -1,6 +1,6 @@
 ## X Window System Protocol Version 11
 
-XLibre is a display server implementation of the [X Window System Protocol Version 11 - Wikipedia](https://en.wikipedia.org/wiki/X_Window_System_core_protocol) (X11). While XLibre changes its [ABI - Wikipedia](https://en.wikipedia.org/wiki/Application_binary_interface) in major versions, one of the project's main goals is to stay backwards compatible with the [API - Wikipedia](https://en.wikipedia.org/wiki/API) of the X11 protocol. So all existing X11 clients implementing this protocol are supposed to work with XLibre the same way as before.
+XLibre is a display server implementation of the [X Window System Protocol Version 11 - Wikipedia](https://en.wikipedia.org/wiki/X_Window_System_core_protocol) (X11). One of the project's main goals is to stay backwards compatible with the [API - Wikipedia](https://en.wikipedia.org/wiki/API) of the X11 protocol. So all existing X11 clients implementing this protocol are supposed to work with XLibre the same way as before.
 
 ## Xlib a.k.a. libX11 
 
