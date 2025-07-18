@@ -6,6 +6,8 @@ Welcome to the XLibre Server wiki!
 
 [Building XLibre](https://github.com/X11Libre/xserver/wiki/Building-XLibre)
 
+[Compatibility of XLibre](https://github.com/X11Libre/xserver/wiki/Compatibility-of-XLibre)
+
 [Graphics devices & drivers](https://github.com/X11Libre/xserver/wiki/Graphics-devices-&-drivers)
 
 [RPC refactoring and new (message‐based) transports](https://github.com/X11Libre/xserver/wiki/RPC-refactoring-and-new-(message%E2%80%90based)-transports)
