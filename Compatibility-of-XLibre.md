@@ -34,6 +34,10 @@ The whole situation would be *much* better if the Nvidia folks would just start 
 
 There is also an intentionally large warning in the `Xorg.{n}.log` when loading the proprietary Nvidia driver reminding you of this very fact.
 
+### Reporting success with Nvidia and XLibre
+
+If the proprietary Nvidia drivers work for you with XLibre then please consider to update the Nvidia-specific [Graphics devices & drivers section · X11Libre/xserver Wiki](https://github.com/X11Libre/xserver/wiki/Graphics-devices-&-drivers#nvidia) to help other users.
+
 ### Reporting problems with Nvidia and XLibre
 
 If you run into trouble using the proprietary Nvida driver with XLibre, please see the [list of known Nvidia related issues](https://github.com/X11Libre/xserver/issues?q=is%3Aissue%20label%3Anvidia) and report any new issues to [Issues · X11Libre/xserver](https://github.com/X11Libre/xserver/issues). Members of our community use the Nvidia drivers themselves and will do their best to solve any problems.
@@ -64,7 +68,7 @@ Quoting the [nv - X.org wiki](https://www.x.org/wiki/nv/):
 
 Please refer to the [NV man page - X.org](https://www.x.org/releases/current/doc/man/man4/nv.4.xhtml) to get a list of Nvidia graphics cards supported by this driver.
 
-The XLibre project questions whether this driver should remain in the source tree. Please join the discussion at [Is xfree86-video-nv driver really still needed ? · X11Libre · Discussion #193](https://github.com/orgs/X11Libre/discussions/193) if you have one of the graphics cards supported by this driver and still need it.
+The XLibre project questions whether this driver should remain in the source tree. Please join the discussion at [Is xfree86-video-nv driver really still needed ? · X11Libre · Discussion #193](https://github.com/orgs/X11Libre/discussions/193) if you use one of the graphics cards supported by this driver and still need it.
 
 ## References
 
