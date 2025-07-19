@@ -36,7 +36,7 @@ There is also an intentionally large warning in the `Xorg.{n}.log` when loading 
 
 ### Reporting success with Nvidia and XLibre
 
-If the proprietary Nvidia drivers work for you with XLibre then please consider to update the Nvidia-specific [Graphics devices & drivers section · X11Libre/xserver Wiki](https://github.com/X11Libre/xserver/wiki/Graphics-devices-&-drivers#nvidia) to help other users.
+If the proprietary Nvidia driver works for you with XLibre then please consider to update the Nvidia-specific [Graphics devices & drivers section · X11Libre/xserver Wiki](https://github.com/X11Libre/xserver/wiki/Graphics-devices-&-drivers#nvidia) to help other users.
 
 ### Reporting problems with Nvidia and XLibre
 
@@ -77,5 +77,5 @@ The XLibre project questions whether this driver should remain in the source tre
 * [Graphics devices & drivers · X11Libre/xserver Wiki](https://github.com/X11Libre/xserver/wiki/Graphics-devices-&-drivers)
 * [[xlibre] Re: Hardware / Software Interface - xlibre - FreeLists](https://www.freelists.org/post/xlibre/Hardware-Software-Interface,9)
 * [Support for Xlibre - Graphics / Linux / Linux - NVIDIA Developer Forums](https://forums.developer.nvidia.com/t/support-for-xlibre/336200/2)
-* [Gentoo Forums :: View topic - Installed "Xlibre" and it doesn't work with Nvidia driver [Solved]](https://forums.gentoo.org/viewtopic-p-8866382.html)
+* [Gentoo Forums :: View topic - Installed "Xlibre" and it doesn't work with Nvidia driver [Solved]](https://forums.gentoo.org/viewtopic-t-1174826.html)
 * [Nouveau vs Nvidia driver : r/kde - Reddit](https://www.reddit.com/r/kde/comments/1b1te9q/nouveau_vs_nvidia_driver/)
