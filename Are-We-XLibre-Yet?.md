@@ -29,6 +29,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 | FreeBSD | :white_check_mark:&nbsp;Ports :white_check_mark:&nbsp;Packages | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports)<br>[:speech_balloon: Porting X11Libre to FreeBSD - The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
 | Gentoo | :white_check_mark: Overlay | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo)<br>[:speech_balloon: XLibre on Gentoo Linux Discussion](https://github.com/orgs/X11Libre/discussions/216) |
 | macOS | :white_check_mark:&nbsp;Builds (XQuartz) | [add macos (xquartz) build job · X11Libre/xserver@f40afc8 - Github](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
+| NixOS | :building_construction:&nbsp;Ongoing | There is an effort to package XLibre for NixOS:  :speech_balloon:&nbsp;[Packaging XLibre in NixOS · X11Libre · Discussion #194](https://github.com/orgs/X11Libre/discussions/194) |
 | Slackware | :white_check_mark:&nbsp;SlackBuild + Sources | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild)<br>[:speech_balloon: XLibre on Slackware Linux Discussion](https://github.com/orgs/X11Libre/discussions/217) |
 | ... | :white_check_mark: Available | ... |
 
