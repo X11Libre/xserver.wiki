@@ -132,7 +132,7 @@ This section lists display managers and their support for X11.
 | Entrance | Enlightenment | :question: but should | systemd logind free |
 | GDM | GNOME | :question: but should |  |
 | LightDM | (agnostic) | :white_check_mark: works |  |
-| SDDM | KDE/LXQt | :question: but should |  |
+| SDDM | KDE/LXQt | :white_check_mark: works |  |
 | SLiM | (agnostic) | :white_check_mark: works | systemd logind free |
 | TDM | TDE |  :question: but should | Rarely packaged by distributions, systemd logind free |
 | XDM | (agnostic) | :question: but should | |
