@@ -15,6 +15,6 @@ As preparational step, the logic from the SProc's shall be moved into correspond
 
 ## phase out explicit initialization of struct xorg_list
 
-Since commit 9461072ab480aca86a0415eb6d6a3977492658c5, the struct xorg_list doesn't need to be explicitly initialized - having it cleared with zeros is enough. All calls on it will initiialize it on demand.
+Since commit [include: list.h: allow zero-initialization of struct xorg\_list · X11Libre/xserver@9461072](https://github.com/X11Libre/xserver/commit/9461072ab480aca86a0415eb6d6a3977492658c5), the struct xorg_list doesn't need to be explicitly initialized - having it cleared with zeros is enough. All calls on it will initiialize it on demand.
 
 Thus, we don't need to explicitly call xorg_list_init() anymore, if it's guaranteed that the struct had been zero'ed out before.
