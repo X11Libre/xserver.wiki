@@ -51,3 +51,8 @@ DESTDIR='<destdir>' meson install
 After the successful installation you can find the XLibre Xserver at `<destdir>/usr/local/bin/X`.
 
 WIP To run the Xserver you need some [drivers](https://github.com/orgs/X11Libre/repositories?q=xf86-) in the `<destdir>/usr/local/lib/xorg/modules/xlibre-...`.
+
+## References
+
+* [Xorg-Server-21.1.18 - Linux From Scratch](https://www.linuxfromscratch.org/blfs/view/svn/x/xorg-server.html)
+* [How to build and test Xlibre on Debian Sid : r/debian](https://www.reddit.com/r/debian/comments/1lmvtkb/comment/n0ao9ms/)
