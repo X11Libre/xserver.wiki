@@ -54,5 +54,6 @@ WIP To run the Xserver you need some [drivers](https://github.com/orgs/X11Libre/
 
 ## References
 
-* [Xorg-Server-21.1.18 - Linux From Scratch](https://www.linuxfromscratch.org/blfs/view/svn/x/xorg-server.html)
+* [How I compile and run software (e.g. XLibre) - Felipe Contreras](https://felipec.wordpress.com/2025/07/12/compilation/)
 * [How to build and test Xlibre on Debian Sid : r/debian](https://www.reddit.com/r/debian/comments/1lmvtkb/comment/n0ao9ms/)
+* [Xorg-Server-21.1.18 - Linux From Scratch](https://www.linuxfromscratch.org/blfs/view/svn/x/xorg-server.html)
