@@ -22,3 +22,13 @@ Thus, we don't need to explicitly call xorg_list_init() anymore, if it's guarant
 ## rename the Error() macro in xf86 parser
 
 The name isn't very clear - name should somehow tell that it's only specific to the xf86 config file parser
+
+## static size asserts for X11 protocol structs
+
+Traditionally, the X protocol headers have (manually written) sz_* defines for (network) sizes of the corresponding structs.
+Many places of the Xserver using the SIZEOF(typename) macro for retrieving them by given typename, but many others are directly using sizeof() operator.
+
+In general, the structs all should be properly padded, so SIZEOF() and sizeof() should match, and we're free to use sizeof() everywhere.
+But just as a precaution (in case there's a bug in X11 protocol headers), there should be compile-time asserts for that.
+
+See: https://github.com/X11Libre/xserver/pull/403
