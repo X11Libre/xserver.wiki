@@ -12,7 +12,7 @@ If Xorg decides to stop maintaining XLib, the XLibre project will consider forki
 
 For each type of graphics card or input device there usually is a Device Dependent X (DDX) driver. In XLibre, these drivers have been forked from the X.org drivers to further improve and adapt them to the changes in the XLibre [ABI - Wikipedia](https://en.wikipedia.org/wiki/Application_binary_interface). Please always use the XLibre drivers from the [XLibre Github repositories](https://github.com/orgs/X11Libre/repositories?q=xf86-) to ensure compatibility with the XLibre Xserver.
 
-The ABIs of the XLibre Xserver are versioned and loadable modules such as the DDX drivers will not be loaded by default if the version number is found to be incompatible with the Xserver. This version number will be increased by every major release of the XLibre Xserver. Please see [Appendix A: List of XLibre Drivers](#appendix-a-list-of-xlibre-driver-repositories).
+The ABIs of the XLibre Xserver are versioned and loadable modules such as the DDX drivers will not be loaded by default if the version number is found to be incompatible with the Xserver. This version number will be increased by every major release of the XLibre Xserver. Please see [Appendix A: List of XLibre Drivers](#appendix-a-list-of-xlibre-drivers).
 
 ## Nvidia proprietary driver
 
