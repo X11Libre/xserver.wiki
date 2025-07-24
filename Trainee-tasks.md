@@ -32,3 +32,7 @@ In general, the structs all should be properly padded, so SIZEOF() and sizeof() 
 But just as a precaution (in case there's a bug in X11 protocol headers), there should be compile-time asserts for that.
 
 See: https://github.com/X11Libre/xserver/pull/403
+
+## documentation
+
+* fbdevhw's FRAMEBUFFER environment variable (-> manpage ?)
