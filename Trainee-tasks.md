@@ -33,6 +33,7 @@ But just as a precaution (in case there's a bug in X11 protocol headers), there 
 
 See: https://github.com/X11Libre/xserver/pull/403
 
-## documentation
+## fbdevhw
 
-* fbdevhw's FRAMEBUFFER environment variable (-> manpage ?)
+* document fbdevhw's FRAMEBUFFER environment variable (-> manpage ?)
+* add global config (xorg.conf) option for this (not device specific, but really global)
