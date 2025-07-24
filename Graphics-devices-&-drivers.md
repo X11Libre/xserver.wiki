@@ -33,3 +33,7 @@ Those that are working with several drivers shall have separate entries.
 
 | Model | Driver | Remarks |
 |-|-|-|
+
+
+## References
+* [List of GPUs supported by Legacy GPU driver series - NVIDIA](https://www.nvidia.com/en-us/drivers/unix/legacy-gpu/)
