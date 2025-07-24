@@ -17,30 +17,24 @@ There are quite a few dependencies that must be available before building the XL
 ### Dependencies for XLibre Xserver on Debian/Devuan
 
 ```shell
-apt-get install git autoconf automake autopoint make pkg-config:amd64 byacc \
-flex gcc gettext gperf m4 libncurses5 libncurses5-dev perl intltool \
-libpng16-16 libpng-dev llvm llvm-dev libtalloc2 libtalloc-dev zlib1g \
-zlib1g-dev libgbm1 libgbm-dev libmtdev-dev libmtdev1 libudev1 libudev-dev \
-libgcrypt11 libgcrypt-dev fontconfig libfreetype6 libfreetype6-dev asciidoc \
-doxygen xmlto xsltproc libpixman-1-0 libpixman-1-dev libevdev2 libevdev-dev \
-x11proto-dev libxcb-util-dev libxcb-shape0 libxcb-shape0-dev libxcb-icccm4 \
-libxcb-icccm4-dev libxcb-xkb1 libxcb-xkb-dev libxcb-xinput0 libxcb-xinput-dev \
-libxcb-damage0 libxcb-damage0-dev libxcb-sync1 libxcb-sync-dev \
-libxcb-image0-dev libxcb-image0
+apt-get install 11proto-dev xtrans-dev libpixman-1-dev libxkbcommon-x11-dev \
+libxfont-dev libxcvt-dev libdrm-dev libeproxy-dev libepoxy-dev \
+x11proto-present-dev x11proto-dev libxkbfile-dev libudev-dev libxshmfence-dev \
+libbsd-dev x11proto-xf86dri-dev libgl1-mesa-dev libglu-mesa-dev \
+libglu1-mesa-dev libgl-dev libdrm-dev xutils-dev
 ```
-Source: https://www.freelists.org/post/xlibre/Compiling-xlibre-DebianDevuan-package-dependencies
 
 ## Building from Source
 
-After unpacking the sources, change into the source directory and run the [Meson](https://mesonbuild.com) build tool:
+After cloning the [Xserver repository](https://github.com/X11Libre/xserver.git) or unpacking the sources, change into the source directory and run the [Meson](https://mesonbuild.com) build tool:
 
 ```shell
 cd "<source dir of xserver>"
-meson setup build "<options>"
+meson setup <prefix> build <meson_options>
 ninja -C build
 ```
 
-You may specify the `<options>` like so: `-Dxvfb=false`. Please see the file [`meson_options.txt`](https://github.com/X11Libre/xserver/blob/master/meson_options.txt) for a list of available options.
+You may specify the install `<prefix>` with for example `--prefix="$(pwd)/image"` and add build time [`<meson_options>`](https://github.com/X11Libre/xserver/blob/master/meson_options.txt) like so: `-Dxnest=false`.
 
 ## Installing the Built Artifacts
 
@@ -50,15 +44,9 @@ After compiling the sources you can install the compiled binaries by running:
 sudo ninja -C build install
 ```
 
-In case you run this command as an unpriviliged user, the meson script will ask you to run [`sudo`](https://www.sudo.ws/). Alternatively you may also specify a [destination directory](https://mesonbuild.com/Installing.html) for the installation by running:
+After the successful installation you can find the XLibre Xserver at `<prefix>/usr/local/bin/X`.
 
-```shell
-DESTDIR='<destdir>' meson install
-```
-
-After the successful installation you can find the XLibre Xserver at `<destdir>/usr/local/bin/X`.
-
-WIP To run the Xserver you need some [drivers](https://github.com/orgs/X11Libre/repositories?q=xf86-) in the `<destdir>/usr/local/lib/xorg/modules/xlibre-...`.
+WIP To run the Xserver you need some [drivers](https://github.com/orgs/X11Libre/repositories?q=xf86-) in the `<prefix>/usr/local/lib/xorg/modules/xlibre-...`.
 
 ## References
 
