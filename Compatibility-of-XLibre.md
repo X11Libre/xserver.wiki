@@ -24,7 +24,7 @@ Section "ServerFlags"
 EndSection
 ```
 
-This forces the Nvidia driver to be loaded, even if it was compiled for a different ABI version, which is the case with XLibre.
+This forces the Nvidia driver to be loaded, even if it was compiled for a different ABI version, which is the case with XLibre. Please be advised that this setting allows any modules built for a different, potentially incompatible version of the X server to load, not only the proprietary Nvidia driver. There is already a feature request to [Make ServerFlags IgnoreABI setting driver-specific · Issue #447 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/447).
 
 ### A note from the XLibre developers
 
