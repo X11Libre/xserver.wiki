@@ -82,7 +82,7 @@ The XLibre project questions whether this driver should remain in the source tre
 
 ## Appendix A: List of XLibre Drivers
 
-Since Redhat had deleted and banned all X11Libre repositories from freedesktop.org, the driver repositories are now moved to GitHub.
+Since Redhat deleted and banned all XLibre repositories from freedesktop.org, the driver repositories are now available at the XLibre GitHub project.
 
 | Driver Git repository | Release tag |
 | --- | --- |
