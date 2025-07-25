@@ -87,7 +87,7 @@ This section lists desktop environments and their support for X11.
 | MATE | :white_check_mark: works | |
 | Moksha | :question: but should | |
 | TDE | :question: but should | |
-| XFCE | :question: but should | |
+| XFCE | :white_check_mark: works | |
 | ... | :question: but should | ... |
 
 A side note: Please feel free to change the status accordingly if you use one of the above mentioned desktop environments with XLibre.
