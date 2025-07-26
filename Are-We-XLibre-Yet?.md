@@ -86,7 +86,7 @@ This section lists desktop environments and their support for X11.
 | LXQt | :question: but should | |
 | MATE | :white_check_mark: works | |
 | Moksha | :question: but should | |
-| TDE | :question: but should | |
+| TDE | ✅  | |
 | XFCE | :white_check_mark: works | |
 | ... | :question: but should | ... |
 
