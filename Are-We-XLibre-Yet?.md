@@ -86,7 +86,7 @@ This section lists desktop environments and their support for X11.
 | LXQt | :question: but should | |
 | MATE | :white_check_mark: works | |
 | Moksha | :question: but should | |
-| TDE | ✅  | |
+| TDE | ✅ works | |
 | XFCE | :white_check_mark: works | |
 | ... | :question: but should | ... |
 
@@ -134,7 +134,7 @@ This section lists display managers and their support for X11.
 | LightDM | (agnostic) | :white_check_mark: works |  |
 | SDDM | KDE/LXQt | :white_check_mark: works |  |
 | SLiM | (agnostic) | :white_check_mark: works | systemd logind free |
-| TDM | TDE |  :white_check_mark: | Rarely packaged by distributions but third-party packages [availabe](https://wiki.trinitydesktop.org/Category:Documentation#Installing_from_a_Package_Manager), systemd logind free (though supports both systemd and elogind). |
+| TDM | TDE |  :white_check_mark: works | Rarely packaged by distributions but third-party packages [availabe](https://wiki.trinitydesktop.org/Category:Documentation#Installing_from_a_Package_Manager), systemd logind free (though supports both systemd and elogind). |
 | XDM | (agnostic) | :question: but should | |
 | ... | ... | :question: but should | ... |
 
