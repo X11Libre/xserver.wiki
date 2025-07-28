@@ -1,1 +1,13 @@
-Empty for now!
+# What is this?
+
+This is a central hub for useful quick information about different platforms that XLibre runs on.
+
+# FreeBSD
+## udev support:
+Udev APIs are supported by [a wrapper](https://github.com/wulf7/libudev-devd) around [devd](https://man.freebsd.org/cgi/man.cgi?query=devd&apropos=0&sektion=0&manpath=FreeBSD+14.3-RELEASE+and+Ports&arch=default&format=html).
+## Filesystem hierarchy. [hier(7)](https://man.freebsd.org/cgi/man.cgi?query=hier&apropos=0&sektion=0&manpath=FreeBSD+14.3-RELEASE+and+Ports&arch=default&format=html)
+### Prefix:
+
+* All 3rd party packages get installed to /usr/local/ (XLibre is a 3rd party package).
+* The 3rd party include and lib files are also installed in /usr/local/lib and /usr/local/include/.
+
