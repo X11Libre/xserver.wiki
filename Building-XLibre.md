@@ -1,4 +1,4 @@
-This page will describe how to obtain the XLibre Xserver from your distribution and how to build it from source.
+This page will describe how to obtain the XLibre Xserver from your distribution and how to build it from source. If you are unsure whether to add something or make a change to this page, just [talk about it](https://github.com/orgs/X11Libre/discussions/269).
 
 Please bear with us that the content here is a **work in progress (WIP)**. If you already built the XLibre Xserver from source then please feel free to add the missing parts.
 
