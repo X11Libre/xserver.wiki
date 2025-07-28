@@ -1,4 +1,4 @@
-A yet unsorted whishlist
+A yet unsorted whishlist. If you are unsure whether to add something or make a change to this page, just [talk about it](https://github.com/orgs/X11Libre/discussions/267).
 
 ## CI
 
