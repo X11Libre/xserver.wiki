@@ -1,3 +1,5 @@
+This page is about the compatibility aspects of XLibre. If you are unsure whether to add something or make a change to this page, just [talk about it](https://github.com/orgs/X11Libre/discussions/270).
+
 ## X Window System Protocol Version 11
 
 XLibre is a display server implementation of the [X Window System Protocol Version 11 - Wikipedia](https://en.wikipedia.org/wiki/X_Window_System_core_protocol) (X11). One of the project's main goals is to stay backwards compatible with the [API - Wikipedia](https://en.wikipedia.org/wiki/API) of the X11 protocol. So all existing X11 clients implementing this protocol are supposed to work with XLibre the same way as before.
