@@ -1,5 +1,6 @@
-Collection of task that can be done by new contributors.
-Feel free to work on them, send draft PRs so we can discuss it.
+This page represents a collection of tasks that can be done by new contributors. If you are unsure whether to add something or make a change to this page, just [talk about it](https://github.com/orgs/X11Libre/discussions/274).
+
+Feel free to work on them, send draft PRs so we can discuss it. 
 
 ### c99 style variable declarations
 
