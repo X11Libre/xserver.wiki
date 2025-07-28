@@ -1,5 +1,5 @@
 This page shall collect supported graphics devices and XLibre drivers that are supporting them.
-Those that are working with several drivers shall have separate entries.
+Those that are working with several drivers shall have separate entries. If you are unsure whether to add something or make a change to this page, just [talk about it](https://github.com/orgs/X11Libre/discussions/272).
 
 ## AMD
 
