@@ -1,6 +1,6 @@
 # What is this?
 
-This is a central hub for useful quick information about different platforms that XLibre runs on.
+This is a central hub for useful quick information about different platforms that XLibre runs on. If you are unsure whether to add something or make a change to this page, just [talk about it](https://github.com/orgs/X11Libre/discussions/271).
 
 # FreeBSD
 ## udev support:
