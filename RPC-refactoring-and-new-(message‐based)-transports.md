@@ -1,3 +1,5 @@
+This page is about the refactoring of the RPC system in XLibre and new message based transports. If you are unsure whether to add something or make a change to this page, just [talk about it](https://github.com/orgs/X11Libre/discussions/273).
+
 The current RPC implementation is very complex and mostly open-coded, especially due variable sized structures (often w/o any hard upper bound) and byte-swapping. That's making the code hard to understand and adding message-based transports (eg. shared memory, infiniband, ...) very hard to implement.
 
 One of many complicating aspects is that a header field needs to be set to the amount of protocol units (=4 bytes) of the actual payload - right now we've got a lot of extra logic for computing the actual space needed before we can start constructing or sending the payload piece by piece. Various places using different techniques for this (some even have their own buffering or sg-list mechanisms). Another one is some places (eg. xkb) sometimes need to send nested replies.
