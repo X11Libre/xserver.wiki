@@ -12,7 +12,6 @@ The maintainers of the distribution announced or created packages for XLibre the
 | :white_check_mark: | **Artix Linux** | [XlibreOnArtix - artix Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/214) |
 | :white_check_mark: | **Devuan** | Announced [@DevuanOrg "Welcome XLibre!" - XCancel](https://xcancel.com/DevuanOrg/status/1935307141511794726) |
 | :white_check_mark: | **GhostBSD** | Announced [interest in packaging](https://github.com/b-aaz/xlibre-ports/issues/9#issuecomment-3084730127)|
-| :white_check_mark: | **Illumarine** | Announced [XLibre and the future of Illumarine - Illumarine Blog ](https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html) |
 | :white_check_mark: | **OpenMandriva** | [OpenMandrivaAssociation/xlibre - Github](https://github.com/OpenMandrivaAssociation/xlibre) |
 | :white_check_mark: | **Stormux** | Announced [Migration to Xlibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre/) |
 | :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - Github](https://github.com/vipnix/livecd) |
@@ -60,6 +59,7 @@ There has been some discussion whether to create packages for XLibre but there i
 | - | - | - |
 | :question: | Debian | Discussions on their forums indicate they will take a wait and see approach ([Source](https://forums.debian.net/viewtopic.php?t=162963)) |
 | :question: | helloSystem | Consideration of XLibre requested ([Source](https://github.com/helloSystem/iso/issues/575)) |
+| :question: | Illumarine | Announced XLibre support, but lost his complete equipment (Sources: [1](https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html) [2](https://xcancel.com/IllumarineOS/status/1950001592528195873#m)) |
 | :question: | Linux Mint | "Let us wait and see how things will evolve." ([Source](https://forums.linuxmint.com/viewtopic.php?t=448452)) |
 | :question: | MX Linux | "Topic Locked - out of control" ([Source](https://forum.mxlinux.org/viewtopic.php?p=823169#p823169)) |
 | :question: | OpenBSD | They have Xenocara, a X.Org 7.7 variant ([Source](https://www.xenocara.org/)) |
