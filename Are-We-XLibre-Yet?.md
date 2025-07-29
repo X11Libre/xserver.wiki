@@ -25,7 +25,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
 | :white_check_mark: | **All Arch Distros** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
-| :white_check_mark: | **Arch Linux AUR** | PKGBUILDS only, [xlibre-server - Arch User Repository (AUR)](https://aur.archlinux.org/packages/xlibre-server-common) |
+| :white_check_mark: | **Arch Linux AUR** | PKGBUILDS only, [xlibre-server - AUR](https://aur.archlinux.org/packages/xlibre-server-common) |
 | :white_check_mark: | **FreeBSD** | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
 | :white_check_mark: | **Gentoo** | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/216) |
 | :white_check_mark: | **macOS** | Builds (XQuartz) [X11Libre/xserver@f40afc8 - Github](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
@@ -40,7 +40,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
 | :no_entry: | Alpine Linux | Rejected for political reasons (Sources: [1](https://irclogs.alpinelinux.org/%23alpine-devel-2025-06.log) [2](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) [3](https://social.treehouse.systems/@ariadne/114768921289154195)) |
-| :no_entry: | Bazzite | "X11 has been removed, it will not be coming back..." ([Source](https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/)) |
+| :no_entry: | Bazzite | "X11 has been removed, ... not coming back..." ([Source](https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/)) |
 | :no_entry: | Chimera&nbsp;Linux | They have called XLibre maintainers names. ([Source](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF)) |
 | :no_entry: | Fedora | Rejected proposal to replace X.Org with XLibre ([Source](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330)) |
 | :no_entry: | Kubuntu | Removed X11 default session for new installs ([Source](https://www.neowin.net/news/end-of-an-era-kubuntu-is-removing-default-support-for-x11-in-new-installs/)) |
@@ -59,7 +59,7 @@ There has been some discussion whether to create packages for XLibre but there i
 | - | - | - |
 | :question: | Debian | Discussions on their forums indicate they will take a wait and see approach ([Source](https://forums.debian.net/viewtopic.php?t=162963)) |
 | :question: | helloSystem | Consideration of XLibre requested ([Source](https://github.com/helloSystem/iso/issues/575)) |
-| :question: | Illumarine | Announced XLibre support, but lost his complete equipment (Sources: [1](https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html) [2](https://xcancel.com/IllumarineOS/status/1950001592528195873#m)) |
+| :question: | Illumarine | The lead developer lost his equipment. (Sources: [1](https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html) [2](https://xcancel.com/IllumarineOS/status/1950001592528195873#m)) |
 | :question: | Linux Mint | "Let us wait and see how things will evolve." ([Source](https://forums.linuxmint.com/viewtopic.php?t=448452)) |
 | :question: | MX Linux | "Topic Locked - out of control" ([Source](https://forum.mxlinux.org/viewtopic.php?p=823169#p823169)) |
 | :question: | OpenBSD | They have Xenocara, a X.Org 7.7 variant ([Source](https://www.xenocara.org/)) |
@@ -101,7 +101,7 @@ A side note: Please feel free to change the status accordingly if you use one of
 | :white_check_mark: | **Enlightenment** | X11 by default, Wayland support WIP (Sources [1](https://www.enlightenment.org) [2](https://www.enlightenment.org/about-wayland)) |
 | :white_check_mark: | **MATE** | X11 by default, Wayland support WIP ([Source](https://github.com/mate-desktop/mate-wayland-session)) |
 | :white_check_mark: | **LXQt** | X11 by default, Wayland support WIP (Sources: [1](https://lxqt-project.org/blog/2024/04/15/wayland_faq/) [2](https://lxqt-project.org/release/2024/11/05/release-lxqt-2-1-0/)) |
-| :white_check_mark: | **Moksha** | based on Enlightenment DR17 for X11, supports Wayland clients ([Source](https://github.com/JeffHoogland/moksha/blob/ccc2f64f37aad28b72aea14c14bbfdda5dd11cf1/configure.ac#L861)) |
+| :white_check_mark: | **Moksha** | X11 by default, supports Wayland clients ([Source](https://github.com/JeffHoogland/moksha/blob/ccc2f64f37aad28b72aea14c14bbfdda5dd11cf1/configure.ac#L861)) |
 | :white_check_mark: | **TDE** | X11 by default, no public plans for Wayland support |
 | :white_check_mark: | **XFCE** | X11 by default, Wayland support WIP ([Source](https://wiki.xfce.org/releng/wayland_roadmap)) |
 | :white_check_mark: | **...** | ... |
@@ -152,7 +152,7 @@ A side note: Please feel free to change the status accordingly if you use one of
 
 | &nbsp; | DM | DE | Remarks |
 | - | - | - | - |
-| :question: | SDDM | KDE | SDDM will be replaced by the Plasma Login Manager in KDE Plasma 7 ([Source](https://blog.davidedmundson.co.uk/blog/a-roadmap-for-a-modern-plasma-login-manager/)). But the Plasma Login Manager may still be able to start an X11 session. ([Source](https://invent.kde.org/plasma/plasma-login-manager/-/blob/752fcbd2bc8e1009601b798668ea74447b771c47/CMakeLists.txt#L127)) |
+| :question: | SDDM | KDE | to be replaced by Plasma Login Manager (PLM) in KDE Plasma 7, but PLM may support X11 sessions (Sources [1](https://blog.davidedmundson.co.uk/blog/a-roadmap-for-a-modern-plasma-login-manager/) [2](https://invent.kde.org/plasma/plasma-login-manager/-/blob/752fcbd2bc8e1009601b798668ea74447b771c47/CMakeLists.txt#L127)) |
 | :question: | ... | ... | ... |
 
 
