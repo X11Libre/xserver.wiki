@@ -134,7 +134,7 @@ This section lists display managers and their support for X11.
 | LightDM | (agnostic) | :white_check_mark: works |  |
 | SDDM | KDE/LXQt | :white_check_mark: works |  |
 | SLiM | (agnostic) | :white_check_mark: works | systemd logind free |
-| TDM | TDE |  :white_check_mark: works | Available through hird-party packages [availabe](https://wiki.trinitydesktop.org/Category:Documentation#Installing_from_a_Package_Manager) |
+| TDM | TDE |  :white_check_mark: works | Available through [third-party packages](https://wiki.trinitydesktop.org/Category:Documentation#Installing_from_a_Package_Manager) |
 | XDM | (agnostic) | :question: but should | |
 | ... | ... | :question: but should | ... |
 
