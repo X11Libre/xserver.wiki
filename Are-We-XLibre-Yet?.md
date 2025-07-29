@@ -42,7 +42,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 | - | - | - |
 | :no_entry: | Alpine Linux | Rejected for political reasons (Sources: [1](https://irclogs.alpinelinux.org/%23alpine-devel-2025-06.log) [2](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) [3](https://social.treehouse.systems/@ariadne/114768921289154195)) |
 | :no_entry: | Bazzite | "X11 has been removed, it will not be coming back..." ([Source](https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/)) |
-| :no_entry: | Chimera Linux | They have called XLibre maintainers names. ([Source](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF)) |
+| :no_entry: | Chimera&nbsp;Linux | They have called XLibre maintainers names. ([Source](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF)) |
 | :no_entry: | Fedora | Rejected proposal to replace X.Org with XLibre ([Source](https://discussion.fedoraproject.org/t/f43-change-proposal-x11libre-system-wide/156330)) |
 | :no_entry: | Kubuntu | Removed X11 default session for new installs ([Source](https://www.neowin.net/news/end-of-an-era-kubuntu-is-removing-default-support-for-x11-in-new-installs/)) |
 | :no_entry: | MidnightBSD | "It has absolutely nothing to do with DEI..." ([Source](https://xcancel.com/midnightbsd/status/1939122911303909876)) |
@@ -58,12 +58,12 @@ There has been some discussion whether to create packages for XLibre but there i
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
-| :question: | Debian | Discussions on Debian forums indicate they will take a wait and see approach, with any potential adoption not likely occurring before Debian 14 ([Source](https://forums.debian.net/viewtopic.php?t=162963)) |
+| :question: | Debian | Discussions on their forums indicate they will take a wait and see approach ([Source](https://forums.debian.net/viewtopic.php?t=162963)) |
 | :question: | helloSystem | Consideration of XLibre requested ([Source](https://github.com/helloSystem/iso/issues/575)) |
 | :question: | Linux Mint | "Let us wait and see how things will evolve." ([Source](https://forums.linuxmint.com/viewtopic.php?t=448452)) |
 | :question: | MX Linux | "Topic Locked - out of control" ([Source](https://forum.mxlinux.org/viewtopic.php?p=823169#p823169)) |
-| :question: | OpenBSD | They have their own version of X.Org 7.7 called Xenocara ([Source](https://www.xenocara.org/)) |
-| :question: | openSUSE | There were some discussions on their forums. (Sources: [1](https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990) [2](https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11)) |
+| :question: | OpenBSD | They have Xenocara, a X.Org 7.7 variant ([Source](https://www.xenocara.org/)) |
+| :question: | openSUSE | There were discussions on their forums. (Sources: [1](https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990) [2](https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11)) |
 | :question: | Slackware | Patrick Volkerding: "I try to keep an open mind." ([Source](https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522)) |
 | :question: | Void Linux | "Let's wait for some dust to settle ..." ([Source](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994251545)) |
 | :question: | Ubuntu&nbsp;MATE | "X11/Xorg will still be available for 25.10 & is expected for 26.04 LTS if you're using other desktop/WMs." ([Source](https://ubuntu-mate.community/t/ubuntu-joins-the-movement-x11-officially-being-phased-out/29460/4)) |
@@ -80,15 +80,15 @@ This section lists desktop environments and their support for X11 and XLibre.
 | &nbsp; | DE | Remarks |
 | - | - | - |
 | :question: |  Budgie |  should work |
-| :white_check_mark: | **Cinnamon** | works |
+| :white_check_mark: | **Cinnamon** | - |
 | :question: | Enlightenment | should work |
 | :question: | GNOME | should work | |
 | :white_check_mark: | **KDE** | KDE lists XLibre as [Packages to avoid installing](https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing) |
 | :question: | LXQt | should work |
-| :white_check_mark: | **MATE** | works |
+| :white_check_mark: | **MATE** | - |
 | :question: | Moksha | should work |
-| :white_check_mark: | **TDE** | works |
-| :white_check_mark: | **XFCE** | works |
+| :white_check_mark: | **TDE** | - |
+| :white_check_mark: | **XFCE** | - |
 | :question: | ... | should work |
 
 A side note: Please feel free to change the status accordingly if you use one of the above mentioned desktop environments with XLibre.
@@ -102,7 +102,7 @@ A side note: Please feel free to change the status accordingly if you use one of
 | :white_check_mark: | **MATE** | X11 by default, Wayland support WIP ([Source](https://github.com/mate-desktop/mate-wayland-session)) |
 | :white_check_mark: | **LXQt** | X11 by default, Wayland support WIP (Sources: [1](https://lxqt-project.org/blog/2024/04/15/wayland_faq/) [2](https://lxqt-project.org/release/2024/11/05/release-lxqt-2-1-0/)) |
 | :white_check_mark: | **Moksha** | based on Enlightenment DR17 for X11, supports Wayland clients ([Source](https://github.com/JeffHoogland/moksha/blob/ccc2f64f37aad28b72aea14c14bbfdda5dd11cf1/configure.ac#L861)) |
-| :white_check_mark: | **TDE** | X11 by default, no publicly available plans for Wayland support |
+| :white_check_mark: | **TDE** | X11 by default, no public plans for Wayland support |
 | :white_check_mark: | **XFCE** | X11 by default, Wayland support WIP ([Source](https://wiki.xfce.org/releng/wayland_roadmap)) |
 | :white_check_mark: | **...** | ... |
 
@@ -111,8 +111,8 @@ A side note: Please feel free to change the status accordingly if you use one of
 | &nbsp; | DE | Remarks |
 | - | - | - |
 | :no_entry: | Budgie | Budgie 10.10+ will be Wayland only ([Source](https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905)) |
-| :no_entry: | GNOME | GNOME 50 will be Wayland only ([Source](https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/)) |
-| :no_entry: | KDE | KDE Plasma 7 will be Wayland only ([Source](https://pointieststick.com/2025/06/21/about-plasmas-x11-session/)) |
+| :no_entry: | GNOME | GNOME 50+ will be Wayland only ([Source](https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/)) |
+| :no_entry: | KDE | KDE Plasma 7+ will be Wayland only ([Source](https://pointieststick.com/2025/06/21/about-plasmas-x11-session/)) |
 | :no_entry: | ... | ... |
 
 ### Unclear support for X11
@@ -132,9 +132,9 @@ This section lists display managers and their support for X11 and XLibre.
 | :question: | dtlogin | CDE | should work, rarely packaged by distributions, systemd logind free |
 | :question: | Entrance | Enlightenment | should work, systemd logind free |
 | :question: | GDM | GNOME | should work |
-| :white_check_mark: | **LightDM** | (agnostic) | works |  |
-| :white_check_mark: | **SDDM** | KDE/LXQt | works |  |
-| :white_check_mark: | **SLiM** | (agnostic) | works | systemd logind free |
+| :white_check_mark: | **LightDM** | (agnostic) | - |  |
+| :white_check_mark: | **SDDM** | KDE/LXQt | - |  |
+| :white_check_mark: | **SLiM** | (agnostic) | systemd logind free |
 | :white_check_mark: | **TDM** | TDE | Available through [third-party packages](https://wiki.trinitydesktop.org/Category:Documentation#Installing_from_a_Package_Manager) |
 | :question: | XDM | (agnostic) | should work |
 | :question: | ... | ... | should work |
@@ -145,7 +145,7 @@ A side note: Please feel free to change the status accordingly if you use one of
 
 | &nbsp; | DM | DE | Remarks |
 | - | - | - | - |
-| :no_entry: | GDM | GNOME | GNOME 50 will be Wayland only ([Source](https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/)) |
+| :no_entry: | GDM | GNOME | GNOME 50+ will be Wayland only ([Source](https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/)) |
 | :no_entry: | ... | ... | ... |
 
 ### Unclear future support for X11
