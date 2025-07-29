@@ -131,8 +131,8 @@ This section lists display managers and their support for X11 and XLibre.
 | - | - | - | - |
 | :question: | dtlogin | CDE | should work, rarely packaged by distributions, systemd logind free |
 | :question: | Entrance | Enlightenment | should work, systemd logind free |
-| :question: | GDM | GNOME | should work |
-| :white_check_mark: | **LightDM** | (agnostic) | - |  |
+| :white_check_mark: | **GDM** | GNOME | - |
+| :white_check_mark: | **LightDM** | (agnostic) | - |
 | :white_check_mark: | **SDDM** | KDE/LXQt | - |  |
 | :white_check_mark: | **SLiM** | (agnostic) | systemd logind free |
 | :white_check_mark: | **TDM** | TDE | Available through [third-party packages](https://wiki.trinitydesktop.org/Category:Documentation#Installing_from_a_Package_Manager) |
