@@ -84,7 +84,7 @@ This section lists desktop environments and their support for X11 and XLibre.
 | :question: | Enlightenment | should work |
 | :question: | GNOME | should work | |
 | :white_check_mark: | **KDE** | KDE lists XLibre as [Packages to avoid installing](https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing) |
-| :question: | LXQt | should work |
+| :white_check_mark: | **LXQt** | - |
 | :white_check_mark: | **MATE** | - |
 | :question: | Moksha | should work |
 | :white_check_mark: | **TDE** | - |
@@ -136,7 +136,7 @@ This section lists display managers and their support for X11 and XLibre.
 | :white_check_mark: | **SDDM** | KDE/LXQt | - |  |
 | :white_check_mark: | **SLiM** | (agnostic) | systemd logind free |
 | :white_check_mark: | **TDM** | TDE | Available through [third-party packages](https://wiki.trinitydesktop.org/Category:Documentation#Installing_from_a_Package_Manager) |
-| :white_check_mark: | XDM | (agnostic) | - |
+| :white_check_mark: | **XDM** | (agnostic) | - |
 | :question: | ... | ... | should work |
 
 A side note: Please feel free to change the status accordingly if you use one of the above mentioned display managers with XLibre.
