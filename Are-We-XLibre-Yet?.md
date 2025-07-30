@@ -118,7 +118,7 @@ A side note: Please feel free to change the status accordingly if you use one of
 
 | &nbsp; | DE | Remarks |
 | - | - | - |
-| :question: | **Enlightenment** | X11 by default, but planned to be discontinued at some point, Wayland support WIP. (Sources [1](https://www.enlightenment.org) [2](https://www.enlightenment.org/about-wayland) [3](https://www.enlightenment.org/about)) |
+| :question: | Enlightenment | X11 by default, but planned to be discontinued at some point, Wayland support WIP. (Sources [1](https://www.enlightenment.org) [2](https://www.enlightenment.org/about-wayland) [3](https://www.enlightenment.org/about)) |
 | :question: | ... | ... |
 
 ## Display Managers
