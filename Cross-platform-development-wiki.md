@@ -10,4 +10,9 @@ Udev APIs are supported by [a wrapper](https://github.com/wulf7/libudev-devd) ar
 
 * All 3rd party packages get installed to /usr/local/ (XLibre is a 3rd party package).
 * The 3rd party include and lib files are also installed in /usr/local/lib and /usr/local/include/.
+## APIs:
+### epoll
+`epoll` is available on FreeBSD through [libepoll-shim](https://github.com/jiixyj/epoll-shim) which is a wrapper around the native [kqueue](https://man.freebsd.org/cgi/man.cgi?query=kqueue&apropos=0&sektion=0&manpath=FreeBSD+14.3-RELEASE+and+Ports&arch=default&format=html) facilities.
+
+**IMPORTANT NOTE**: The epoll.h header is located at /usr/local/libepoll-shim/sys/epoll.h, this means that the path /usr/local/libepoll-shim/ should be added to the compiler include search paths when using this header.
 
