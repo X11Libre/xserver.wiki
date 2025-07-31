@@ -12,7 +12,7 @@ The maintainers of the distribution announced or created packages for XLibre the
 | :white_check_mark: | **Artix Linux** | [XlibreOnArtix - artix Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/214) |
 | :white_check_mark: | **Devuan** | Announced [@DevuanOrg "Welcome XLibre!" - XCancel](https://xcancel.com/DevuanOrg/status/1935307141511794726) |
 | :white_check_mark: | **GhostBSD** | Announced [interest in packaging](https://github.com/b-aaz/xlibre-ports/issues/9#issuecomment-3084730127)|
-| :white_check_mark: | **OpenMandriva** | [OpenMandrivaAssociation/xlibre - Github](https://github.com/OpenMandrivaAssociation/xlibre) |
+| :white_check_mark: | **OpenMandriva** | [OpenMandrivaAssociation/xlibre - Github](https://github.com/OpenMandrivaAssociation/xlibre) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/280) |
 | :white_check_mark: | **Stormux** | Announced [Migration to Xlibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre/) |
 | :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - Github](https://github.com/vipnix/livecd) |
 | :white_check_mark: | ... |  ... |
