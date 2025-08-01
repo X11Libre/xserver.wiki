@@ -51,7 +51,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 | :no_entry: | Ubuntu | Support for GNOME on Xorg has been dropped (Sources: [1](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) [2](https://discourse.ubuntu.com/t/x11-support-for-ubuntu-25-10/61436/15)) |
 | :no_entry: | ... | ... |
 
-Your distribution of choice does not support XLibre? Then please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
+If your distribution of choice does not support XLibre, you may resort to third-party support ([see above](#third-party-support)). If there is none, please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
 
 ### Unclear
 
