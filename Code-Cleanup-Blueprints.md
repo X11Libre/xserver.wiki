@@ -38,3 +38,10 @@ See: https://github.com/X11Libre/xserver/pull/403
 
 * document fbdevhw's FRAMEBUFFER environment variable (-> manpage ?)
 * add global config (xorg.conf) option for this (not device specific, but really global)
+
+## old compat wrappers
+
+We've still got lots of old compat wrappers, that aren't needed anymore, eg.
+
+* drivers: support code for ancient Xserver versions (don't need anything below 25.0.0.1 anymore)
+* Xserver vs pixman: PICT_* macros
