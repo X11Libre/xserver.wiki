@@ -24,6 +24,7 @@ Those that are working with several drivers shall have separate entries. If you 
 | | Nvidia Proprietary | Nvidia | |
 | | | modesetting | no acceleration (glamor) in stable, buggy in master |
 | | nouveau | modesetting | no acceleration (glamor) |
+| RTX 30 mobile series | Nvidia Proprietary | Nvidia | |
 | Geforce 1050 Ti | Nvidia Proprietary | Nvidia 570-575 |
 | Geforce GT 710 | nouveau | xlibre-video-nouveau | |
 | Geforce GT 710 | Nvidia Proprietary | Nvidia 470 | X starts, patch not yet in master, still buggy |
