@@ -45,3 +45,4 @@ We've still got lots of old compat wrappers, that aren't needed anymore, eg.
 
 * drivers: support code for ancient Xserver versions (don't need anything below 25.0.0.1 anymore)
 * Xserver vs pixman: PICT_* macros
+* REGION_NUM_RECTS
