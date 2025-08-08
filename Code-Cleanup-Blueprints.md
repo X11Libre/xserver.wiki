@@ -50,3 +50,5 @@ We've still got lots of old compat wrappers, that aren't needed anymore, eg.
 ## Region* inline functions
 
 * use CARD32 for sizes
+* replace REGION_* macros
+
