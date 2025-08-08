@@ -18,7 +18,7 @@ There are quite a few dependencies that must be available before building the XL
 
 ```shell
 apt-get install x11proto-dev xtrans-dev libpixman-1-dev libxkbcommon-x11-dev \
-libxfont-dev libxcvt-dev libdrm-dev libepoxy-dev libepoxy-dev \
+libxfont-dev libxcvt-dev libdrm-dev libepoxy-dev \
 x11proto-present-dev x11proto-dev libxkbfile-dev libudev-dev libxshmfence-dev \
 libbsd-dev x11proto-xf86dri-dev libgl1-mesa-dev libglu1-mesa-dev \
 libglu1-mesa-dev libgl-dev libdrm-dev xutils-dev
