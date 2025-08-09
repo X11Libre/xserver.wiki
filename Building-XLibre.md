@@ -23,7 +23,7 @@ x11proto-present-dev x11proto-dev libxkbfile-dev libudev-dev libxshmfence-dev \
 libbsd-dev x11proto-xf86dri-dev libgl1-mesa-dev libglu1-mesa-dev \
 libglu1-mesa-dev libgl-dev libdrm-dev xutils-dev
 ```
-
+Some need to build xorgproto from source as well.
 ## Building from Source
 
 After cloning the [Xserver repository](https://github.com/X11Libre/xserver.git) or unpacking the sources, change into the source directory and run the [Meson](https://mesonbuild.com) build tool:
