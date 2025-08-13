@@ -52,3 +52,9 @@ We've still got lots of old compat wrappers, that aren't needed anymore, eg.
 * use CARD32 for sizes
 * replace REGION_* macros
 * new Region API that's using semantically correct types (eg. size_t or CARD32)
+
+## use x_rpcbuf_t for reply payload assembly:
+
+* see: https://github.com/X11Libre/xserver/wiki/RPC-refactoring-and-new-(message%E2%80%90based)-transports#1-moving-reply-payload-assembly-into-x_rpcbuf_t
+* look for existing commits named like "use x_rpcbuf_t ..."
+* look out for SwapLongs() and SwapShorts() calls in Proc* functions
