@@ -16,3 +16,5 @@ Udev APIs are supported by [a wrapper](https://github.com/wulf7/libudev-devd) ar
 
 **IMPORTANT NOTE**: The epoll.h header is located at /usr/local/libepoll-shim/sys/epoll.h, this means that the path /usr/local/libepoll-shim/ should be added to the compiler include search paths when using this header.
 
+### minor, major, makedev
+[These functions are included in <sys/types.h>.](https://man.freebsd.org/cgi/man.cgi?query=major&apropos=0&sektion=0&manpath=FreeBSD+14.3-RELEASE+and+Ports&arch=default&format=html).
