@@ -89,7 +89,7 @@ This section lists desktop environments and their support for X11 and XLibre.
 | :white_check_mark: | **KDE** | KDE lists XLibre as [Packages to avoid installing](https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing) |
 | :white_check_mark: | **LXQt** | - |
 | :white_check_mark: | **MATE** | - |
-| :question: | Moksha | should work |
+| :white_check_mark: | **Moksha** | - |
 | :white_check_mark: | **TDE** | - |
 | :white_check_mark: | **XFCE** | - |
 | :question: | ... | should work |
