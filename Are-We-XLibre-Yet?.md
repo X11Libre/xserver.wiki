@@ -25,6 +25,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
 | :white_check_mark: | **All Arch Distros** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
+| :white_check_mark: | **Debian** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) |
 | :white_check_mark: | **EndeavourOS** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
 | :white_check_mark: | **FreeBSD** | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
 | :white_check_mark: | **Garuda Linux** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
