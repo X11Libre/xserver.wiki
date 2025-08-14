@@ -61,3 +61,12 @@ We've still got lots of old compat wrappers, that aren't needed anymore, eg.
 * look out for SwapLongs() and SwapShorts() calls in Proc* functions
 * look out for callers of bytes_to_int32() and direct assignments of rep.length - most of those are still assembling the payloads in their own buffers
 * look out for callers of WriteToClient() with anything else than the reply header struct (usually called `rep`)
+
+functions so far identified:
+
+* ProcSyncListSystemCounters()
+
+## inline/replace the SProc*()s
+
+Move the request swapping directly into the corresponding Proc() functions. 
+There'll be some `if (client->swapped) { ... }` that's doing all the request swapping logic if necessary.
