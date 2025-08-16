@@ -18,18 +18,17 @@ After installing or building XLibre you will need to configure it.
 
 Please check the [Arch Wiki page](https://wiki.archlinux.org/title/Xorg#Configuration) for a more detailed configuration.
 
-XLibre server needs some components in order to properly work as desired, you can start and even run programs after installing it properly but you wont be able to type or even user your mouse.
+After installing XLibre, you will need to install the modules to use your keyboard and mouse. There are three packages for it.
 
-### Configuring your keyboard and mouse
-#### Keyboard
-Install the xlibre-input-libinput module (also called xlibre-xf86-input-libinput)
+- xlibre-input-libinput
+- xlibre-input-evdev
 
-#### Mouse
-Install the xlibre-input-mouse module (also called xlibre-xf86-input-mouse)
+libinput is the recommended module to be able to use your keyboard and mouse, everything should run fine after installing it.  
+evdev is the generic module, it should work and behave in the same way as the libinput module.
 
-#### Generic (both keyboard and mouse
-Install the xlibre-input-evdev module
-(also called xlibre-xf86-input-mouse)
+There is also the input-mouse and input-keyboard modules, they are usually not required and are recommended to use in systems other than Linux.
+
+**Note: Modules without the xlibre prefix should be avoided since they belong to the original X server and might not work with XLibre**
 
 ## Usage
 ## Troubleshooting
