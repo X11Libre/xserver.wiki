@@ -31,5 +31,18 @@ There is also the input-mouse and input-keyboard modules, they are usually not r
 **Note**: Modules without the xlibre prefix should be avoided since they belong to the original X server and might not work with XLibre
 
 ## Usage
+### Running XLibre
+
+There is two ways to start XLibre:
+1. Xinit
+2. Display manager
+
+Through Xinit: install the xinit package on your system and create a file in your home directory called `.xinitrc`.  
+In this file you will type the softwares that you want to initialize with xlibre. from window managers to desktop environment, it all depends on what you are using and what you want to use.
+
+Check for instructions on how to start your window manager or desktop environment, usually all that is required to `.xinitrc` to have as content is `exec your_window_manager_or_desktop_environment`
+
+Through a display manager: depending on which display manager you are using or have installed, you need to visit its configuration guide on how to properly set things up.
+
 ## Troubleshooting
 ## Conclusion
