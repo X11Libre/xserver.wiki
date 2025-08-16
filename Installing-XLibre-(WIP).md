@@ -28,7 +28,7 @@ evdev is the generic module, it should work and behave in the same way as the li
 
 There is also the input-mouse and input-keyboard modules, they are usually not required and are recommended to use in systems other than Linux.
 
-**Note: Modules without the xlibre prefix should be avoided since they belong to the original X server and might not work with XLibre**
+**Note**: Modules without the xlibre prefix should be avoided since they belong to the original X server and might not work with XLibre
 
 ## Usage
 ## Troubleshooting
