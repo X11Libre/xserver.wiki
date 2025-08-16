@@ -34,6 +34,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 | :white_check_mark: | **macOS** | Builds (XQuartz) [X11Libre/xserver@f40afc8 - Github](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
 | :white_check_mark: | **NixOS** | [takagemacoed/xlibre-overlay - Codeberg](https://codeberg.org/takagemacoed/xlibre-overlay) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/276) |
 | :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/217) |
+| :white_check_mark: | **Ubuntu** | [xlibre-deb/ubuntu - Github](https://github.com/xlibre-deb/ubuntu) |
 | :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg.org](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/317) | |
 | :white_check_mark: | ... | ... |
 
