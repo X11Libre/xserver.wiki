@@ -12,4 +12,6 @@ Welcome to the XLibre Server wiki!
 
 [Graphics devices & drivers](https://github.com/X11Libre/xserver/wiki/Graphics-devices-&-drivers)
 
+[Installing-XLibre-(WIP)](https://github.com/X11Libre/xserver/wiki/Installing-XLibre-(WIP))
+
 [RPC refactoring and new (message‐based) transports](https://github.com/X11Libre/xserver/wiki/RPC-refactoring-and-new-(message%E2%80%90based)-transports)
