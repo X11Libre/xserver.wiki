@@ -18,6 +18,7 @@ After installing or building XLibre you will need to configure it.
 
 Please check the [Arch Wiki page](https://wiki.archlinux.org/title/Xorg#Configuration) for a more detailed configuration.
 
+### Keyboard and mouse
 After installing XLibre, you will need to install the modules to use your keyboard and mouse. There are two packages for it.
 
 - xlibre-input-libinput
@@ -29,6 +30,9 @@ evdev is the generic module, it should work and behave in the same way as the li
 There is also the input-mouse and input-keyboard modules, they are usually not required and are recommended to use in systems other than Linux.
 
 **Note**: Modules without the xlibre prefix should be avoided since they belong to the original X server and might not work with XLibre
+
+### Video
+XLibre offers modules for a lot of graphics card. Visit the (Graphics devices & drivers)[https://github.com/X11Libre/xserver/wiki/Graphics-devices-&-drivers] page to install the correct one for you.
 
 ## Usage
 ### Running XLibre
