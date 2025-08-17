@@ -18,7 +18,7 @@ After installing or building XLibre you will need to configure it.
 
 Please check the [Arch Wiki page](https://wiki.archlinux.org/title/Xorg#Configuration) for a more detailed configuration.
 
-After installing XLibre, you will need to install the modules to use your keyboard and mouse. There are three packages for it.
+After installing XLibre, you will need to install the modules to use your keyboard and mouse. There are two packages for it.
 
 - xlibre-input-libinput
 - xlibre-input-evdev
