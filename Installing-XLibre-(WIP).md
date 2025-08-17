@@ -45,4 +45,3 @@ Check for instructions on how to start your window manager or desktop environmen
 **Through a display manager**: depending on which display manager you are using or have installed, you need to visit its configuration guide on how to properly set things up.
 
 ## Troubleshooting
-## Conclusion
