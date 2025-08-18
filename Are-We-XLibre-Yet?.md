@@ -13,7 +13,7 @@ The maintainers of the distribution announced or created packages for XLibre the
 | :white_check_mark: | **Devuan** | Announced [@DevuanOrg "Welcome XLibre!" - XCancel](https://xcancel.com/DevuanOrg/status/1935307141511794726) |
 | :white_check_mark: | **GhostBSD** | Pull request [merged](https://github.com/ghostbsd/ghostbsd-ports/pull/102) |
 | :white_check_mark: | **OpenMandriva** | [OpenMandrivaAssociation/xlibre - Github](https://github.com/OpenMandrivaAssociation/xlibre) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/280) |
-| :white_check_mark: | **Stormux** | Announced [Migration to Xlibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre/) |
+| :white_check_mark: | **Stormux** | Announced [Migration to Xlibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre) |
 | :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - Github](https://github.com/vipnix/livecd) |
 | :white_check_mark: | ... |  ... |
 
@@ -27,7 +27,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 | :white_check_mark: | **All Arch Distros** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
 | :white_check_mark: | **Debian** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/321) |
 | :white_check_mark: | **EndeavourOS** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
-| :white_check_mark: | **Fedora** | [kkofler/xlibre-xserver Copr](https://copr.fedorainfracloud.org/coprs/kkofler/xlibre-xserver/) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/kkofler-xlibre-xserver/157875) |
+| :white_check_mark: | **Fedora** | [kkofler/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/kkofler/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/kkofler-xlibre-xserver/157875) |
 | :white_check_mark: | **FreeBSD** | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
 | :white_check_mark: | **Garuda Linux** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
 | :white_check_mark: | **Gentoo** | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/216) |
@@ -36,7 +36,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 | :white_check_mark: | **NixOS** | [takagemacoed/xlibre-overlay - Codeberg](https://codeberg.org/takagemacoed/xlibre-overlay) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/276) |
 | :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/217) |
 | :white_check_mark: | **Ubuntu** | [xlibre-deb/ubuntu - Github](https://github.com/xlibre-deb/ubuntu) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/322) |
-| :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg.org](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/317) | |
+| :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/317) | |
 | :white_check_mark: | ... | ... |
 
 ### No support
