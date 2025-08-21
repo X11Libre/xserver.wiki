@@ -55,7 +55,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 | :no_entry: | Ubuntu | Support for GNOME on Xorg has been dropped (Sources: [1](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) [2](https://discourse.ubuntu.com/t/x11-support-for-ubuntu-25-10/61436/15)) |
 | :no_entry: | ... | ... |
 
-If your distribution of choice does not support XLibre, you may resort to third-party support ([see above](#third-party-support)). If there is none, please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
+If your distribution of choice does not support XLibre, you may resort to the [third-party support](#third-party-support). If there is none, please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
 
 ### Unclear
 
@@ -75,7 +75,7 @@ There has been some discussion whether to create packages for XLibre but there i
 | :question: | Ubuntu&nbsp;MATE | "X11/Xorg will still be available for 25.10 & is expected for 26.04 LTS if you're using other desktop/WMs." ([Source](https://ubuntu-mate.community/t/ubuntu-joins-the-movement-x11-officially-being-phased-out/29460/4)) |
 | :question: | ... | ... |
 
-It is still unclear whether your distribution of choice will support XLibre? Then please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
+If it is still unclear whether your distribution of choice will support XLibre, you may resort to the [third-party support](#third-party-support). If there is none, please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
 
 ## Desktop environments
 
