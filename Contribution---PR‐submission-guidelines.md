@@ -42,3 +42,14 @@ In order to make review easier, and also make the git history a good documentati
 
 9. refactoring changes (eg. renaming functions/variables/types, etc) should be separate commits
 
+## Branches
+
+1. Usual development (new features, cleanups, ...) go against the `master` branch.
+
+2. The `maint-*` branches are reserved for bugfixes only (that's where the bugfix releases are made from).
+
+3. Bugfixes finally need to be applied to (affected) maintenance branches as well as master. The PRs should mention whether the fix needs to be ported to other branches (optimally, they should link each other)
+
+4. if the submitter cannot create all the PRs for the separate branches himself, he should at least leave a note in the PR message (not the commit messages) to the reviewers, so the core team can take appropriate actions
+
+
