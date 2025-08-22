@@ -15,3 +15,5 @@ Welcome to the XLibre Server wiki!
 [Installing-XLibre-(WIP)](https://github.com/X11Libre/xserver/wiki/Installing-XLibre-(WIP))
 
 [RPC refactoring and new (message‐based) transports](https://github.com/X11Libre/xserver/wiki/RPC-refactoring-and-new-(message%E2%80%90based)-transports)
+
+[Contribution & PR‐submission guidelines](https://github.com/X11Libre/xserver/wiki/Contribution-&-PR%E2%80%90submission-guidelines)
