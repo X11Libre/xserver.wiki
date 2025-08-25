@@ -20,9 +20,9 @@ Those that are working with several drivers shall have separate entries. If you 
 | Model | Kernel Driver | X Driver | Remarks |
 |-|-|-|-|
 | RTX 40 series | Nvidia Open Kernel Module | Nvidia | |
-| | | modesetting | no acceleration (glamor) in stable, buggy in master |
+| | | modesetting | buggy |
 | | Nvidia Proprietary | Nvidia | |
-| | | modesetting | no acceleration (glamor) in stable, buggy in master |
+| | | modesetting | buggy |
 | | nouveau | modesetting | no acceleration (glamor) |
 | RTX 30 mobile series | Nvidia Proprietary | Nvidia | |
 | Geforce 1050 Ti | Nvidia Proprietary | Nvidia 570-575 |
