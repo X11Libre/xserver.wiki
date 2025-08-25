@@ -1,6 +1,6 @@
 This page will describe how to install, configure and use XLibre on your machine.
 
-Please bear with us that the content here is a work in progress (WIP). If you have any suggestion, advice or want to update something in this page just [talk about it](https://github.com/orgs/X11Libre/discussions/269).
+Please bear with us that the content here is a work in progress (WIP). If you have any suggestion, advice or want to update something in this page just [talk about it](https://github.com/orgs/X11Libre/discussions/337).
 
 ## Installation
 Check if your distribution provides the xlibre packages by visiting [Are We XLibre Yet?](https://github.com/X11Libre/xserver/wiki/Are-We-XLibre-Yet%3F).
