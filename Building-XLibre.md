@@ -48,6 +48,26 @@ After the successful installation you can find the XLibre Xserver at `<prefix>/u
 
 WIP To run the Xserver you need some [drivers](https://github.com/orgs/X11Libre/repositories?q=xf86-) in the `<prefix>/usr/local/lib/xorg/modules/xlibre-...`.
 
+## Running the X Server
+
+Shutdown other Xservers, change into the `<prefix>` directory and create a simple `testx.sh` file with the following contents:
+
+```shell
+#!/bin/sh
+./bin/X :1 vt8 &
+\_pid=$!
+sleep 10 && kill $\_pid
+```
+
+You can adjust the `:1 vt8` and other options in the `testx.sh` file as detailed in [`man Xorg`](https://linux.die.net/man/1/xorg). Make the `testx.sh` executable and run it:
+
+```shell
+chmod 0770 testx.sh
+./testx.sh
+```
+
+This should give you glorious 10 seconds of a black and beautyful and empty screen. Afterwards the Xserver complains about being killed but there should be no other critical errors for a "test passed".
+
 ## References
 
 * [How I compile and run software (e.g. XLibre) - Felipe Contreras](https://felipec.wordpress.com/2025/07/12/compilation/)
