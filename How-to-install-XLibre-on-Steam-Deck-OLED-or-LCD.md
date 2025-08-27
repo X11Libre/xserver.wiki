@@ -16,5 +16,3 @@ Installer has GUI prompts, error handling, and supports binary repo sync. Great 
 cd xlibresteamdeckinstaller
 chmod +x installxlibre.sh
 ./installxlibre.sh```
-
-Super easy install and setup with that there command list.
