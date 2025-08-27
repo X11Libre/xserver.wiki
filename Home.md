@@ -1,6 +1,4 @@
-## Welcome to the XLibre Server wiki!
-
-If you have an idea for a new page for the wiki, please share it at [X11Libre 1 New Ideas · Discussions · GitHub](https://github.com/orgs/X11Libre/discussions/categories/1-new-ideas) first.
+Welcome to the XLibre Server wiki! If you have an idea for a new page for the wiki, please share it at [X11Libre 1 New Ideas · Discussions · GitHub](https://github.com/orgs/X11Libre/discussions/categories/1-new-ideas) first.
 
 ## Table of Contents
 
