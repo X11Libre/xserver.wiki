@@ -33,6 +33,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 | :white_check_mark: | **Garuda Linux** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
 | :white_check_mark: | **Gentoo** | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/216) |
 | :white_check_mark: | **GNU Guix** | [:speech_balloon: Tutorial and Discussion](https://github.com/orgs/X11Libre/discussions/291) |
+| :white_check_mark: | **Linux Mint** | [:speech_balloon: Tutorial and Discussion](https://forums.linuxmint.com/viewtopic.php?t=451711) |
 | :white_check_mark: | **macOS** | Builds (XQuartz) [X11Libre/xserver@f40afc8 - Github](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
 | :white_check_mark: | **NixOS** | [takagemacoed/xlibre-overlay - Codeberg](https://codeberg.org/takagemacoed/xlibre-overlay) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/276) |
 | :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/217) |
