@@ -12,7 +12,9 @@ Automatically swaps between wayland and xlibre for OLED steamdeck to enjoy best 
 
 Installer has GUI prompts, error handling, and supports binary repo sync. Great for anyone who wants to experiment without bricking their setup.
 
-```git clone https://github.com/HaplessIdiot/xlibresteamdeckinstaller.git
+```
+git clone https://github.com/HaplessIdiot/xlibresteamdeckinstaller.git
 cd xlibresteamdeckinstaller
 chmod +x installxlibre.sh
-./installxlibre.sh```
+./installxlibre.sh
+```
