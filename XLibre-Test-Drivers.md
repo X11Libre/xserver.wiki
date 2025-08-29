@@ -1,5 +1,7 @@
 Welcome to the XLibre Test Drivers! This program is designed to get us all involved in making XLibre better software for everyone. If you are unsure whether to add something or make a change to this page, just [talk about it](https://github.com/orgs/X11Libre/discussions/347).
 
+A side note: If you already know the program you may want to skip to the [List of Test Drivers](#list-of-test-drivers).
+
 ## Background
 
 Due to the sheer amount of hardware architectures, operating systems, distributions, C compilers and libraries, graphics cards, X11 clients, and everything else out there, it is nearly impossible to test all combinations with just a few developers. But on the other hand, we can distribute the testing effort among each of us so that **everyone can test his specific combination** and work together to close the gaps and squash the bugs.
@@ -13,6 +15,8 @@ Of course, **this is all voluntary**, and each test driver can decide on a case-
 ## Becoming a Test Driver
 
 To become a test driver, please add your Github handle, short description of hardware and distribution to the list. If you have some special use case like not so common C library, non GCC compiler, use of Nvidia CUDA etc., then please add this information to your row too.
+
+## List of Test Drivers
 
 | Tester | Hardware | Distro | special use case |
 | - | - | - | - |
