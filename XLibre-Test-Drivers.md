@@ -1,4 +1,4 @@
-Welcome to the XLibre Test Drivers! This program is designed to get us all involved in making XLibre better software for everyone.
+Welcome to the XLibre Test Drivers! This program is designed to get us all involved in making XLibre better software for everyone. If you are unsure whether to add something or make a change to this page, just [talk about it](https://github.com/orgs/X11Libre/discussions/347).
 
 ## Background
 
