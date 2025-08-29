@@ -67,7 +67,6 @@ There has been some discussion whether to create packages for XLibre but there i
 | - | - | - |
 | :question: | Debian | Discussions on their forums indicate they will take a wait and see approach ([Source](https://forums.debian.net/viewtopic.php?t=162963)) |
 | :question: | helloSystem | Consideration of XLibre requested ([Source](https://github.com/helloSystem/iso/issues/575)) |
-| :question: | Illumarine | The lead developer lost his equipment. (Sources: [1](https://blog.illumarineos.com/2025/07/xlibre-and-future-of-illumarineillumos.html) [2](https://xcancel.com/IllumarineOS/status/1950001592528195873#m)) |
 | :question: | Linux Mint | "Let us wait and see how things will evolve." ([Source](https://forums.linuxmint.com/viewtopic.php?t=448452)) |
 | :question: | MX Linux | "Topic Locked - out of control" ([Source](https://forum.mxlinux.org/viewtopic.php?p=823169#p823169)) |
 | :question: | OpenBSD | They have Xenocara, a X.Org 7.7 variant ([Source](https://www.xenocara.org/)) |
