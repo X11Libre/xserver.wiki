@@ -5,11 +5,11 @@ If you already know the program, you may want to skip to the [List of Test Drive
 
 ## Background
 
-Due to the sheer amount of hardware architectures, operating systems, distributions, C compilers and libraries, graphics cards, X11 clients, and everything else out there, it is nearly impossible to test all combinations with just a few developers. But on the other hand, we can distribute the testing effort among each of us so that **everyone can test his specific combination** and work together to close the gaps and squash the bugs.
+Due to the sheer amount of hardware architectures, operating systems, distributions, C compilers, C libraries, graphics cards, X11 clients, and everything else out there, it is nearly impossible to test all these combinations with a finite number of developers. But on the other hand, we can distribute the testing effort among each of us using XLibre so that **everyone can test his specific and beloved setup** doing their part to close the gaps and squash the bugs.
 
-## The Testing Process
+## The Test Driving Process
 
-As soon as a new feature has been developed or a new version of XLibre is due, the test drivers will be kindly asked in the corresponding issue whether they can test it on their machine. The table below is used to select the appropriate test drivers. In the future, we will also develop dedicated test cases and then request them specifically.
+As soon as a new feature has been developed or a new version of XLibre is due, the test drivers will be kindly asked in the corresponding issue whether they can test it on their machine. When handing over to the test drivers, specific steps are described as to what needs to be tested. To select the test drivers that match the requirements, the table below will be used. In the future, we will also develop dedicated test cases and then request them specifically.
 
 Of course, **this is all voluntary**, and each test driver can decide on a case-by-case basis whether they want to participate.
 
