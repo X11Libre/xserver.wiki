@@ -55,7 +55,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 | :no_entry: | MidnightBSD | "It has absolutely nothing to do with DEI..." ([Source](https://xcancel.com/midnightbsd/status/1939122911303909876)) |
 | :no_entry: | NixOS | The maintainers have little to no support for it. ([Source](https://github.com/nixos/nixpkgs/issues/419940)) |
 | :no_entry: | Ubuntu Desktop | Support for GNOME on Xorg has been dropped (Sources: [1](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) [2](https://discourse.ubuntu.com/t/x11-support-for-ubuntu-25-10/61436/15)) |
-| :no_entry: | Solus OS | Calling us "conspiracy theories" {Source: [1](https://discuss.getsol.us/d/11738-switch-to-x11libre) [2](https://github.com/orgs/AerynOS/discussions/50#discussioncomment-13554770)
+| :no_entry: | Solus OS | Calling us "conspiracy theories" (Source: [1](https://discuss.getsol.us/d/11738-switch-to-x11libre) [2](https://github.com/orgs/AerynOS/discussions/50#discussioncomment-13554770))
 | :no_entry: | ... | ... |
 
 If your distribution of choice does not support XLibre, you may resort to the [third-party support](#third-party-support). If there is none, please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
