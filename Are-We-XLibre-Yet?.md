@@ -48,6 +48,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
+| :no_entry: | Aeryn OS | "Hell No" and "Very unlikely." ([Source](https://github.com/orgs/AerynOS/discussions/50#discussioncomment-13550829))
 | :no_entry: | Alpine Linux | Rejected for political reasons (Sources: [1](https://irclogs.alpinelinux.org/%23alpine-devel-2025-06.log) [2](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) [3](https://social.treehouse.systems/@ariadne/114768921289154195)) |
 | :no_entry: | Bazzite | "X11 has been removed, ... not coming back..." ([Source](https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/)) |
 | :no_entry: | Chimera&nbsp;Linux | They have called XLibre maintainers names. ([Source](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF)) |
@@ -55,7 +56,6 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 | :no_entry: | MidnightBSD | "It has absolutely nothing to do with DEI..." ([Source](https://xcancel.com/midnightbsd/status/1939122911303909876)) |
 | :no_entry: | NixOS | The maintainers have little to no support for it. ([Source](https://github.com/nixos/nixpkgs/issues/419940)) |
 | :no_entry: | Ubuntu Desktop | Support for GNOME on Xorg has been dropped (Sources: [1](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) [2](https://discourse.ubuntu.com/t/x11-support-for-ubuntu-25-10/61436/15)) |
-| :no_entry: | Aeryn OS | They explicitly said "Hell No" (Source: [1](https://github.com/orgs/AerynOS/discussions/50#discussioncomment-13554770))
 | :no_entry: | ... | ... |
 
 If your distribution of choice does not support XLibre, you may resort to the [third-party support](#third-party-support). If there is none, please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
@@ -73,9 +73,9 @@ There has been some discussion whether to create packages for XLibre but there i
 | :question: | OpenBSD | They have Xenocara, a X.Org 7.7 variant ([Source](https://www.xenocara.org/)) |
 | :question: | openSUSE | There were discussions on their forums. (Sources: [1](https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990) [2](https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11)) |
 | :question: | Slackware | Patrick Volkerding: "I try to keep an open mind." ([Source](https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522)) |
-| :question: | Void Linux | "Let's wait for some dust to settle ..." ([Source](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994251545)) |
+| :question: | Solus OS | "We will wait and see..." ([Source](https://discuss.getsol.us/d/11738-switch-to-x11libre))
+| :question: | Void Linux | "Let's wait for some dust to settle..." ([Source](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994251545)) |
 | :question: | Ubuntu&nbsp;MATE | "X11/Xorg will still be available for 25.10 & is expected for 26.04 LTS if you're using other desktop/WMs." ([Source](https://ubuntu-mate.community/t/ubuntu-joins-the-movement-x11-officially-being-phased-out/29460/4)) |
-| :question: | Solus OS | "Let's wait and see" ([Source](https://discuss.getsol.us/d/11738-switch-to-x11libre))
 | :question: | ... | ... |
 
 If it is still unclear whether your distribution of choice will support XLibre, you may resort to the [third-party support](#third-party-support). If there is none, please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
