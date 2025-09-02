@@ -55,7 +55,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 | :no_entry: | MidnightBSD | "It has absolutely nothing to do with DEI..." ([Source](https://xcancel.com/midnightbsd/status/1939122911303909876)) |
 | :no_entry: | NixOS | The maintainers have little to no support for it. ([Source](https://github.com/nixos/nixpkgs/issues/419940)) |
 | :no_entry: | Ubuntu Desktop | Support for GNOME on Xorg has been dropped (Sources: [1](https://discourse.ubuntu.com/t/ubuntu-25-10-drops-support-for-gnome-on-xorg/62538) [2](https://discourse.ubuntu.com/t/x11-support-for-ubuntu-25-10/61436/15)) |
-| :no_entry: | Solus OS | Calling us "conspiracy theories" (Source: [1](https://discuss.getsol.us/d/11738-switch-to-x11libre) [2](https://github.com/orgs/AerynOS/discussions/50#discussioncomment-13554770))
+| :no_entry: | Aeryn OS | They explicitly said "Hell No" (Source: [1](https://github.com/orgs/AerynOS/discussions/50#discussioncomment-13554770))
 | :no_entry: | ... | ... |
 
 If your distribution of choice does not support XLibre, you may resort to the [third-party support](#third-party-support). If there is none, please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
@@ -75,6 +75,7 @@ There has been some discussion whether to create packages for XLibre but there i
 | :question: | Slackware | Patrick Volkerding: "I try to keep an open mind." ([Source](https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522)) |
 | :question: | Void Linux | "Let's wait for some dust to settle ..." ([Source](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994251545)) |
 | :question: | Ubuntu&nbsp;MATE | "X11/Xorg will still be available for 25.10 & is expected for 26.04 LTS if you're using other desktop/WMs." ([Source](https://ubuntu-mate.community/t/ubuntu-joins-the-movement-x11-officially-being-phased-out/29460/4)) |
+| :question: | Solus OS | "Let's wait and see" ([Source](https://discuss.getsol.us/d/11738-switch-to-x11libre))
 | :question: | ... | ... |
 
 If it is still unclear whether your distribution of choice will support XLibre, you may resort to the [third-party support](#third-party-support). If there is none, please have a look at our [:speech_balloon: XLibre on Other Distributions Discussion](https://github.com/orgs/X11Libre/discussions/212).
