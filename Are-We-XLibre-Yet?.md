@@ -48,7 +48,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
-| :no_entry: | Aeryn OS | "Hell No" and "Very unlikely." ([Source](https://github.com/orgs/AerynOS/discussions/50#discussioncomment-13550829))
+| :no_entry: | Aeryn OS | "Hell no." and "Very unlikely." ([Source](https://github.com/orgs/AerynOS/discussions/50#discussioncomment-13550829))
 | :no_entry: | Alpine Linux | Rejected for political reasons (Sources: [1](https://irclogs.alpinelinux.org/%23alpine-devel-2025-06.log) [2](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) [3](https://social.treehouse.systems/@ariadne/114768921289154195)) |
 | :no_entry: | Bazzite | "X11 has been removed, ... not coming back..." ([Source](https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/)) |
 | :no_entry: | Chimera&nbsp;Linux | They have called XLibre maintainers names. ([Source](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF)) |
