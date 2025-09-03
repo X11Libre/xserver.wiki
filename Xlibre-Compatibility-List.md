@@ -6,6 +6,7 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | ✅ | Xlibre is unofficially supported by a third party repository |
 | ➕ | Xlibre is available through a shared repository but untested |
 | ❌ | Xlibre has not been ported to this distro or the port is incomplete |
+| 🔒 | Distro is not designed to be unofficially updated or patched |
 | 🚫 | X11 itself is not supported or will be removed in the future |
 | ❓ | Unknown |
 
@@ -49,25 +50,25 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [blendOS](https://blendos.co/) | ➕ | [AUR package xlibre-xserver](https://aur.archlinux.org/pkgbase/xlibre-xserver)  |
 | [Bluefin](https://projectbluefin.io/) | ❓ | unknown |
 | [BlueOnyx](https://www.blueonyx.it/) | ❓ | unknown |
-| [Bluestar](https://sourceforge.net/projects/bluestarlinux/) | ➕ | [AUR package xlibre-xserver](https://aur.archlinux.org/pkgbase/xlibre-xserver)  |
+| [Bluestar](https://sourceforge.net/projects/bluestarlinux/) | ➕ | [AUR package xlibre-xserver](https://aur.archlinux.org/pkgbase/xlibre-xserver) |
 | [Bodhi](https://www.bodhilinux.com/) | ❓ | unknown |
 | [BOSS](https://bosslinux.in/) | ❓ | unknown |
 | [BSDRP](https://bsdrp.net/) | 🚫 | No graphical interface utilized |
 | [BunsenLabs](https://www.bunsenlabs.org/) | ❓ | unknown |
-| [CachyOS](url) | ❓ | unknown |
-| [CAINE](url) | ❓ | unknown |
-| [Calculate](url) | ❓ | unknown |
-| [Canaima](url) | ❓ | unknown |
-| [Catbird](url) | ❓ | unknown |
-| [CentOS](url) | ❓ | unknown |
-| [Chimera](url) | ❓ | unknown |
-| [Clonezilla](url) | ❓ | unknown |
-| [ClonOS](url) | ❓ | unknown |
-| [Commodore](url) | ❓ | unknown |
-| [CROWZ](url) | ❓ | unknown |
-| [Crunchbangplusplus](url) | ❓ | unknown |
-| [CRUX](url) | ❓ | unknown |
-| [CuerdOS](url) | ❓ | unknown |
+| [CachyOS](https://cachyos.org/) | ➕ | [AUR package xlibre-xserver](https://aur.archlinux.org/pkgbase/xlibre-xserver) |
+| [CAINE](https://www.caine-live.net/) | ❓ | unknown |
+| [Calculate](https://www.calculate-linux.org/) | ➕ | [based on Gentoo](https://github.com/X11Libre/ports-gentoo) |
+| [Canaima](https://canaima.softwarelibre.gob.ve/) | ➕ | [Based on Debian](https://github.com/xlibre-deb/debian) |
+| [Catbird](https://catbirdlinux.com/) | ➕ | [Based on Debian](https://github.com/xlibre-deb/debian) |
+| [CentOS](https://www.centos.org/) | ➕ | [Fedora Copr may work](https://copr.fedorainfracloud.org/coprs/kkofler/xlibre-xserver) |
+| [Chimera](https://chimeraos.org/) | ❓ | unknown |
+| [Clonezilla](https://clonezilla.org/downloads.php) | 🚫 | Clonezilla uses a CLI interface |
+| [ClonOS](https://clonos.convectix.com/) | 🚫 | Clonezilla uses CLI and web based interfaces |
+| [Commodore](https://www.commodoreusa.net/) | ❓ | unknown |
+| [CROWZ](https://sourceforge.net/projects/crowz/) | ➕ | [Based on Devuan](https://github.com/xlibre-deb/devuan) |
+| [Crunchbangplusplus](https://crunchbangplusplus.org/) | ➕ | [Based on Debian](https://github.com/xlibre-deb/debian) |
+| [CRUX](https://crux.nu/) | ❓ | unknown |
+| [CuerdOS](https://cuerdos.github.io/) | ➕ | [Based on Debian](https://github.com/xlibre-deb/debian) |
 | [Damn Small](url) | ❓ | unknown |
 | [Daphile](url) | ❓ | unknown |
 | [DAT](url) | ❓ | unknown |
