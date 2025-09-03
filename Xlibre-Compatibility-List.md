@@ -6,7 +6,7 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | ✅ | Xlibre is unofficially supported by a third party repository |
 | ➕ | Xlibre is available through a shared repository but untested |
 | ❌ | Xlibre has not been ported to this distro or the port is incomplete |
-| 🚫 | X11 is not supported or will be removed in the future |
+| 🚫 | X11 itself is not supported or will be removed in the future |
 | ❓ | Unknown |
 
 | Distro | &nbsp; | Details |
@@ -37,24 +37,23 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [AUSTRUMI](http://cyti.latgola.lv/ruuni/) | ❓ | unknown |
 | [AV](https://www.bandshed.net/avlinux/) | ❓ | unknown |
 | [AxOS](https://www.axos-project.com/) | ➕ | [AUR package xlibre-xserver](https://aur.archlinux.org/pkgbase/xlibre-xserver) |
-| [BackBox](url) | ❓ | unknown |
-| [Batocera](url) | ❓ | unknown |
-| [Bazzite](url) | ❓ | unknown |
-| [Bedrock](url) | ❓ | unknown |
-| [Berry](url) | ❓ | unknown |
-| [Besgnulinux](url) | ❓ | unknown |
-| [Bicom](url) | ❓ | unknown |
-| [BigLinux](url) | ❓ | unknown |
-| [Blade](url) | ❓ | unknown |
-| [blendOS](url) | ❓ | unknown |
-| [Bluefin](url) | ❓ | unknown |
-| [BlueOnyx](url) | ❓ | unknown |
-| [Bluestar](url) | ❓ | unknown |
-| [Bodhi](url) | ❓ | unknown |
-| [BOSS](url) | ❓ | unknown |
-| [Br](url) | ❓ | unknown |
-| [BSDRP](url) | ❓ | unknown |
-| [BunsenLabs](url) | ❓ | unknown |
+| [BackBox](https://www.backbox.org/) | ➕ | [Based on Ubuntu](https://github.com/xlibre-deb/ubuntu) |
+| [Batocera](https://batocera.org/) | ❓ | unknown |
+| [Bazzite](https://bazzite.gg/) | 🚫 | X11 support has been fully removed |
+| [Bedrock](https://bedrocklinux.org/) | ➕ | Supports repositories from most distros but Xlibre is untested |
+| [Berry](https://berry-lab.net/) | ➕ | [Fedora Copr may work](https://copr.fedorainfracloud.org/coprs/kkofler/xlibre-xserver)  |
+| [Besgnulinux](https://besgnulinux.blogspot.com/p/about.html) | ➕ | [Based on Debian](https://github.com/xlibre-deb/debian) |
+| Bicom | ❓ | unknown |
+| [BigLinux](https://www.biglinux.com.br/) | ❓ | unknown |
+| [Blade](https://bladeos.xyz/) | ❓ | unknown |
+| [blendOS](https://blendos.co/) | ➕ | [AUR package xlibre-xserver](https://aur.archlinux.org/pkgbase/xlibre-xserver)  |
+| [Bluefin](https://projectbluefin.io/) | ❓ | unknown |
+| [BlueOnyx](https://www.blueonyx.it/) | ❓ | unknown |
+| [Bluestar](https://sourceforge.net/projects/bluestarlinux/) | ➕ | [AUR package xlibre-xserver](https://aur.archlinux.org/pkgbase/xlibre-xserver)  |
+| [Bodhi](https://www.bodhilinux.com/) | ❓ | unknown |
+| [BOSS](https://bosslinux.in/) | ❓ | unknown |
+| [BSDRP](https://bsdrp.net/) | 🚫 | No graphical interface utilized |
+| [BunsenLabs](https://www.bunsenlabs.org/) | ❓ | unknown |
 | [CachyOS](url) | ❓ | unknown |
 | [CAINE](url) | ❓ | unknown |
 | [Calculate](url) | ❓ | unknown |
