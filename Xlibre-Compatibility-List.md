@@ -63,21 +63,21 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [CentOS](https://www.centos.org/) | ➕ | [Fedora Copr may work](https://copr.fedorainfracloud.org/coprs/kkofler/xlibre-xserver) |
 | [Chimera](https://chimeraos.org/) | ❓ | unknown |
 | [Clonezilla](https://clonezilla.org/downloads.php) | 🚫 | Clonezilla uses a CLI interface |
-| [ClonOS](https://clonos.convectix.com/) | 🚫 | Clonezilla uses CLI and web based interfaces |
+| [ClonOS](https://clonos.convectix.com/) | 🚫 | ClonOS uses CLI and web based interfaces |
 | [Commodore](https://www.commodoreusa.net/) | ❓ | unknown |
 | [CROWZ](https://sourceforge.net/projects/crowz/) | ➕ | [Based on Devuan](https://github.com/xlibre-deb/devuan) |
 | [Crunchbangplusplus](https://crunchbangplusplus.org/) | ➕ | [Based on Debian](https://github.com/xlibre-deb/debian) |
 | [CRUX](https://crux.nu/) | ❓ | unknown |
 | [CuerdOS](https://cuerdos.github.io/) | ➕ | [Based on Debian](https://github.com/xlibre-deb/debian) |
-| [Damn Small](url) | ❓ | unknown |
-| [Daphile](url) | ❓ | unknown |
-| [DAT](url) | ❓ | unknown |
-| [Debian](url) | ❓ | unknown |
-| [Debian Edu](url) | ❓ | unknown |
-| [DebLight](url) | ❓ | unknown |
-| [deepin](url) | ❓ | unknown |
-| [DEKUVE](url) | ❓ | unknown |
-| [Devuan](url) | ❓ | unknown |
+| [Damn Small](https://www.damnsmalllinux.org/) | ❓ | unknown |
+| [Daphile](https://www.daphile.com/) | 🚫 | Daphile uses CLI and web based interfaces |
+| [DAT](https://datlinux.com/) | ➕ | [Based on Ubuntu](https://github.com/xlibre-deb/ubuntu) |
+| [Debian](https://www.debian.org/) | ✅ | [Debian repository available](https://github.com/xlibre-deb/debian) |
+| [Debian Edu](http://www.skolelinux.org/) | ✅ | [Debian repository available](https://github.com/xlibre-deb/debian)  |
+| [DebLight](https://sourceforge.net/projects/deblight-os/) | ➕ | [Based on LMDE/Debian](https://github.com/xlibre-deb/debian) |
+| [deepin](https://www.deepin.org/index/en) | ❓ | unknown |
+| [DEKUVE](https://dekuve.top/) | ➕ | [Based on Debian](https://github.com/xlibre-deb/debian) |
+| [Devuan](url) | ✅ | [Devuan repository available](https://github.com/xlibre-deb/devuan) |
 | [DietPi](url) | ❓ | unknown |
 | [Ditana](url) | ❓ | unknown |
 | [Dr.Parted](url) | ❓ | unknown |
