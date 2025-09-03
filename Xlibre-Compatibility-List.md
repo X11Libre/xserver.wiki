@@ -32,10 +32,10 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [Artix](https://artixlinux.org/) | 💯 | xlibre-xserver available in the [galaxy] [repository](https://packages.artixlinux.org/packages/?sort=&q=xlibre) |
 | [Asmi](https://teejeetech.com/tags/asmi/) | ➕ | Based on [Ubuntu](https://github.com/xlibre-deb/ubuntu) and [Debian](https://github.com/xlibre-deb/debian) |
 | [Athena](https://athenaos.org/) | ❓ | unknown |
-| [ATZ](https://www.atzlinux.com/) | ➕ | [Based on Debian](https://github.com/xlibre-deb/debian) |
+| [ATZ Linux](https://www.atzlinux.com/) | ➕ | [Based on Debian](https://github.com/xlibre-deb/debian) |
 | [Aurora](https://getaurora.dev/en) | ➕ | [Fedora Copr may work](https://copr.fedorainfracloud.org/coprs/kkofler/xlibre-xserver) |
 | [AUSTRUMI](http://cyti.latgola.lv/ruuni/) | ❓ | unknown |
-| [AV](https://www.bandshed.net/avlinux/) | ❓ | unknown |
+| [AV Linux](https://www.bandshed.net/avlinux/) | ❓ | unknown |
 | [AxOS](https://www.axos-project.com/) | ➕ | [AUR package xlibre-xserver](https://aur.archlinux.org/pkgbase/xlibre-xserver) |
 | [BackBox](https://www.backbox.org/) | ➕ | [Based on Ubuntu](https://github.com/xlibre-deb/ubuntu) |
 | [Batocera](https://batocera.org/) | ❓ | unknown |
@@ -68,11 +68,11 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [Crunchbangplusplus](url) | ❓ | unknown |
 | [CRUX](url) | ❓ | unknown |
 | [CuerdOS](url) | ❓ | unknown |
-| [Damn](url) | ❓ | unknown |
+| [Damn Small](url) | ❓ | unknown |
 | [Daphile](url) | ❓ | unknown |
 | [DAT](url) | ❓ | unknown |
 | [Debian](url) | ❓ | unknown |
-| [Debian](url) | ❓ | unknown |
+| [Debian Edu](url) | ❓ | unknown |
 | [DebLight](url) | ❓ | unknown |
 | [deepin](url) | ❓ | unknown |
 | [DEKUVE](url) | ❓ | unknown |
@@ -116,14 +116,14 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [Gentoo](url) | ❓ | unknown |
 | [GhostBSD](url) | ❓ | unknown |
 | [GLF](url) | ❓ | unknown |
-| [GNOME](url) | ❓ | unknown |
+| [GNOME OS](url) | ❓ | unknown |
 | [Gnoppix](url) | ❓ | unknown |
 | [Gnuinos](url) | ❓ | unknown |
 | [GoboLinux](url) | ❓ | unknown |
 | [GParted](url) | ❓ | unknown |
 | [GrapheneOS](url) | ❓ | unknown |
 | [Grml](url) | ❓ | unknown |
-| [Guix](url) | ❓ | unknown |
+| [Guix System](url) | ❓ | unknown |
 | [GXDE](url) | ❓ | unknown |
 | [Haiku](url) | ❓ | unknown |
 | [HamoniKR](url) | ❓ | unknown |
@@ -139,7 +139,7 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [Kamuriki](url) | ❓ | unknown |
 | [KANOTIX](url) | ❓ | unknown |
 | [KaOS](url) | ❓ | unknown |
-| [KDE](url) | ❓ | unknown |
+| [KDE Neon](url) | ❓ | unknown |
 | [Kicksecure](url) | ❓ | unknown |
 | [Kiro](url) | ❓ | unknown |
 | [Kodachi](url) | ❓ | unknown |
@@ -154,12 +154,12 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [LibraZiK](url) | ❓ | unknown |
 | [LibreELEC](url) | ❓ | unknown |
 | [Lingmo](url) | ❓ | unknown |
-| [Linux](url) | ❓ | unknown |
+| [Linux Schools](url) | ❓ | unknown |
 | [LinuxConsole](url) | ❓ | unknown |
 | [Linuxfx](url) | ❓ | unknown |
 | [LinuxHub](url) | ❓ | unknown |
 | [Lite](url) | ❓ | unknown |
-| [Live](url) | ❓ | unknown |
+| [Live Raizo](url) | ❓ | unknown |
 | [Liya](url) | ❓ | unknown |
 | [LliureX](url) | ❓ | unknown |
 | [Loc-OS](url) | ❓ | unknown |
@@ -182,7 +182,7 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [MocaccinoOS](url) | ❓ | unknown |
 | [MODICIA](url) | ❓ | unknown |
 | [Murena](url) | ❓ | unknown |
-| [MX](url) | ❓ | unknown |
+| [MX Linux](url) | ❓ | unknown |
 | [Neptune](url) | ❓ | unknown |
 | [NetBSD](url) | ❓ | unknown |
 | [NethSecurity](url) | ❓ | unknown |
@@ -219,7 +219,7 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [Parch](url) | ❓ | unknown |
 | [Pardus](url) | ❓ | unknown |
 | [Parrot](url) | ❓ | unknown |
-| [Parted](url) | ❓ | unknown |
+| [Parted Magic](url) | ❓ | unknown |
 | [PCLinuxOS](url) | ❓ | unknown |
 | [Pearl](url) | ❓ | unknown |
 | [PelicanHPC](url) | ❓ | unknown |
@@ -249,8 +249,8 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [RebeccaBlackOS](url) | ❓ | unknown |
 | [RebornOS](url) | ❓ | unknown |
 | [Recalbox](url) | ❓ | unknown |
-| [Red](url) | ❓ | unknown |
-| [RED](url) | ❓ | unknown |
+| [Red Hat](url) | ❓ | unknown |
+| [RED OS](url) | ❓ | unknown |
 | [Redcore](url) | ❓ | unknown |
 | [Redox](url) | ❓ | unknown |
 | [Refracta](url) | ❓ | unknown |
@@ -295,7 +295,7 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [SpiralLinux](url) | ❓ | unknown |
 | [spirit](url) | ❓ | unknown |
 | [StormOS](url) | ❓ | unknown |
-| [Super](url) | ❓ | unknown |
+| [Super Grub2](url) | ❓ | unknown |
 | [SUSE](url) | ❓ | unknown |
 | [SysLinuxOS](url) | ❓ | unknown |
 | [SystemRescue](url) | ❓ | unknown |
@@ -304,7 +304,7 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [TeaLinux](url) | ❓ | unknown |
 | [Thinstation](url) | ❓ | unknown |
 | [TileOS](url) | ❓ | unknown |
-| [Tiny](url) | ❓ | unknown |
+| [Tiny Core](url) | ❓ | unknown |
 | [Tribblix](url) | ❓ | unknown |
 | [Trisquel](url) | ❓ | unknown |
 | [TROMjaro](url) | ❓ | unknown |
@@ -316,15 +316,16 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [UBLinux](url) | ❓ | unknown |
 | [UBOS](url) | ❓ | unknown |
 | [UBports](url) | ❓ | unknown |
-| [Ubuntu](url) | ❓ | unknown |
-| [Ubuntu](url) | ❓ | unknown |
-| [Ubuntu](url) | ❓ | unknown |
-| [Ubuntu](url) | ❓ | unknown |
-| [Ubuntu](url) | ❓ | unknown |
-| [Ubuntu](url) | ❓ | unknown |
-| [Ubuntu](url) | ❓ | unknown |
-| [Ubuntu](url) | ❓ | unknown |
-| [Ufficio](url) | ❓ | unknown |
+| [Ubuntu (base)](url) | ❓ | unknown |
+| [Ubuntu Budgie](url) | ❓ | unknown |
+| [Ubuntu Cinnamon](url) | ❓ | unknown |
+| [Ubuntu Desktop](url) | ❓ | unknown |
+| [Ubuntu Kylin](url) | ❓ | unknown |
+| [Ubuntu MATE](url) | ❓ | unknown |
+| [Ubuntu Pack](url) | ❓ | unknown |
+| [Ubuntu Studio](url) | ❓ | unknown |
+| [Ubuntu Unity](url) | ❓ | unknown |
+| [Ufficio Zero](url) | ❓ | unknown |
 | [Ultimate](url) | ❓ | unknown |
 | [Ultramarine](url) | ❓ | unknown |
 | [Univention](url) | ❓ | unknown |
@@ -341,12 +342,12 @@ A list of all Distros and if Xlibre is compatible with it or not. This list of d
 | [wattOS](url) | ❓ | unknown |
 | [Whonix](url) | ❓ | unknown |
 | [Wifislax](url) | ❓ | unknown |
-| [WM](url) | ❓ | unknown |
+| [WM Linux](url) | ❓ | unknown |
 | [Xebian](url) | ❓ | unknown |
 | [XeroLinux](url) | ❓ | unknown |
 | [XigmaNAS](url) | ❓ | unknown |
 | [Ximper](url) | ❓ | unknown |
-| [XIVA](url) | ❓ | unknown |
+| [XIVA Studio](url) | ❓ | unknown |
 | [Xubuntu](url) | ❓ | unknown |
 | [YunoHost](url) | ❓ | unknown |
 | [Zenned](url) | ❓ | unknown |
