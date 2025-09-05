@@ -25,10 +25,11 @@ Those that are working with several drivers shall have separate entries. If you 
 | | | modesetting | buggy |
 | | nouveau | modesetting | no acceleration (glamor) |
 | RTX 30 mobile series | Nvidia Proprietary | Nvidia | |
-| Geforce 1050 Ti | Nvidia Proprietary | Nvidia 570-575 |
+| RTX 3070 | Nvidia Proprietary | Nvidia | |
+| Geforce GTX 1050/1070 | Nvidia Proprietary | Nvidia 570-575 |
 | Geforce GT 710 | nouveau | xlibre-video-nouveau | |
-| Geforce GT 710 | Nvidia Proprietary | Nvidia 470 | X starts, patch not yet in master, still buggy |
-| Quadro K1000m (Kepler) | Nvidia Proprietary | Nvidia 470 | X starts, patch not yet in master, still buggy |
+| Geforce GT 710 | Nvidia Proprietary | Nvidia 470 | works with patch (not yet merged) |
+| Quadro K1000m (Kepler) | Nvidia Proprietary | Nvidia 470 | works with patch (not yet merged) |
 | GTX 970 (Maxwell 2.0) | Nvidia Proprietary | Nvidia 550.144.03 | Everything works (Except LightDM, I installed gdm3 instead.), no other issues. All display outputs work. |
 
 ## Misc older onboard chips
