@@ -18,3 +18,8 @@ Udev APIs are supported by [a wrapper](https://github.com/wulf7/libudev-devd) ar
 
 ### minor, major, makedev
 [These functions are included in <sys/types.h>.](https://man.freebsd.org/cgi/man.cgi?query=major&apropos=0&sektion=0&manpath=FreeBSD+14.3-RELEASE+and+Ports&arch=default&format=html).
+
+# DragonFlyBSD
+## APIs:
+### USB headers:
+USB headers like usb.h, usbhid.c and ... are **not** in their usual location at <dev/usb/usb.h> but they are at <bus/u4b/usb.h>.
