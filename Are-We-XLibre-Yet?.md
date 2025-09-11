@@ -11,7 +11,7 @@ The maintainers of the distribution announced or created packages for XLibre the
 | - | - | - |
 | :white_check_mark: | **Artix Linux** | [XlibreOnArtix - artix Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/214) |
 | :white_check_mark: | **Devuan** | Announced [@DevuanOrg "Welcome XLibre!" - XCancel](https://xcancel.com/DevuanOrg/status/1935307141511794726) |
-| :white_check_mark: | **GhostBSD** | Pull request [merged](https://github.com/ghostbsd/ghostbsd-ports/pull/102) |
+| :white_check_mark: | **GhostBSD** | Testing ISOs at [GhostBSD Jenkins stable-14 project](https://ci.ghostbsd.org/jenkins/job/stable-14/job/Verify%20The%20XLibre%20ISO%20Build%20With%20Testing%20Packages/) |
 | :white_check_mark: | **OpenMandriva** | [OpenMandrivaAssociation/xlibre - Github](https://github.com/OpenMandrivaAssociation/xlibre) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/280) |
 | :white_check_mark: | **Stormux** | Announced [Migration to Xlibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre) |
 | :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - Github](https://github.com/vipnix/livecd) |
