@@ -30,11 +30,13 @@ After cloning the [Xserver repository](https://github.com/X11Libre/xserver.git) 
 
 ```shell
 cd "<source dir of xserver>"
-meson setup <prefix> build <meson_options>
+meson setup <prefix> build --buildtype debugoptimized <meson_options>
 ninja -C build
 ```
 
 You may specify the install `<prefix>` with for example `--prefix="$(pwd)/image"` and add build time [`<meson_options>`](https://github.com/X11Libre/xserver/blob/master/meson_options.txt) like so: `-Dxnest=false`.
+
+*note: by default meson build will not be optimized (default it `debug` build) and in GPU demanding applications could result stutters. It is suggested to use `debugoptimized` build version instead `release` for ability to have stack trace during crash*
 
 ## Installing the Built Artifacts
 
