@@ -25,7 +25,7 @@ To become a test driver, please add your Github handle, short description of har
 | Tester | Hardware | Distro | special use case |
 | - | - | - | - |
 | [@callmetango](https://github.com/callmetango) | Intel Alder Lake-P GT2 | Gentoo | musl libc ||
-| [@hendrack](https://github.com/hendrack) | Intel 620, Nvidia (Kepler, Geforce 1080 ti) |  FreeBSD, Gentoo | Nvidia CUDA ||
+| [@hendrack](https://github.com/hendrack) | Intel 620, Nvidia |  FreeBSD, Gentoo | Nvidia CUDA ||
 
 ## Ending the Test Driving
 
