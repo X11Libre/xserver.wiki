@@ -108,6 +108,7 @@ A side note: Please feel free to change the status accordingly if you use one of
 | &nbsp; | DE | Remarks |
 | - | - | - |
 | :white_check_mark: | **Cinnamon** | X11 by default, Wayland support WIP ([Source](https://forums.linuxmint.com/viewtopic.php?t=411761)) |
+| :white_check_mark: | **Enlightenment** | X11 by default, Wayland support WIP. Website implies X11 deprecation, but this information is outdated reportedly in the advent of XLibre. (Sources [1](https://www.enlightenment.org) [2](https://www.enlightenment.org/about-wayland) [3](https://www.enlightenment.org/about)) |
 | :white_check_mark: | **MATE** | X11 by default, Wayland support WIP ([Source](https://github.com/mate-desktop/mate-wayland-session)) |
 | :white_check_mark: | **LXQt** | X11 by default, Wayland support WIP (Sources: [1](https://lxqt-project.org/blog/2024/04/15/wayland_faq/) [2](https://lxqt-project.org/release/2024/11/05/release-lxqt-2-1-0/)) |
 | :white_check_mark: | **Moksha** | X11 by default, supports Wayland clients ([Source](https://github.com/JeffHoogland/moksha/blob/ccc2f64f37aad28b72aea14c14bbfdda5dd11cf1/configure.ac#L861)) |
@@ -128,7 +129,6 @@ A side note: Please feel free to change the status accordingly if you use one of
 
 | &nbsp; | DE | Remarks |
 | - | - | - |
-| :question: | Enlightenment | X11 by default, but planned to be discontinued at some point, Wayland support WIP. (Sources [1](https://www.enlightenment.org) [2](https://www.enlightenment.org/about-wayland) [3](https://www.enlightenment.org/about)) |
 | :question: | ... | ... |
 
 ## Display Managers
