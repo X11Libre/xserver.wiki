@@ -24,8 +24,7 @@ There is a third-party repository hosting and maintaining XLibre packages.
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
-| :white_check_mark: | **All Arch Distros** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
-| :white_check_mark: | **Arch Linux AUR** | PKGBUILDS only, [xlibre-xserver - AUR](https://aur.archlinux.org/packages/xlibre-xserver) |
+| :white_check_mark: | **All Arch Distros** | [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213), [Github with instructions](https://github.com/X11Libre/pkgbuilds-arch-based) , [AUR: PKGBUILDS only with pinned instructions](https://aur.archlinux.org/packages/xlibre-xserver) |
 | :white_check_mark: | **Debian** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/321) |
 | :white_check_mark: | **Devuan** | [xlibre-deb/devuan - Github](https://github.com/xlibre-deb/devuan) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/341) |
 | :white_check_mark: | **DragonFly BSD** | WIP: [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/350) |
