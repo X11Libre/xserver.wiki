@@ -68,6 +68,7 @@ There has been some discussion whether to create packages for XLibre but there i
 | - | - | - |
 | :question: | Debian | Discussions on their forums indicate they will take a wait and see approach ([Source](https://forums.debian.net/viewtopic.php?t=162963)) |
 | :question: | helloSystem | Consideration of XLibre requested ([Source](https://github.com/helloSystem/iso/issues/575)) |
+| :question: | Linux From Scratch | "It's all a matter of maturity and reliability... Give one or two years..." ([Source](https://lists.linuxfromscratch.org/sympa/arc/blfs-dev/2025-06/msg00045.html)) |
 | :question: | Linux Mint | "Let us wait and see how things will evolve." ([Source](https://forums.linuxmint.com/viewtopic.php?t=448452)) |
 | :question: | MX Linux | "Topic Locked - out of control" ([Source](https://forum.mxlinux.org/viewtopic.php?p=823169#p823169)) |
 | :question: | OpenBSD | They have Xenocara, a X.Org 7.7 variant ([Source](https://www.xenocara.org/)) |
