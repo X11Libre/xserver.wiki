@@ -28,10 +28,8 @@ There is a third-party repository hosting and maintaining XLibre packages.
 | :white_check_mark: | **Arch Linux AUR** | PKGBUILDS only, [xlibre-xserver - AUR](https://aur.archlinux.org/packages/xlibre-xserver) |
 | :white_check_mark: | **Debian** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/321) |
 | :white_check_mark: | **Devuan** | [xlibre-deb/devuan - Github](https://github.com/xlibre-deb/devuan) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/341) |
-| :white_check_mark: | **EndeavourOS** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
 | :white_check_mark: | **Fedora** | [kkofler/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/kkofler/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/kkofler-xlibre-xserver/157875) |
 | :white_check_mark: | **FreeBSD** | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
-| :white_check_mark: | **Garuda Linux** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
 | :white_check_mark: | **Gentoo** | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/216) |
 | :white_check_mark: | **GNU Guix** | [:speech_balloon: Tutorial and Discussion](https://github.com/orgs/X11Libre/discussions/291) |
 | :white_check_mark: | **Linux Mint** | [:speech_balloon: Tutorial and Discussion](https://forums.linuxmint.com/viewtopic.php?t=451711) |
