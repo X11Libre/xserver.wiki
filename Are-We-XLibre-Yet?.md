@@ -20,7 +20,7 @@ The maintainers of the distribution announced or created packages for XLibre the
 
 ### Third-party support
 
-There is a third-party repository hosting and maintaining XLibre packages.
+There is a third-party repository hosting and maintaining XLibre packages. To the best of our knowledge, these packages are in working condition.
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
