@@ -8,6 +8,7 @@ Welcome to the XLibre Server wiki! If you have an idea for a new page for the wi
 * [Building XLibre](https://github.com/X11Libre/xserver/wiki/Building-XLibre)
 * [Code Cleanup Blueprints](https://github.com/X11Libre/xserver/wiki/Code-Cleanup-Blueprints)
 * [Compatibility of XLibre](https://github.com/X11Libre/xserver/wiki/Compatibility-of-XLibre)
+* [Cross-platform-development](https://github.com/X11Libre/xserver/wiki/Cross-platform-development-wiki)
 * [Contribution & PR‐submission guidelines](https://github.com/X11Libre/xserver/wiki/Contribution-&-PR%E2%80%90submission-guidelines)
 * [Graphics devices & drivers](https://github.com/X11Libre/xserver/wiki/Graphics-devices-&-drivers)
 * [Installing-XLibre-(WIP)](https://github.com/X11Libre/xserver/wiki/Installing-XLibre-(WIP))
