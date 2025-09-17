@@ -23,3 +23,11 @@ Udev APIs are supported by [a wrapper](https://github.com/wulf7/libudev-devd) ar
 ## APIs:
 ### USB headers:
 USB headers like usb.h, usbhid.c and ... are **not** in their usual location at <dev/usb/usb.h> but they are at <bus/u4b/usb.h>.
+## Build-systems:
+### Meson:
+####  host_machine.system():
+On DragonFlyBSD host_machine.system() returns 'dragonfly' not 'dragonflybsd' this means a naive check for BSDs like 
+```meson
+if host_machine.system().endswith('bsd')
+```
+leaves DragonFlyBSD out.
