@@ -21,6 +21,8 @@ Udev APIs are supported by [a wrapper](https://github.com/wulf7/libudev-devd) ar
 
 # DragonFlyBSD
 ## APIs:
+### epoll
+Same as FreeBSD above.
 ### USB headers:
 USB headers like usb.h, usbhid.c and ... are **not** in their usual location at <dev/usb/usb.h> but they are at <bus/u4b/usb.h>.
 ## Build-systems:
