@@ -40,6 +40,7 @@ There is a third-party repository hosting and maintaining XLibre packages. Unles
 | :white_check_mark: | **NixOS** | [takagemacoed/xlibre-overlay - Codeberg](https://codeberg.org/takagemacoed/xlibre-overlay) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/276) |
 | :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/217) |
 | :white_check_mark: | **Ubuntu** | [xlibre-deb/ubuntu - Github](https://github.com/xlibre-deb/ubuntu) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/322) |
+| :white_check_mark: | **Vendefoul Wolf** | [Video Tutorial in Spanish](https://www.youtube.com/watch?v=HwmEAiId9pc) | |
 | :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/317) | |
 | :white_check_mark: | ... | ... |
 
