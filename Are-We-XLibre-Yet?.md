@@ -20,7 +20,7 @@ The maintainers of the distribution announced or created packages for XLibre the
 
 ### Third-party support
 
-There is a third-party repository hosting and maintaining XLibre packages. To the best of our knowledge, these packages are in working condition.
+There is a third-party repository hosting and maintaining XLibre packages. Unless otherwise stated, these packages are in working condition to the best of our knowledge.
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
@@ -28,6 +28,7 @@ There is a third-party repository hosting and maintaining XLibre packages. To th
 | :white_check_mark: | **Arch Linux AUR** | PKGBUILDS only, [xlibre-xserver - AUR](https://aur.archlinux.org/packages/xlibre-xserver) |
 | :white_check_mark: | **Debian** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/321) |
 | :white_check_mark: | **Devuan** | [xlibre-deb/devuan - Github](https://github.com/xlibre-deb/devuan) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/341) |
+| :building_construction: | **DragonFly BSD** | Contribute at [b-aaz/xlibre-ports at dfbsd](https://github.com/b-aaz/xlibre-ports/tree/dfbsd) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/350) |
 | :white_check_mark: | **EndeavourOS** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
 | :white_check_mark: | **Fedora** | [kkofler/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/kkofler/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/kkofler-xlibre-xserver/157875) |
 | :white_check_mark: | **FreeBSD** | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
