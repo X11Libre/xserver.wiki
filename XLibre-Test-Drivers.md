@@ -26,6 +26,7 @@ To become a test driver, please add your Github handle, short description of har
 | - | - | - | - |
 | [@callmetango](https://github.com/callmetango) | Intel Alder Lake-P GT2 | Gentoo | musl libc ||
 | [@hendrack](https://github.com/hendrack) | Intel 620, Nvidia |  FreeBSD, Gentoo | Nvidia CUDA ||
+| [@soccera1](https://github.com/soccera1) | Intel 1255u + Iris Xe | Gentoo | Touchscreen with pen and finger support ||
 
 ## Ending the Test Driving
 
