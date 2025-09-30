@@ -105,7 +105,6 @@ This section lists desktop environments and their support for X11 and XLibre.
 | :white_check_mark: | **Moksha** | - |
 | :white_check_mark: | **TDE** | - |
 | :white_check_mark: | **XFCE** | - |
-| :white_check_mark: | **IceWM** | - |
 | :question: | ... | should work |
 
 A side note: Please feel free to change the status accordingly if you use one of the above mentioned desktop environments with XLibre.
@@ -172,6 +171,35 @@ A side note: Please feel free to change the status accordingly if you use one of
 | - | - | - | - |
 | :question: | SDDM | KDE | to be replaced by Plasma Login Manager (PLM) in KDE Plasma 7, but PLM may support X11 sessions (Sources [1](https://blog.davidedmundson.co.uk/blog/a-roadmap-for-a-modern-plasma-login-manager/) [2](https://invent.kde.org/plasma/plasma-login-manager/-/blob/752fcbd2bc8e1009601b798668ea74447b771c47/CMakeLists.txt#L127)) |
 | :question: | ... | ... | ... |
+
+## Window Managers
+
+This section lists X11 window managers and their support for XLibre.
+
+### Currently working on XLibre
+
+| &nbsp; | DE | Remarks |
+| - | - | - |
+| :white_check_mark: | **dwm** | - |
+| :white_check_mark: | **EXWM** | Emacs X Window Manager |
+| :white_check_mark: | **Fluorite** | - |
+| :question: | **Fluxbox** | should work |
+| :white_check_mark: | **FVWM** | - |
+| :white_check_mark: | **i3** | - |
+| :white_check_mark: | **IceWM** | - |
+| :white_check_mark: | **KWin** | default on KDE |
+| :white_check_mark: | **Marco** | default on Mate Desktop |
+| :white_check_mark: | **Moksha** | - |
+| :white_check_mark: | **Muffin** | default on Cinnamon desktop |
+| :white_check_mark: | **Mutter** | default since GNOME 3 |
+| :white_check_mark: | **openbox** | - |
+| :white_check_mark: | **StumpWM** | - |
+| :white_check_mark: | **SxWM** | - |
+| :question: | **ratpoison** | should work |
+| :white_check_mark: | **xfwm4** | default on XFCE |
+| :white_check_mark: | **xmonad** | - |
+| :question: | ... | should work |
+
 
 ## Legend for the Icons Used
 
