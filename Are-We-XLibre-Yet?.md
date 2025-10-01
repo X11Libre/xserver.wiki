@@ -180,8 +180,8 @@ This section lists X11 window managers and their support for XLibre.
 
 | &nbsp; | DE | Remarks |
 | - | - | - |
-| :white_check_mark: | **dwm** | - |
 | :white_check_mark: | **AwesomeWM** | - |
+| :white_check_mark: | **dwm** | - |
 | :white_check_mark: | **EXWM** | Emacs X Window Manager |
 | :white_check_mark: | **Fluorite** | - |
 | :question: | **Fluxbox** | should work |
@@ -201,6 +201,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **xmonad** | - |
 | :question: | ... | should work |
 
+A side note: Please feel free to change the status accordingly if you use one of the above mentioned window managers with XLibre or add anything missing.
 
 ## Legend for the Icons Used
 
