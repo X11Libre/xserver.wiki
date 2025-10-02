@@ -30,7 +30,7 @@ Those that are working with several drivers shall have separate entries. If you 
 | Geforce GT 710 | nouveau | xlibre-video-nouveau | |
 | Geforce GT 710 | Nvidia Proprietary | Nvidia 470 | works with patch (not yet merged) |
 | Quadro K1000m (Kepler) | Nvidia Proprietary | Nvidia 470 | works with patch (not yet merged) |
-| GTX 970 (Maxwell 2.0) | Nvidia Proprietary | Nvidia 550.144.03 | Everything works (Except LightDM, I installed gdm3 instead.), no other issues. All display outputs work. |
+| GTX 970 (Maxwell 2.0) | Nvidia Proprietary | Nvidia 550.144.03 | Everything works perfectly, including all display outputs. |
 
 ## Misc older onboard chips
 
