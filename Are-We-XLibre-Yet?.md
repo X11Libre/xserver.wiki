@@ -196,6 +196,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **openbox** | - |
 | :white_check_mark: | **StumpWM** | - |
 | :white_check_mark: | **SxWM** | - |
+| :white_check_mark: | **TWin** | default on Trinity desktop |
 | :question: | **ratpoison** | should work |
 | :white_check_mark: | **xfwm4** | default on XFCE |
 | :white_check_mark: | **xmonad** | - |
