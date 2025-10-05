@@ -56,7 +56,6 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 | :no_entry: | Alpine Linux | Rejected for political reasons (Sources: [1](https://irclogs.alpinelinux.org/%23alpine-devel-2025-06.log) [2](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) [3](https://social.treehouse.systems/@ariadne/114768921289154195)) |
 | :no_entry: | Bazzite | "X11 has been removed, ... not coming back..." ([Source](https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/)) |
 | :no_entry: | Chimera&nbsp;Linux | They have called XLibre maintainers names. ([Source](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF)) |
-| :no_entry: | Debian | "...I am not willing to let Debian become a Nazi bar." ([Source](https://rumble.com/v6ztoh2-debian-xlibre-is-not-allowed-devs-are-nazis.html)) |
 | :no_entry: | Kubuntu | Removed X11 default session for new installs ([Source](https://www.neowin.net/news/end-of-an-era-kubuntu-is-removing-default-support-for-x11-in-new-installs/)) |
 | :no_entry: | MidnightBSD | "It has absolutely nothing to do with DEI..." ([Source](https://xcancel.com/midnightbsd/status/1939122911303909876)) |
 | :no_entry: | NixOS | The maintainers have little to no support for it. ([Source](https://github.com/nixos/nixpkgs/issues/419940)) |
@@ -71,6 +70,7 @@ There has been some discussion whether to create packages for XLibre but there i
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
+| :question: | Debian | Discussions on their forums indicate they will take a wait and see approach ([Source](https://forums.debian.net/viewtopic.php?t=162963)) |
 | :question: | helloSystem | Consideration of XLibre requested ([Source](https://github.com/helloSystem/iso/issues/575)) |
 | :question: | Linux From Scratch | "It's all a matter of maturity and reliability... Give one or two years..." ([Source](https://lists.linuxfromscratch.org/sympa/arc/blfs-dev/2025-06/msg00045.html)) |
 | :question: | Linux Mint | "Let us wait and see how things will evolve." ([Source](https://forums.linuxmint.com/viewtopic.php?t=448452)) |
