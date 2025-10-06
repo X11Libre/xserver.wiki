@@ -15,6 +15,7 @@ The maintainers of the distribution announced or created packages for XLibre the
 | :building_construction: | **GhostBSD** | [Testing ISOs at GhostBSD Jenkins](https://ci.ghostbsd.org/jenkins/job/stable-14/job/Verify%20The%20XLibre%20ISO%20Build%20With%20Testing%20Packages/) [:speech_balloon: Discussion](https://forums.ghostbsd.org/d/597-testing-xlibre-on-ghostbsd) |
 | :white_check_mark: | **OpenMandriva** | [OpenMandrivaAssociation/xlibre - Github](https://github.com/OpenMandrivaAssociation/xlibre) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/280) |
 | :mega: | **Stormux** | Announced [Migration to XLibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre) |
+| :white_check_mark: | **Vendefoul Wolf** | [Vendefoul Wolf JWM spin - Sourceforge](https://vendefoul-wolf-linux.sourceforge.io/#spins) [:speech_balloon: Discussion](https://t.me/vendefoulwolf) |
 | :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - Github](https://github.com/vipnix/livecd) |
 | :white_check_mark: | ... |  ... |
 
@@ -42,8 +43,7 @@ There is a third-party repository hosting and maintaining XLibre packages. Unles
 | :white_check_mark: | **Raspberry Pi OS** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Discussion](https://forums.raspberrypi.com/viewtopic.php?t=391786) |
 | :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/217) |
 | :white_check_mark: | **Ubuntu** | [xlibre-deb/ubuntu - Github](https://github.com/xlibre-deb/ubuntu) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/322) |
-| :white_check_mark: | **Vendefoul Wolf** | [Video Tutorial in Spanish](https://www.youtube.com/watch?v=HwmEAiId9pc) | |
-| :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/317) | |
+| :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/317) |
 | :white_check_mark: | ... | ... |
 
 ### No support
