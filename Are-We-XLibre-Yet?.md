@@ -46,6 +46,10 @@ There is a third-party repository hosting and maintaining XLibre packages. Unles
 | :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/317) |
 | :white_check_mark: | ... | ... |
 
+#### How to use the above sections
+
+Wherever possible, there is a link to a starting point for using XLibre on the given distribution in the above "Remarks" columns. We also always try to link to a discussion where you can find some fellow users to help each other. For reporting issues, please go to the respective repository or use [Issues · X11Libre/xserver](https://github.com/X11Libre/xserver/issues) for general ones. In case something in the README left you puzzled, please ask in the discussion and maybe create a pull request for clarifying the README. For annoucements, there usually is a link to the source. For work in progress, we try to link to the corresponding issue and encourage you to contribute code or test the solution if you like to. Together we can improve.
+
 ### No support
 
 The maintainers of the distribution expressed concerns about packaging XLibre, do not want to add it or removed X11.
@@ -53,7 +57,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
 | :no_entry: | Aeryn OS | "Hell no." and "Very unlikely." ([Source](https://github.com/orgs/AerynOS/discussions/50#discussioncomment-13550829))
-| :no_entry: | Alpine Linux | Rejected for political reasons (Sources: [1](https://irclogs.alpinelinux.org/%23alpine-devel-2025-06.log) [2](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) [3](https://social.treehouse.systems/@ariadne/114768921289154195)) [4](https://ariadne.space/2025/07/07/two-weeks-of-wayback.html) |
+| :no_entry: | Alpine Linux | Rejected for political reasons (Sources: [1](https://irclogs.alpinelinux.org/%23alpine-devel-2025-06.log) [2](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) [3](https://social.treehouse.systems/@ariadne/114768921289154195) [4](https://ariadne.space/2025/07/07/two-weeks-of-wayback.html)) |
 | :no_entry: | Bazzite | "X11 has been removed, ... not coming back..." ([Source](https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/)) |
 | :no_entry: | Chimera&nbsp;Linux | They have called XLibre maintainers names. ([Source](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF)) |
 | :no_entry: | Kubuntu | Removed X11 default session for new installs ([Source](https://www.neowin.net/news/end-of-an-era-kubuntu-is-removing-default-support-for-x11-in-new-installs/)) |
