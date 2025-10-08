@@ -190,18 +190,24 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **Fluorite** | - |
 | :question: | **Fluxbox** | should work |
 | :white_check_mark: | **FVWM** | - |
+| :question: | **herbstluftwm** | should work |
 | :white_check_mark: | **i3** | - |
 | :white_check_mark: | **IceWM** | - |
 | :white_check_mark: | **KWin** | default on KDE |
+| :question: | **LeftWM** | should work |
 | :white_check_mark: | **Marco** | default on Mate Desktop |
 | :white_check_mark: | **Moksha** | - |
 | :white_check_mark: | **Muffin** | default on Cinnamon desktop |
 | :white_check_mark: | **Mutter** | default since GNOME 3 |
+| :question: | **Notion** | should work |
 | :white_check_mark: | **openbox** | - |
+| :question: | **Qtile** | should work |
+| :question: | **ragnarwm** | should work |
+| :question: | **ratpoison** | should work |
+| :question: | **spectrwm** | should work |
 | :white_check_mark: | **StumpWM** | - |
 | :white_check_mark: | **SxWM** | - |
 | :white_check_mark: | **TWin** | default on Trinity desktop |
-| :question: | **ratpoison** | should work |
 | :white_check_mark: | **xfwm4** | default on XFCE |
 | :white_check_mark: | **xmonad** | - |
 | :question: | ... | should work |
