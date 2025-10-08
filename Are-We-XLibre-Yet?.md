@@ -228,3 +228,8 @@ A side note: Please feel free to change the status accordingly if you use one of
 * [Display manager - ArchWiki](https://wiki.archlinux.org/title/Display_manager)
 * https://github.com/orgs/X11Libre/discussions
 
+### Window Managers
+
+* [fosslife/awesome-ricing: A curated list of awesome tools and technology to help you out with ricing on linux](https://github.com/fosslife/awesome-ricing?tab=readme-ov-file#window-managers)
+* [Comparison of X window managers - Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_X_window_managers)
+* [Guide to X11/Window Managers - Wikibooks, open books for an open world](https://en.wikibooks.org/wiki/Guide_to_X11/Window_Managers)
