@@ -9,11 +9,11 @@ The maintainers of the distribution announced or created packages for XLibre the
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
-| :white_check_mark: | **Artix Linux** | [XlibreOnArtix - artix Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/214) |
+| :white_check_mark: | **Artix Linux** | [XlibreOnArtix - artix Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix) [:speech_balloon: Artix Linux Forum](https://forum.artixlinux.org/index.php?action=search;sa=results;search=xlibre) |
 | :mega: | **CuerdOS** | Announced [possible incorporation of XLibre](https://t.me/CuerdOS_Noticias/112) in v2.0 |
 | :building_construction: | **Devuan** | Contribute at [Add seatd support - X11Libre/xserver](https://github.com/X11Libre/xserver/issues/202) |
 | :building_construction: | **GhostBSD** | [Testing ISOs at GhostBSD Jenkins](https://ci.ghostbsd.org/jenkins/job/stable-14/job/Verify%20The%20XLibre%20ISO%20Build%20With%20Testing%20Packages/) [:speech_balloon: Discussion](https://forums.ghostbsd.org/d/597-testing-xlibre-on-ghostbsd) |
-| :white_check_mark: | **OpenMandriva** | [OpenMandrivaAssociation/xlibre - Github](https://github.com/OpenMandrivaAssociation/xlibre) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/280) |
+| :white_check_mark: | **OpenMandriva** | [OpenMandriva…/xlibre - Github](https://github.com/OpenMandrivaAssociation/xlibre) [:speech_balloon: OpenMandriva Forum](https://forum.openmandriva.org/search?q=xlibre) |
 | :mega: | **Stormux** | Announced [Migration to XLibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre) |
 | :white_check_mark: | **Vendefoul Wolf** | [Vendefoul Wolf JWM spin - Sourceforge](https://vendefoul-wolf-linux.sourceforge.io/#spins) [:speech_balloon: Discussion](https://t.me/vendefoulwolf) |
 | :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - Github](https://github.com/vipnix/livecd) |
@@ -26,24 +26,24 @@ There is a third-party repository hosting and maintaining XLibre packages. Unles
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
-| :white_check_mark: | **All Arch Distros** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
+| :white_check_mark: | **All Arch Distros** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **Arch Linux AUR** | PKGBUILDS only, [xlibre-xserver - AUR](https://aur.archlinux.org/packages/xlibre-xserver) |
-| :white_check_mark: | **Debian** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/321) |
-| :white_check_mark: | **Devuan** | [xlibre-deb/devuan - Github](https://github.com/xlibre-deb/devuan) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/341) |
-| :building_construction: | **DragonFly BSD** | Contribute at [b-aaz/xlibre-ports at dfbsd](https://github.com/b-aaz/xlibre-ports/tree/dfbsd) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/350) |
-| :white_check_mark: | **EndeavourOS** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
+| :white_check_mark: | **Debian** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
+| :white_check_mark: | **Devuan** | [xlibre-deb/devuan - Github](https://github.com/xlibre-deb/devuan) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/6) |
+| :building_construction: | **DragonFly BSD** | Contribute at [b-aaz/xlibre-ports at dfbsd](https://github.com/b-aaz/xlibre-ports/tree/dfbsd) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/22) |
+| :white_check_mark: | **EndeavourOS** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **Fedora** | [kkofler/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/kkofler/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/kkofler-xlibre-xserver/157875) |
 | :white_check_mark: | **FreeBSD** | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
-| :white_check_mark: | **Garuda Linux** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/213) |
-| :white_check_mark: | **Gentoo** | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/216) |
-| :white_check_mark: | **GNU Guix** | [:speech_balloon: Tutorial and Discussion](https://github.com/orgs/X11Libre/discussions/291) |
-| :white_check_mark: | **Linux Mint** | [:speech_balloon: Tutorial and Discussion](https://forums.linuxmint.com/viewtopic.php?t=451711) |
+| :white_check_mark: | **Garuda Linux** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
+| :white_check_mark: | **Gentoo** | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo) [:speech_balloon: Gentoo Forums](https://forums.gentoo.org/search.php?mode=results&search_keywords=xlibre&show_results=topics) |
+| :white_check_mark: | **GNU Guix** | [:speech_balloon: Tutorial and Discussion](https://github.com/X11Libre/packaging/discussions/8) |
+| :white_check_mark: | **Linux Mint** | [:speech_balloon: Tutorial and Discussion - Linux Mint Forums](https://forums.linuxmint.com/viewtopic.php?t=451711) |
 | :white_check_mark: | **macOS** | Builds (XQuartz) [X11Libre/xserver@f40afc8 - Github](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
-| :white_check_mark: | **NixOS** | [takagemacoed/xlibre-overlay - Codeberg](https://codeberg.org/takagemacoed/xlibre-overlay) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/276) |
-| :white_check_mark: | **Raspberry Pi OS** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Discussion](https://forums.raspberrypi.com/viewtopic.php?t=391786) |
-| :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/217) |
-| :white_check_mark: | **Ubuntu** | [xlibre-deb/ubuntu - Github](https://github.com/xlibre-deb/ubuntu) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/322) |
-| :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/orgs/X11Libre/discussions/317) |
+| :white_check_mark: | **NixOS** | [takagemacoed/xlibre-overlay - Codeberg](https://codeberg.org/takagemacoed/xlibre-overlay) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/12) |
+| :white_check_mark: | **Raspberry Pi OS** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=391786) |
+| :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/27) |
+| :white_check_mark: | **Ubuntu** | [xlibre-deb/ubuntu - Github](https://github.com/xlibre-deb/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
+| :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
 | :white_check_mark: | ... | ... |
 
 #### How to use the above sections
