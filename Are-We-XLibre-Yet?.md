@@ -1,11 +1,11 @@
-This page lists Linux and Unix-like distributions supporting XLibre and desktop environments supporting X11 so that you can make an informed choice. If you are about to edit this page in response to some political events or you are unsure whether to add something or make a change to this page, please first [talk about it](https://github.com/orgs/X11Libre/discussions/268).
+This page lists distributions, operating systems, desktop environments, X11 display managers and window managers in regard to XLibre support so that you can make an informed choice. If you wish to edit this page due to political events or you are unsure about your intended changes, please first [talk about it](https://github.com/orgs/X11Libre/discussions/268).
 
 
 ## Distributions
 
 ### First-party support
 
-The maintainers of the distribution announced or created packages for XLibre themselves and maintain them or are willing to.
+The maintainers of these distributions created packages for XLibre or intend to create them.
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
@@ -22,7 +22,7 @@ The maintainers of the distribution announced or created packages for XLibre the
 
 ### Third-party support
 
-There is a third-party repository hosting and maintaining XLibre packages. Unless otherwise stated, these packages are in working condition to the best of our knowledge.
+There is a third-party repository with XLibre packages for these distributions. Unless otherwise stated, these packages are in working condition to the best of our knowledge.
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
@@ -48,7 +48,7 @@ There is a third-party repository hosting and maintaining XLibre packages. Unles
 
 #### How to use the above sections
 
-Wherever possible, there is a link to a starting point for using XLibre on the given distribution in the above "Remarks" columns. We also always try to link to a discussion where you can find some fellow users to help each other. For reporting issues, please go to the respective repository or use [Issues · X11Libre/xserver](https://github.com/X11Libre/xserver/issues) for general ones. In case something in the README left you puzzled, please ask in the discussion and maybe create a pull request for clarifying the README. For annoucements, there usually is a link to the source. For work in progress, we try to link to the corresponding issue and encourage you to contribute code or test the solution if you like to. Together we can improve.
+Wherever possible, there is a link to a starting point for using XLibre in the above "Remarks" columns. We also always try to link to a discussion where you can find some fellow users and help each other. For reporting issues, please go to the respective repository or use [Issues · X11Libre/xserver](https://github.com/X11Libre/xserver/issues) for general ones. For work in progress, we encourage you to contribute code or test the solution if you like to. Together we can improve.
 
 ### No support
 
