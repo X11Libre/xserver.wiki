@@ -158,6 +158,7 @@ This section lists display managers and their support for X11 and XLibre.
 | :white_check_mark: | **SLiM** | (agnostic) | systemd logind free, available at [SLiM-fork](https://slim-fork.sourceforge.io/) |
 | :white_check_mark: | **TDM** | TDE | Available through [third-party packages](https://wiki.trinitydesktop.org/Category:Documentation#Installing_from_a_Package_Manager) |
 | :white_check_mark: | **XDM** | (agnostic) | - |
+| :white_check_mark: | **LY** | (agnostic) | ncurses-like TUI display manager: https://github.com/fairyglade/ly |
 | :question: | ... | ... | should work |
 
 A side note: Please feel free to change the status accordingly if you use one of the above mentioned display managers with XLibre.
