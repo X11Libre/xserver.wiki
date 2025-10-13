@@ -26,7 +26,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
-| :white_check_mark: | **All Arch Distros** | [X11Libre/pkgbuilds-arch-based - Github](https://github.com/X11Libre/pkgbuilds-arch-based) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
+| :white_check_mark: | **All Arch Distros** | [Arch x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **Arch Linux AUR** | PKGBUILDS only, [xlibre-xserver - AUR](https://aur.archlinux.org/packages/xlibre-xserver) |
 | :white_check_mark: | **Debian** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **Devuan** | [xlibre-deb/devuan - Github](https://github.com/xlibre-deb/devuan) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/6) |
