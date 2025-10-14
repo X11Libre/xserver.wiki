@@ -1,4 +1,4 @@
-This page lists distributions, operating systems, desktop environments, X11 display managers and window managers in regard to XLibre support so that you can make an informed choice. If you wish to edit this page due to political events or you are unsure about your intended changes, please first [talk about it](https://github.com/orgs/X11Libre/discussions/268).
+This page lists distributions, operating systems and X11 software in regard to XLibre support so that you can make an informed choice. If you wish to edit this page due to political events or you are unsure about your intended changes, please first [talk about it](https://github.com/orgs/X11Libre/discussions/268).
 
 
 ## Distributions
