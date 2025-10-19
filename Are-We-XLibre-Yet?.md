@@ -42,9 +42,9 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **macOS** | Builds (XQuartz) [X11Libre/xserver@f40afc8 - Github](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
 | :white_check_mark: | **Manjaro Linux** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **NixOS** | [takagemacoed/xlibre-overlay - Codeberg](https://codeberg.org/takagemacoed/xlibre-overlay) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/12) |
-| :white_check_mark: | **Raspberry Pi OS** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=391786) |
+| :white_check_mark: | **Raspberry&nbsp;Pi&nbsp;OS** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=391786) |
 | :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/27) |
-| :white_check_mark: | **SteamOS** | [AMD x86_64 PC](https://x11libre.net/repo/arch_based/x86_64/README.html) \| [SteamDeck installer](https://github.com/HaplessIdiot/xlibresteamdeckinstaller) [:speech_balloon: Steam Forums](https://steamcommunity.com/discussions/forum/11/524225948489404412/) |
+| :white_check_mark: | **SteamOS** | [AMD x86_64 PC](https://x11libre.net/repo/arch_based/x86_64/README.html) \| [SteamDeck install](https://github.com/HaplessIdiot/xlibresteamdeckinstaller) [:speech_balloon: Steam Forums](https://steamcommunity.com/discussions/forum/11/524225948489404412/) |
 | :white_check_mark: | **Ubuntu** | [xlibre-deb/ubuntu - Github](https://github.com/xlibre-deb/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
 | :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
 | :white_check_mark: | ... | ... |
