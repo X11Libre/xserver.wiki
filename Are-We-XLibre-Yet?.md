@@ -40,6 +40,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **Gentoo** | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo) [:speech_balloon: Gentoo Forums](https://forums.gentoo.org/search.php?mode=results&search_keywords=xlibre&show_results=topics) |
 | :white_check_mark: | **GNU Guix** | [:speech_balloon: Tutorial and Discussion](https://github.com/X11Libre/packaging/discussions/8) |
 | :building_construction: | **GNU Hurd** | Contribute to [:speech_balloon: XLibre on Hurd](https://github.com/X11Libre/packaging/discussions/41#discussioncomment-14725003)
+| :white_check_mark: | **Lilidog** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **Linux Mint** | [:speech_balloon: Tutorial and Discussion - Linux Mint Forums](https://forums.linuxmint.com/viewtopic.php?t=451711) |
 | :white_check_mark: | **macOS** | Builds (XQuartz) [X11Libre/xserver@f40afc8 - Github](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
 | :white_check_mark: | **Manjaro Linux** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
