@@ -201,7 +201,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **Fluorite** | - |
 | :question: | **Fluxbox** | should work |
 | :white_check_mark: | **FVWM** | - |
-| :question: | **herbstluftwm** | should work |
+| :white_check_mark: : | **herbstluftwm** | - |
 | :white_check_mark: | **i3** | - |
 | :white_check_mark: | **IceWM** | - |
 | :white_check_mark: | **KWin** | default on KDE |
