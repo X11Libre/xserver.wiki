@@ -206,6 +206,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **herbstluftwm** | - |
 | :white_check_mark: | **i3** | - |
 | :white_check_mark: | **IceWM** | - |
+| :white_check_mark: | **JWM** | - |
 | :white_check_mark: | **KWin** | default on KDE |
 | :question: | **LeftWM** | should work |
 | :white_check_mark: | **Marco** | default on Mate Desktop |
