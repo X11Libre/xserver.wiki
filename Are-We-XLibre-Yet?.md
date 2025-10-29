@@ -199,7 +199,7 @@ This section lists X11 window managers and their support for XLibre.
 | &nbsp; | DE | Remarks |
 | - | - | - |
 | :white_check_mark: | **AwesomeWM** | - |
-| :question: | **bspwm** | should work |
+| :white_check_mark: | **bspwm** | - |
 | :white_check_mark: | **dwm** | - |
 | :white_check_mark: | **EXWM** | Emacs X Window Manager |
 | :white_check_mark: | **Fluorite** | - |
