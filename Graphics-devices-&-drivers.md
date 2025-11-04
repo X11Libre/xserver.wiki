@@ -29,9 +29,12 @@ Those that are working with several drivers shall have separate entries. If you 
 | | nouveau | modesetting | no acceleration (glamor) |
 | RTX 30 mobile series | Nvidia Proprietary | Nvidia | |
 | RTX 3070 | Nvidia Proprietary | Nvidia | |
+| Geforce 210 (Tesla, GT218) | Nvidia 340 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 340 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works with [patched](https://github.com/X11Libre/xserver/pull/658) [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) |
+| Geforce GTX 560 (Fermi, GF114) | Nvidia 390 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 390 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works with [patched](https://github.com/X11Libre/xserver/pull/658) [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) |
 | Geforce GTX 1050/1070 | Nvidia Proprietary | Nvidia 570-575 |
 | Geforce GT 710 | nouveau | xlibre-video-nouveau | |
 | Geforce GT 710 | Nvidia Proprietary | Nvidia 470 | works with patch (not yet merged) |
+| Geforce GTX 760 (Kepler, GK104) | Nvidia 470 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 470 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works with [patched](https://github.com/X11Libre/xserver/pull/658) [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) |
 | Quadro K1000m (Kepler) | Nvidia Proprietary | Nvidia 470 | works with patch (not yet merged) |
 | GTX 970 (Maxwell 2.0) | Nvidia Proprietary | Nvidia 550.144.03 | Everything works perfectly, including all display outputs. |
 
