@@ -32,7 +32,7 @@ This forces the Nvidia driver to be loaded, even if it was compiled for a differ
 
 Maintaining compatibility with the proprietary Nvidia driver is double-edged. On the one hand, it would be desirable from a software architecture and FOSS approach perspective to replace this driver with an open source driver like [nouveau - Wikipedia](https://en.wikipedia.org/wiki/Nouveau_(software)). On the other hand, the XLibre project does not want to scare people away or force them to spend a lot of money on new hardware. And XLibre doesn't see it as a "feature" to break existing functionality like some other projects do.
 
-The whole situation would be *much* better if the Nvidia folks would just start cleaning up their code, split their big driver [blob - Wikipedia](https://en.wikipedia.org/wiki/Binary_blob) into different modules per ABI, stop doing questionable hacks and use the driver API as it was designed (e.g. not highjacking the protocol dispatcher, doing their own RANDR implementation, etc, etc). Given Nvidia's resources, this should be perfectly feasible. If you like to tell Nvidia what you think about the situation, feel free to do so at [575 release feedback & discussion - Graphics / Linux / Linux - NVIDIA Developer Forums](https://forums.developer.nvidia.com/t/575-release-feedback-discussion/330513).
+The whole situation would be *much* better if the Nvidia folks would just start cleaning up their code, split their big driver [blob - Wikipedia](https://en.wikipedia.org/wiki/Binary_blob) into different modules per ABI, stop doing questionable hacks and use the driver API as it was designed (e.g. not hijacking the protocol dispatcher, doing their own RANDR implementation, etc, etc). Given Nvidia's resources, this should be perfectly feasible. If you like to tell Nvidia what you think about the situation, feel free to do so at [575 release feedback & discussion - Graphics / Linux / Linux - NVIDIA Developer Forums](https://forums.developer.nvidia.com/t/575-release-feedback-discussion/330513).
 
 There is also an intentionally large warning in the `Xorg.{n}.log` when loading the proprietary Nvidia driver reminding you of this very fact.
 
@@ -56,7 +56,7 @@ Quoting the [project page of nouveau](https://nouveau.freedesktop.org/):
 
 Please refer to the [nouveau CodeNames · freedesktop.org](https://nouveau.freedesktop.org/CodeNames.html) to get a rough idea of the Nvidia graphics cards supported by this driver.
 
-The XLibre project is constantly tracking and integrating changes of the upstream nouveau project. Effectivly all improvements made there will be available for the XLibre users too.
+The XLibre project is constantly tracking and integrating changes of the upstream nouveau project. Effectively all improvements made there will be available for the XLibre users too.
 
 ### Deprecated nv driver for Nvidia cards
 
