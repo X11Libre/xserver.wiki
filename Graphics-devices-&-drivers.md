@@ -37,7 +37,7 @@ Those that are working with several drivers shall have separate entries. If you 
 | | Nvidia Proprietary | Nvidia | |
 | | | modesetting | buggy |
 | | nouveau | modesetting | no acceleration (glamor) |
-
+| RTX 2060 | Proprietary 580-open (DKMS) | xserver-xorg-video-nvidia-580 | had to symlink nvidia_drv.so into xlibre module path, 10-nvidia.conf file was not sufficient |   
 ## Misc older onboard chips
 
 | Model | Driver | Remarks |
