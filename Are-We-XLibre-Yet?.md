@@ -201,34 +201,34 @@ This section lists X11 window managers and their support for XLibre.
 
 | &nbsp; | DE | Remarks |
 | - | - | - |
-| :white_check_mark: | **AwesomeWM** | - |
-| :white_check_mark: | **bspwm** | - |
-| :white_check_mark: | **dwm** | - |
-| :white_check_mark: | **EXWM** | Emacs X Window Manager |
-| :white_check_mark: | **Fluorite** | - |
-| :question: | **Fluxbox** | should work |
-| :white_check_mark: | **FVWM** | - |
-| :white_check_mark: | **herbstluftwm** | - |
-| :white_check_mark: | **i3** | - |
-| :white_check_mark: | **IceWM** | - |
-| :white_check_mark: | **JWM** | - |
-| :white_check_mark: | **KWin** | default on KDE |
-| :question: | **LeftWM** | should work |
-| :white_check_mark: | **Marco** | default on Mate Desktop |
-| :white_check_mark: | **Moksha** | - |
-| :white_check_mark: | **Muffin** | default on Cinnamon desktop |
-| :white_check_mark: | **Mutter** | default since GNOME 3 |
-| :question: | **Notion** | should work |
-| :white_check_mark: | **openbox** | - |
-| :question: | **Qtile** | should work |
-| :question: | **ragnarwm** | should work |
-| :question: | **ratpoison** | should work |
-| :question: | **spectrwm** | should work |
-| :white_check_mark: | **StumpWM** | - |
-| :white_check_mark: | **SxWM** | - |
-| :white_check_mark: | **TWin** | default on Trinity desktop |
-| :white_check_mark: | **xfwm4** | default on XFCE |
-| :white_check_mark: | **xmonad** | - |
+| :white_check_mark: | **AwesomeWM** | [Homepage](https://awesomewm.org) [awesomeWM/awesome - GitHub](https://github.com/awesomeWM/awesome) |
+| :white_check_mark: | **bspwm** | [baskerville/bspwm - GitHub](https://github.com/baskerville/bspwm) |
+| :white_check_mark: | **dwm** | [Homepage](https://dwm.suckless.org/) [dwm - git.suckless.org](https://git.suckless.org/dwm) |
+| :white_check_mark: | **EXWM** | [emacs-exwm/exwm - GitHub](https://github.com/emacs-exwm/exwm) |
+| :white_check_mark: | **Fluorite** | [l0wigh/Fluorite - GitHub](https://github.com/l0wigh/Fluorite) |
+| :question: | **Fluxbox** | [Homepage](https://fluxbox.org) [fluxbox/fluxbox - GitHub](https://github.com/fluxbox/fluxbox), should work |
+| :white_check_mark: | **FVWM** | [Homepage](https://www.fvwm.org) [fvwmorg/fvwm3 - GitHub](https://github.com/fvwmorg/fvwm3) |
+| :white_check_mark: | **herbstluftwm** | [Homepage](https://herbstluftwm.org/) [herbstluftwm/herbstluftwm - GitHub](https://github.com/herbstluftwm/herbstluftwm) |
+| :white_check_mark: | **i3** | [Homepage](https://i3wm.org) [i3/i3 - GitHub](https://github.com/i3/i3) |
+| :white_check_mark: | **IceWM** | [Homepage](https://ice-wm.org) [bbidulock/icewm - GitHub](https://github.com/bbidulock/icewm) |
+| :white_check_mark: | **JWM** | [Homepage](https://joewing.net/projects/jwm) [joewing/jwm - GitHub](https://github.com/joewing/jwm) |
+| :white_check_mark: | **KWin** | [KDE/kwin - GitHub](https://github.com/KDE/kwin), default on KDE |
+| :question: | **LeftWM** | [Homepage](https://leftwm.org/) [leftwm/leftwm - GitHub](https://github.com/leftwm/leftwm) , should work |
+| :white_check_mark: | **Marco** | [Homepage](https://wiki.mate-desktop.org/mate-desktop/components/marco/) [mate-desktop/marco - GitHub](https://github.com/mate-desktop/marco), default on Mate Desktop |
+| :white_check_mark: | **Moksha** | [Homepage](https://www.bodhilinux.com/moksha-desktop) [JeffHoogland/moksha - GitHub](https://github.com/JeffHoogland/moksha) |
+| :white_check_mark: | **Muffin** | [linuxmint/muffin - GitHub](https://github.com/linuxmint/muffin), default on Cinnamon desktop |
+| :white_check_mark: | **Mutter** | [Homepage](https://mutter.gnome.org) [GNOME/mutter - GitLab](https://gitlab.gnome.org/GNOME/mutter), default since GNOME 3 |
+| :question: | **Notion** | [Homepage](https://notionwm.net/) [raboof/notion - GitHub](https://github.com/raboof/notion), should work |
+| :white_check_mark: | **openbox** | [Homepage](https://openbox.org) [Mikachu/openbox - GitHub](https://github.com/mikachu/openbox) |
+| :question: | **Qtile** | [Homepage](https://qtile.org) [qtile/qtile - GitHub](https://github.com/qtile/qtile/), should work |
+| :question: | **ragnarwm** | [Homepage](https://ragnar-website.vercel.app/) [cococry/ragnar - GitHub](https://github.com/cococry/ragnar), should work |
+| :question: | **ratpoison** | [Homepage](https://www.nongnu.org/ratpoison/) [ratpoison - Savannah](https://savannah.nongnu.org/git/?group=ratpoison), should work |
+| :question: | **spectrwm** | [conformal/spectrwm - GitHub](https://github.com/conformal/spectrwm), should work |
+| :white_check_mark: | **StumpWM** | [Homepage](https://stumpwm.github.io/) [stumpwm/stumpwm - GitHub](https://github.com/stumpwm/stumpwm) |
+| :white_check_mark: | **SxWM** | [Homepage](https://mallocd.com/projects/sxwm.html) [uint23/sxwm - GitHub](https://github.com/uint23/sxwm) |
+| :white_check_mark: | **TWin** | [Homepage](https://www.trinitydesktop.org/faq/windowmanager.php) [tdebase/twin - TDE Gitea Workspace](https://mirror.git.trinitydesktop.org/gitea/TDE/tdebase/src/branch/master/twin), default on Trinity desktop |
+| :white_check_mark: | **xfwm4** | [Homepage](https://docs.xfce.org/xfce/xfwm4/start) [Xfce/xfwm4 - GitLab](https://gitlab.xfce.org/xfce/xfwm4), default on XFCE |
+| :white_check_mark: | **xmonad** | [Homepage](https://xmonad.org/) [xmonad/xmonad - GitHub](https://github.com/xmonad/xmonad) |
 | :question: | ... | should work |
 
 A side note: Please feel free to change the status accordingly if you use one of the above mentioned window managers with XLibre or add anything missing.
