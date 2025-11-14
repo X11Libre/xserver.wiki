@@ -46,6 +46,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **Gentoo** | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo) [:speech_balloon: Gentoo Forums](https://forums.gentoo.org/search.php?mode=results&search_keywords=xlibre&show_results=topics) |
 | :white_check_mark: | **GNU Guix** | [:speech_balloon: Tutorial and Discussion](https://github.com/X11Libre/packaging/discussions/8) |
 | :building_construction: | **GNU Hurd** | Contribute to [:speech_balloon: XLibre on Hurd](https://github.com/X11Libre/packaging/discussions/41#discussioncomment-14725003)
+| :white_check_mark: | **Kali Linux** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **KDE neon** | [xlibre-deb/ubuntu - Github](https://github.com/xlibre-deb/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
 | :white_check_mark: | **Lilidog** | [xlibre-deb/debian - Github](https://github.com/xlibre-deb/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **Linux Mint** | [:speech_balloon: Tutorial and Discussion - Linux Mint Forums](https://forums.linuxmint.com/viewtopic.php?t=451711) |
