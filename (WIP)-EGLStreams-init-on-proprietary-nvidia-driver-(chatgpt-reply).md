@@ -70,9 +70,9 @@ void init_egl_device() {
 }
 ```
 
-2. Initialize EGL with the NVIDIA Device
+### 2. Initialize EGL with the NVIDIA Device
 
-Once the EGLDevice is chosen, the next step is to initialize the EGL display. This is done using eglGetPlatformDisplayEXT() to obtain a display connection for the specific EGL device.
+Once the EGLDevice is chosen, the next step is to initialize the EGL display. This is done using `eglGetPlatformDisplayEXT()` to obtain a display connection for the specific EGL device.
 
 ```c
 EGLDisplay egl_display;
@@ -94,8 +94,8 @@ void init_egl_display() {
 }
 ```
 
-3. Create EGLConfig and EGLContext
-Next, create the EGLConfig and EGLContext needed for rendering.
+### 3. Create EGLConfig and EGLContext
+Next, create the `EGLConfig` and `EGLContext` needed for rendering.
 
 ```c
 EGLConfig egl_config;
@@ -130,7 +130,7 @@ void create_egl_context() {
 }
 ```
 
-4. Set Up an EGLStream for Buffer Management
+### 4. Set Up an EGLStream for Buffer Management
 This part involves setting up EGLStreams for buffer management and rendering. You will need to use NVIDIA-specific extensions to create a stream-based surface.
 
 ```c
@@ -163,7 +163,7 @@ void create_egl_stream_surface() {
 }
 ```
 
-5. Render to the Stream and Swap Buffers
+### 5. Render to the Stream and Swap Buffers
 Once the context, surface, and stream are set up, you can render content to the surface and swap buffers.
 
 ```c
@@ -178,7 +178,7 @@ void render_to_surface() {
 }
 ```
 
-6. Synchronization with Wayland
+### 6. Synchronization with Wayland
 In a full-fledged Wayland compositor, synchronization is key. You would need to manage synchronization between Wayland buffers and EGL streams. This is done using synchronization primitives like EGL sync objects or Wayland-specific mechanisms.
 
 ```c
@@ -188,7 +188,7 @@ void sync_with_wayland() {
 }
 ```
 
-🎬 Conclusion
-The steps above outline how to initialize EGL with NVIDIA’s proprietary driver in a Wayland compositor. The critical part is using EGLStreams to interface with the NVIDIA GPU, bypassing traditional GBM or DRM buffers. This approach allows the compositor to render to a display using the proprietary NVIDIA driver, but it requires handling NVIDIA-specific extensions like EGL_EXT_platform_device, EGL_EXT_device_base, and EGL_KHR_stream.
+## 🎬 Conclusion
+The steps above outline how to initialize EGL with NVIDIA’s proprietary driver in a Wayland compositor. The critical part is using EGLStreams to interface with the NVIDIA GPU, bypassing traditional GBM or DRM buffers. This approach allows the compositor to render to a display using the proprietary NVIDIA driver, but it requires handling NVIDIA-specific extensions like `EGL_EXT_platform_device`, `EGL_EXT_device_base`, and `EGL_KHR_stream`.
 
 In a production Wayland compositor, you would need to integrate this process more deeply into the Wayland protocol, including proper synchronization, buffer management, and event handling. NVIDIA’s proprietary stack is more closed and less flexible than open-source stacks, so using EGLStreams requires care and proper configuration.
