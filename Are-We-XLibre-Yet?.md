@@ -19,7 +19,7 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | :white_check_mark: | **Nemesis** | [:speech_balloon: Nemesis Arch based Porteus - Porteus Forum](https://forum.porteus.org/viewforum.php?f=137) |
 | :white_check_mark: | **OpenMandriva** | […Mandriva…/xlibre - Github](https://github.com/OpenMandrivaAssociation/xlibre) [:speech_balloon: OpenMandriva Forum](https://forum.openmandriva.org/search?q=xlibre) |
 | :mega: | **Stormux** | Announced [Migration to XLibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre) |
-| :white_check_mark: | **Vendefoul&nbsp;Wolf** | [Vendefoul Wolf JWM spin - Sourceforge](https://vendefoul-wolf-linux.sourceforge.io/#spins) [:speech_balloon: Discussion](https://t.me/vendefoulwolf) |
+| :white_check_mark: | **Vendefoul&nbsp;Wolf** | [Vendefoul Wolf - Sourceforge](https://vendefoul-wolf-linux.sourceforge.io) [:speech_balloon: Discussion](https://t.me/vendefoulwolf) |
 | :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - Github](https://github.com/vipnix/livecd) |
 | :white_check_mark: | ... |  ... |
 
