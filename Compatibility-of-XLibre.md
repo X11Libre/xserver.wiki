@@ -18,7 +18,7 @@ The ABIs of the XLibre Xserver are versioned and loadable modules such as the DD
 
 ## Nvidia proprietary driver
 
-Even when changing the ABI of XLibre, the project strives to keep the [proprietary Nvidia driver](https://www.nvidia.com/en-us/drivers/) working. To use the proprietary driver, please add the following to your X configuration, e.g. `xorg.conf`:
+Even when changing the ABI of XLibre, the project strives to keep the [proprietary Nvidia driver](https://www.nvidia.com/en-us/drivers/) working. **Up to version 25.0.0.15**, please add the following to your X configuration, e.g. `xorg.conf` to use the proprietary driver:
 
 ```conf
 Section "ServerFlags"
@@ -26,7 +26,11 @@ Section "ServerFlags"
 EndSection
 ```
 
-This forces the Nvidia driver to be loaded, even if it was compiled for a different ABI version, which is the case with XLibre. Please be advised that this setting allows any modules built for a different, potentially incompatible version of the X server to load, not only the proprietary Nvidia driver. There is already a feature request to [Make ServerFlags IgnoreABI setting driver-specific · Issue #447 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/447).
+The `IgnoreABI`option forces the Nvidia driver to be loaded, even if it was compiled for a different ABI version, which is the case with XLibre. Please be advised that this setting allows any modules built for a different, potentially incompatible version of the X server to load, not only the proprietary Nvidia driver.
+
+Starting with [**version 25.0.0.16**](https://github.com/X11Libre/xserver/releases/tag/xlibre-xserver-25.0.0.16), the proprietary Nvidia driver is autodetected and handled internally without any special configuration.
+
+In the upcoming [**version 25.1.0**](https://github.com/X11Libre/xserver/milestone/3) we will significantly improve the XLibre support for the proprietary Nvidia driver. Please see [25.1.0 Release planning · Issue #526 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/526) for more on this.
 
 ### A note from the XLibre developers
 
