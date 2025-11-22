@@ -6,8 +6,8 @@ Those that are working with several drivers shall have separate entries. If you 
 | Model | Driver | Remarks |
 |-|-|-|
 | Radeon RX 5000 series | [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) ||
-| AMD Radeon R7 Graphics (Carizzo) APU | [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) | 25.0.0.13: works |
-| AMD Radeon R7 Graphics (Carizzo) APU | modesetting | 25.0.0.13: crashes, stable Xorg works |
+| Radeon R7 (Carizzo) APU | [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) | 25.0.0.16: works |
+| Radeon R7 (Carizzo) APU | modesetting | 25.0.0.16: crashes, stable Xorg works |
 
 ## Intel
 
@@ -16,7 +16,7 @@ Those that are working with several drivers shall have separate entries. If you 
 |UHD Graphics 620|modesetting||
 |HD Graphics 4000|modesetting|Performs better than the DDX intel driver below and has no tearing.|
 |HD Graphics 4000|[intel](https://github.com/X11Libre/xf86-video-intel)||
-|HD Graphics 3000|modesetting| 25.0.0.13: works |
+|HD Graphics 3000|modesetting| 25.0.0.16: works |
 
 ## Nvidia
 
