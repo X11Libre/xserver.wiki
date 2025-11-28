@@ -3,11 +3,12 @@ Those that are working with several drivers shall have separate entries. If you 
 
 ## AMD
 
-| Model | Driver | Remarks |
-|-|-|-|
-| Radeon RX 5000 series | [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) ||
-| Radeon R7 (Carizzo) APU | [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) | 25.0.0.16: works |
-| Radeon R7 (Carizzo) APU | modesetting | 25.0.0.16: crashes, stable Xorg works |
+| Model | Kernel driver | X driver | Remarks |
+|-|-|-|-|
+| Radeon RX 5000 series || [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) ||
+| Radeon R7 (Carizzo) APU + R7 M340 (Volcanic islands) dGPU | amdgpu + amdgpu | [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) + [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) | 25.0.0.16: works |
+| Radeon R7 (Carizzo) APU + R7 M340 (Volcanic islands) dGPU | amdgpu + amdgpu | modesetting + [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) | 25.0.0.16: works |
+| Radeon R7 (Carizzo) APU + R7 M340 (Volcanic islands) dGPU | amdgpu + amdgpu | modesetting + modesetting | 25.0.0.16: crashes (Xorg works) |
 
 ## Intel
 
