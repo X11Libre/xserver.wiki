@@ -214,6 +214,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **IceWM** | [Homepage](https://ice-wm.org) [bbidulock/icewm - GitHub](https://github.com/bbidulock/icewm) |
 | :white_check_mark: | **JWM** | [Homepage](https://joewing.net/projects/jwm) [joewing/jwm - GitHub](https://github.com/joewing/jwm) |
 | :white_check_mark: | **KWin** | [KDE/kwin - GitHub](https://github.com/KDE/kwin), default on KDE |
+| :white_check_mark: | **KWin/X11 sonic** | [Sonic-DE/kwin-x11-sonic](https://github.com/Sonic-DE/kwin-x11-sonic), X11-centric fork of KWin |
 | :question: | **LeftWM** | [Homepage](https://leftwm.org/) [leftwm/leftwm - GitHub](https://github.com/leftwm/leftwm) , should work |
 | :white_check_mark: | **Marco** | [Homepage](https://wiki.mate-desktop.org/mate-desktop/components/marco/) [mate-desktop/marco - GitHub](https://github.com/mate-desktop/marco), default on Mate Desktop |
 | :white_check_mark: | **Moksha** | [Homepage](https://www.bodhilinux.com/moksha-desktop) [JeffHoogland/moksha - GitHub](https://github.com/JeffHoogland/moksha) |
