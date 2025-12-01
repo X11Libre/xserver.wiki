@@ -149,7 +149,7 @@ A side note: Please feel free to change the status accordingly if you use one of
 | - | - | - |
 | :no_entry: | Budgie | Budgie 10.10+ will be Wayland only ([Source](https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905)) |
 | :no_entry: | GNOME | GNOME 50+ will be Wayland only ([Source](https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/)) |
-| :no_entry: | KDE | KDE Plasma 6.8+ will be Wayland only ([Source](https://blogs.kde.org/2025/11/26/going-all-in-on-a-wayland-future/)) |
+| :no_entry: | KDE | KDE Plasma 6.8+ will be Wayland only ([Source](https://blogs.kde.org/2025/11/26/going-all-in-on-a-wayland-future/)) but there is [SonicDE](https://github.com/Sonic-DE) which "aims for keeping and improving the X11-specific ascpects of KDE" |
 | :no_entry: | ... | ... |
 
 ### Unclear support for X11
