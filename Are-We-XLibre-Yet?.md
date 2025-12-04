@@ -124,6 +124,7 @@ This section lists desktop environments and their support for X11 and XLibre.
 | :white_check_mark: | **LXQt** | - |
 | :white_check_mark: | **MATE** | - |
 | :white_check_mark: | **Moksha** | - |
+| :white_check_mark: | **SonicDE** | [SonicDE - GitHub](https://github.com/Sonic-DE), X11-specific KWin and Plasma Desktop |
 | :white_check_mark: | **TDE** | - |
 | :white_check_mark: | **XFCE** | - |
 | :question: | ... | should work |
@@ -139,6 +140,7 @@ A side note: Please feel free to change the status accordingly if you use one of
 | :white_check_mark: | **MATE** | X11 by default, Wayland support WIP ([Source](https://github.com/mate-desktop/mate-wayland-session)) |
 | :white_check_mark: | **LXQt** | X11 by default, Wayland support WIP (Sources: [1](https://lxqt-project.org/blog/2024/04/15/wayland_faq/) [2](https://lxqt-project.org/release/2024/11/05/release-lxqt-2-1-0/)) |
 | :white_check_mark: | **Moksha** | X11 by default, supports Wayland clients ([Source](https://github.com/JeffHoogland/moksha/blob/ccc2f64f37aad28b72aea14c14bbfdda5dd11cf1/configure.ac#L861)) |
+| :white_check_mark: | **SonicDE** | X11 by default, no public plans for Wayland support |
 | :white_check_mark: | **TDE** | X11 by default, no public plans for Wayland support |
 | :white_check_mark: | **XFCE** | X11 by default, Wayland support WIP ([Source](https://wiki.xfce.org/releng/wayland_roadmap)) |
 | :white_check_mark: | **...** | ... |
@@ -149,7 +151,7 @@ A side note: Please feel free to change the status accordingly if you use one of
 | - | - | - |
 | :no_entry: | Budgie | Budgie 10.10+ will be Wayland only ([Source](https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905)) |
 | :no_entry: | GNOME | GNOME 50+ will be Wayland only ([Source](https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/)) |
-| :no_entry: | KDE | KDE Plasma 6.8+ will be Wayland only ([Source](https://blogs.kde.org/2025/11/26/going-all-in-on-a-wayland-future/)) but there is [SonicDE](https://github.com/Sonic-DE) which "aims for keeping and improving the X11-specific ascpects of KDE" |
+| :no_entry: | KDE | KDE Plasma 6.8+ will be Wayland only ([Source](https://blogs.kde.org/2025/11/26/going-all-in-on-a-wayland-future/)), please see [SonicDE](https://github.com/Sonic-DE) for the X11-specific aspects of KDE Plasma 6 |
 | :no_entry: | ... | ... |
 
 ### Unclear support for X11
