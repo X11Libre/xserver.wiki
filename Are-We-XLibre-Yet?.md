@@ -115,7 +115,7 @@ This section lists desktop environments and their support for X11 and XLibre.
 
 | &nbsp; | DE | Remarks |
 | - | - | - |
-| :question: |  Budgie |  should work |
+| :white_check_mark: | **Budgie** | - |
 | :white_check_mark: | **Cinnamon** | - |
 | :question: | Enlightenment | should work |
 | :white_check_mark: | **GNOME** | - |
