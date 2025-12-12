@@ -13,6 +13,7 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | :mega: | **CuerdOS** | Announced [possible incorporation of XLibre](https://t.me/CuerdOS_Noticias/112) in v2.0 |
 | :white_check_mark: | **DeLinuxCo** | [DeLinuxCo Workstation Homepage](https://www.delinuxco.com/) [:speech_balloon: Support](https://www.delinuxco.com/support/) |
 | :building_construction: | **Devuan** | Contribute at [Add seatd support - X11Libre/xserver](https://github.com/X11Libre/xserver/issues/202) |
+| :building_construction: | **FreeBSD** | WIP, please use [b-aaz/xlibre-ports](https://github.com/b-aaz/xlibre-ports) until further notice |
 | :building_construction: | **GhostBSD** | [Testing ISOs at GhostBSD Jenkins](https://ci.ghostbsd.org/jenkins/job/stable-14/job/Verify%20The%20XLibre%20ISO%20Build%20With%20Testing%20Packages/) [:speech_balloon: Discussion](https://forums.ghostbsd.org/d/597-testing-xlibre-on-ghostbsd) |
 | :white_check_mark: | **HomeServerHQ** | [HomeServerHQ](https://www.homeserverhq.com/) [:speech_balloon: HomeServerHQ Forum](https://forum.homeserverhq.com) |
 | :mega: | **Illumarine** | Announced [port of XLibre to illumos - X](https://x.com/IllumarineOS/status/1987576033231634844) |
