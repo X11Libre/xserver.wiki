@@ -10,7 +10,7 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
 | :white_check_mark: | **Artix Linux** | [XlibreOnArtix - artix Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix) [:speech_balloon: Artix Linux Forum](https://forum.artixlinux.org/index.php?action=search;sa=results;search=xlibre) |
-| :mega: | **CuerdOS** | Announced [possible incorporation of XLibre](https://t.me/CuerdOS_Noticias/112) in v2.0 |
+| :white_check_mark: | **CuerdOS** | [CuerdOS Homepage](https://cuerdos.github.io/) [:speech_balloon: Feedback (Telegram)](https://t.me/+GibSWjFc89Q2ODU8) |
 | :white_check_mark: | **DeLinuxCo** | [DeLinuxCo Workstation Homepage](https://www.delinuxco.com/) [:speech_balloon: Support](https://www.delinuxco.com/support/) |
 | :building_construction: | **Devuan** | Contribute at [Add seatd support - X11Libre/xserver](https://github.com/X11Libre/xserver/issues/202) |
 | :building_construction: | **FreeBSD** | WIP, please use [b-aaz/xlibre-ports](https://github.com/b-aaz/xlibre-ports) until further notice |
