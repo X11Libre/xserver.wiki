@@ -2,19 +2,37 @@ This page will describe how to obtain the XLibre Xserver from your distribution 
 
 Please bear with us that the content here is a **work in progress (WIP)**. If you already built the XLibre Xserver from source then please feel free to add the missing parts.
 
-## Getting the Source
+## Preparing The Build
 
-You can either download a release from [Releases · X11Libre/xserver](https://github.com/X11Libre/xserver/releases) or use [Git](https://git-scm.com) to clone the project sources like so:
+To build XLibre, you need some free space on your disk to store the source files, the temporary build files, and the binary files we are about to install. For the sake of simplicity, we assume these are all located below one root directory. The location is up to you. Please change into this directory and export some variables we need later on:
 
 ```shell
-git clone https://github.com/X11Libre/xserver.git
+export XLIBRE_SRC="$(pwd)"
+export XLIBRE_BUILD="${XLIBRE_SRC}/build"
+export XLIBRE_PREFIX="${XLIBRE_SRC}/image"
 ```
 
-## Getting the Build Time Dependencies
+You could also opt to install the built binaries to a different `XLIBRE_PREFIX` like `/usr`, `/usr/local` or `/opt/xlibre`. In this case override the `XLIBRE_PREFIX` like so:
 
-There are quite a few dependencies that must be available before building the XLibre Xserver. These vary by the distribution you use as shown below. Right now, only the Debian/Devuan dependencies are explicitly known.
+```shell
+export XLIBRE_PREFIX="/usr"
+```
 
-### Dependencies for XLibre Xserver on Debian/Devuan
+## Building the XLibre Xserver
+
+### Getting the Source
+
+You can download a release from [Releases · X11Libre/xserver](https://github.com/X11Libre/xserver/releases). After the download, extract the archive to `${XLIBRE_SRC}/xserver`. You can also use [Git](https://git-scm.com) to clone the project sources:
+
+```shell
+git clone https://github.com/X11Libre/xserver.git "${XLIBRE_SRC}/xserver"
+```
+
+### Getting the Build Time Dependencies
+
+There are quite a few dependencies that must be available before building the XLibre Xserver. These vary by the distribution you use, as shown below. Right now, only the Debian/Devuan dependencies are explicitly known.
+
+#### Dependencies for XLibre Xserver on Debian/Devuan
 
 ```shell
 apt-get install x11proto-dev xtrans-dev libpixman-1-dev libxkbcommon-x11-dev \
@@ -24,35 +42,33 @@ libbsd-dev x11proto-xf86dri-dev libgl1-mesa-dev libglu1-mesa-dev \
 libglu1-mesa-dev libgl-dev libdrm-dev xutils-dev mesa-common-dev libgbm-dev \
 libxcb-shape0-dev libxcb-util-dev libxcb-icccm4-dev
 ```
-Some need to build xorgproto from source as well.
-## Building from Source
 
-After cloning the [Xserver repository](https://github.com/X11Libre/xserver.git) or unpacking the sources, change into the source directory and run the [Meson](https://mesonbuild.com) build tool:
+One some older Debian versions you need to build `xorgproto` from source as well.
 
-```shell
-cd "<source dir of xserver>"
-meson setup <prefix> build --buildtype debugoptimized <meson_options>
-ninja -C build
-```
+### Building and Installing
 
-You may specify the install `<prefix>` with for example `--prefix="$(pwd)/image"` and add build time [`<meson_options>`](https://github.com/X11Libre/xserver/blob/master/meson_options.txt) like so: `-Dxnest=false`.
-
-*note: by default meson build will not be optimized (default it `debug` build) and in GPU demanding applications could result stutters. It is suggested to use `debugoptimized` build version instead `release` for ability to have stack trace during crash*
-
-*extra note: if you have some dependencies too old such as xorgproto, you need install [manually](#1-installing-xorgproto)*
-## Installing the Built Artifacts
-
-After compiling the sources you can install the compiled binaries by running:
+After cloning the [Xserver repository](https://github.com/X11Libre/xserver.git) or unpacking the sources, change into the Xserver source directory and run [Meson](https://mesonbuild.com) to configure the build:
 
 ```shell
-sudo ninja -C build install
+cd "${XLIBRE_SRC}/xserer"
+meson setup --prefix "$XLIBRE_PREFIX" "$XLIBRE_BUILD" <buildtype> <meson_options>
 ```
 
-After the successful installation you can find the XLibre Xserver at `<prefix>/usr/local/bin/X`.
+You may want to specify the [`<buildtype>`](https://mesonbuild.com/Builtin-options.html#details-for-buildtype) like so: `--buildtype debugoptimized` or `--buildtype release`. You may also specify the [`<meson_options>`](https://github.com/X11Libre/xserver/blob/master/meson_options.txt) like so: `-Dxnest=false`.
 
-WIP To run the Xserver you need some [drivers](https://github.com/orgs/X11Libre/repositories?q=xf86-) in the `<prefix>/usr/local/lib/xorg/modules/xlibre-...`.
+If you decided to set `XLIBRE_PREFIX` to something like `/usr` or `/opt/xlibre`, you may want to specify the [Directories - Built-in options - Meson](https://mesonbuild.com/Builtin-options.html#directories) as well. These usually are, e.g., `--localstatedir /var` and `--sysconfdir /etc/X11` for the `/usr` prefix and `--localstatedir /var` and `--sysconfdir "${XLIBRE_PREFIX}/etc/X11"` for other prefixes.
+
+Now run the build and install the resulting files:
+
+```shell
+ninja -C "$XLIBRE_BUILD"
+sudo ninja -C "$XLIBRE_BUILD" install
+```
+
+After the successful installation, you can find a symlink to the XLibre Xserver at `${XLIBRE_PREFIX}/bin/X`.
 
 ## Building and installing input drivers
+
 If you install bare XLibre server it does not contain any input drivers. If you start without it - you keyboard will be ignored and you will be required to use ssh session from other system (**the usual crtl-alt-f* are ignored!**).
 
 There are two solutions for this problem:
