@@ -67,40 +67,71 @@ sudo ninja -C "$XLIBRE_BUILD" install
 
 After the successful installation, you can find a symlink to the XLibre Xserver at `${XLIBRE_PREFIX}/bin/X`.
 
-## Building and installing input drivers
+## Building the XLibre Drivers
 
-If you install bare XLibre server it does not contain any input drivers. If you start without it - you keyboard will be ignored and you will be required to use ssh session from other system (**the usual crtl-alt-f* are ignored!**).
+You for sure want to install some [XLibre Drivers](https://github.com/orgs/X11Libre/repositories?q=xf86-) before running the Xserver.
 
-There are two solutions for this problem:
+On a more modern Linux system you'll probably need `xf86-inputl-libinput` to use your mouse and keyboard. On other systems the recommendation is to either go with `xf86-input-evdev` or the `xf86-input-keyboard` and `xf86-input-mouse` combination.
 
-### Using input drivers from already installed Xlibre
-if you have already installed XLibre server you can copy driver manually (yes it is risk for incompatibilities, but during this document preparation you can use 25.0.0.16 for git master):
+Regarding support for graphics cards, XLibre comes with the `xf86-video-modesetting` driver built-in. That one works for the most modern graphics cards on, for example, Linux. Please look up the appropriate video driver if you have a more specialized setup, e.g. when using Nivida cards or older cards or other operating systems.
 
-You need to copy `/usr/lib/xorg/modules/xlibre-25.0/input/libinput_drv.so` to `<prefix>/lib/xorg/modules/xlibre-25.0/input/`) (the path can be slightly different - there can be arch component, for example `/usr/lib/x86_64-linux-gnu/xorg/modules/xlibre-25.0/input/libinput_drv.so` and  similar ) 
+### Getting the Source
 
-And then you wire configuration, copy `/usr/share/X11/xorg.conf.d/*-libinput.conf` to `<prefix>/share/X11/xorg.conf.d`
-  
-### building xf86-input-libinput
+You can download a release from the "Releases" section of the respective driver. After the download, extract the archive to `${XLIBRE_SRC}/<drivername>`. You can also use [Git](https://git-scm.com) to clone the driver sources. Using the example of `xf86-input-libinput](https://github.com/X11Libre/xf86-input-libinput)`:
 
-Firstly you need libinput dev headers, for debian/devuan like:
-```
-apt install libinput-dev
-```
-
-Then get source:
-
-```
-git clone --depth 2 https://github.com/X11Libre/xf86-input-libinput
-```
-
-Configure source code:
-```
+```shell
+cd "${XLIBRE_SRC}/.."
+git clone https://github.com/X11Libre/xf86-input-libinput.git
 cd xf86-input-libinput
-PKG_CONFIG_PATH=<xserver_prefix>/lib64/pkgconfig meson setup build --prefix <xserver_prefix>
-cd build
-ninja install
 ```
-*for example, configuration can look: `PKG_CONFIG_PATH=/usr/local/xlibre/lib/x86_64-linux-gnu/pkgconfig meson setup build --prefix /usr/local/xlibre`, if using /usr/local/xlibre as prefix*
+
+### Building And Installing 
+
+The XLibre drivers use either [GNU Autotools](https://www.gnu.org/software/automake/manual/html_node/Autotools-Introduction.html) or [Meson](https://mesonbuild.com). You can tell them apart by the existence of either a `autogen.sh` or `meson.build` file in the top source directory. If both files exist, we recommend using Meson.
+
+The next two sections explain how to deal with these build systems.
+
+#### Building An XLibre Driver with GNU autotools
+
+To use this method, you need to have [GNU Autoconf](https://www.gnu.org/software/autoconf/autoconf.html), [GNU Libtool](https://www.gnu.org/software/libtool/libtool.html) and [GNU Make](https://www.gnu.org/software/make/) installed.
+
+After cloning or unpacking the sources, change into the driver source directory, run `autogen.sh` and configure the build:
+
+```shell
+NOCONFIGURE=1 ./autogen.sh
+PKG_CONFIG_PATH="${XLIBRE_PREFIX}/lib/pkgconfig" \
+    ./configure --prefix="$XLIBRE_PREFIX" <configure_options>
+```
+
+You can list the available `<configure_options>` by running `./configure --help`. Please see [How to Use the Autotools configure Command to Build Software from Source](https://www.fosslife.org/how-use-autotools-configure-command-build-software-source.html) for how to enable and disable these options.
+
+Now run the build and install the resulting files into the drivers directory of `XLIBRE_PREFIX`:
+
+```shell
+make
+sudo make install
+```
+
+#### Building An XLibre Driver with Meson
+
+To use this method, you need to have [Meson](https://mesonbuild.com) installed.
+
+After cloning or unpacking the sources, change into the driver source directory and run Meson to configure the build:
+
+```shell
+PKG_CONFIG_PATH="${XLIBRE_PREFIX}/lib/pkgconfig" \
+    meson setup --prefix="$XLIBRE_PREFIX" build <meson_options>
+```
+
+You can find a list of the available `<meson_options>` in the file `meson_options.txt` and specify them like so: `-Dname=value`.
+
+Now run the build and install the resulting files into the drivers directory of `XLIBRE_PREFIX`:
+
+```shell
+ninja -C build
+sudo ninja -C build install
+```
+
 ## Running the X Server
 
 Shutdown other Xservers, change into the `<prefix>` directory and create a simple `testx.sh` file with the following contents:
