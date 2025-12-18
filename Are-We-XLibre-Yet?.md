@@ -117,6 +117,7 @@ This section lists desktop environments and their support for X11 and XLibre.
 | &nbsp; | DE | Remarks |
 | - | - | - |
 | :white_check_mark: | **Budgie** | - |
+| :white_check_mark: | **CDE** | works at least on FreeBSD |
 | :white_check_mark: | **Cinnamon** | - |
 | :question: | Enlightenment | should work |
 | :white_check_mark: | **GNOME** | - |
@@ -169,7 +170,7 @@ This section lists display managers and their support for X11 and XLibre.
 
 | &nbsp; | DM | DE | Remarks |
 | - | - | - | - |
-| :question: | dtlogin | CDE | should work, rarely packaged by distributions, systemd logind free |
+| :white_check_mark: | dtlogin | CDE | works at least in FreeBSD, rarely packaged by distributions, systemd logind free |
 | :question: | Entrance | Enlightenment | should work, systemd logind free |
 | :white_check_mark: | **GDM** | GNOME | - |
 | :white_check_mark: | **LightDM** | (agnostic) | - |
