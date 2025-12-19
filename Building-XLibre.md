@@ -50,7 +50,7 @@ One some older Debian versions you need to build `xorgproto` from source as well
 After cloning the [Xserver repository](https://github.com/X11Libre/xserver.git) or unpacking the sources, change into the Xserver source directory and run [Meson](https://mesonbuild.com) to configure the build:
 
 ```shell
-cd "${XLIBRE_SRC}/xserer"
+cd "${XLIBRE_SRC}/xserver"
 meson setup --prefix "$XLIBRE_PREFIX" "$XLIBRE_BUILD" <buildtype> <meson_options>
 ```
 
