@@ -1,6 +1,6 @@
 This page documents the changes in the XLibre Xserver 25.1 and its accompanying drivers. At the moment this document is in **DRAFT status**.
 
-Our plan is to release 25.1.0 on 2025-12-21 as the first beta of the 25.1 series. We expect two more betas, 25.1.1 and 25.1.2, until the first stable release in approximately version 25.1.3, when this document will be finalized too.
+Our plan is to release 25.1.0 on 2025-12-21 as the first beta of the 25.1 series. We expect two more betas, 25.1.1 and 25.1.2, until the first stable release in approximately version 25.1.3. This document will be finalized and there'll be an official press release when we reach 25.1 stable.
 
 
 ## New Features
