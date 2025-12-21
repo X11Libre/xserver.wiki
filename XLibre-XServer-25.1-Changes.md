@@ -17,11 +17,11 @@ Reference: [Add seatd/libseat support · Issue #202 · X11Libre/xserver](https:/
 
 ### Improved Support for the Proprietary Nvidia Drivers
 
-The XLibre Xserver 25.0 series already supports the Nvidia v570+ drivers. Since version 25.0.0.16, you can just use the proprietary Nvidia driver without having to configure the Xserver "ServerFlags" to "IgnoreABI".
+The XLibre Xserver 25.0 series already supports the Nvidia v570 and newer drivers. Since version 25.0.0.16, you can just use these drivers without configuring the Xserver `ServerFlags` to `IgnoreABI`.
 
-In the new 25.1 series, we added support for the proprietary legacy Nvidia drivers v340, v370, and v470 too. To enable it, you have to pass the `legacy_nvidia_padding` flag to the Xserver Meson build. Please be advised that this raises the Video ABI to version `28.1` and you may need to recompile other XLibre DDX drivers as well. No fear, your distribution of choice will very likely take care of this.
+In the new 25.1 series, we added optional support for the legacy proprietary Nvidia drivers v340, v370, and v470 too. To generally enable it, you have to pass the `legacy_nvidia_padding` flag to the Xserver build to re-add a struct field that is long gone. As a consequence, you may need to recompile other XLibre DDX drivers as well. No fear, your distribution of choice will very likely take care of this. For the support of the Nvidia v340 driver, you'll also have to pass the `legacy_nvidia_340x` build time option, which readds two internal functions used by this driver. Again, these steps are optional and only needed for the legacy Nvidia drivers.
 
-For those interested in using the proprietary legacy Nvidia drivers on Linux, we recommend having a look at [the patches to newer Linux kernels](https://aur.archlinux.org/packages?O=0&SeB=nd&K=nvidia+dkms) living in the Arch Linux User Repository (AUR). These patches are also available in the third-party [XLibre Overlay for Gentoo](https://github.com/X11Libre/ports-gentoo) and [ONykyf/nvidia-340-390-470-slackbuilds](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds) repositories.
+For those interested in using the legacy proprietary Nvidia drivers on Linux, we recommend having a look at [the patches to newer Linux kernels](https://aur.archlinux.org/packages?O=0&SeB=nd&K=nvidia+dkms) living in the Arch Linux User Repository (AUR). These patches are also available in the third-party [XLibre Overlay for Gentoo](https://github.com/X11Libre/ports-gentoo) and [ONykyf/nvidia-340-390-470-slackbuilds](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds) repositories.
 
 Besides all that, we also enabled glamor with modesetting on Nvidia cards.
 
