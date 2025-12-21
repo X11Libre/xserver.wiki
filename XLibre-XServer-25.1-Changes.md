@@ -69,7 +69,6 @@ Reference: [Bring back Xfbdev · Issue #19 · X11Libre/xserver](https://github.c
 * [Add per-monitor DPI property · Issue #208 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/208)
 * [hw/xfree86/parser: Refactor InputClass/OutputClass matching code and allow regular expressions by ONykyf · Pull Request #440 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/440)
 * [Run-time configurable module search paths for Nvidia and others by ONykyf · Pull Request #658 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/658)
-* [Check for availability of the udev library at build time · Issue #478 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/478)
 
 
 ## Bug Fixes
@@ -107,8 +106,8 @@ Reference: [Bring back Xfbdev · Issue #19 · X11Libre/xserver](https://github.c
 
 ## Deprecations and Removals
 
-* dropped ancient (non-functional) DGA-1.0
-* dropped internal server reset
+* [xfree86: dga: drop support for old DGA 1.0 protocol by metux · Pull Request #842 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/842)
+* [Drop server generations · X11Libre · Discussion #424](https://github.com/orgs/X11Libre/discussions/424)
 
 
 ## Documentation Updates
