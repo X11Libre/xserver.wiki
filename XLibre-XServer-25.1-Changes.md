@@ -1,0 +1,127 @@
+This page documents the changes in the XLibre Xserver 25.1 and its accompanying drivers. At the moment this document is in **DRAFT status**.
+
+Our plan is to release 25.1.0 on 2025-12-21 as the first beta of the 25.1 series. We expect two more betas, 25.1.1 and 25.1.2, until the first stable release in approximately version 25.1.3, when this document will be finalized too.
+
+
+## New Features
+
+
+### Added Support for seatd
+
+[seatd](https://sr.ht/~kennylevinsen/seatd) is a minimal seat management daemon, and libseat is a universal seat management library for Linux and FreeBSD. It provides a systemd-free alternative for seat management. Libseat also supports the logind daemon alongside its own seatd.
+
+We upstreamed the patches the Devuan devs made to the X.Org Server and now seatd is supported by the XLibre Xserver too.
+
+Reference: [Add seatd/libseat support · Issue #202 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/202)
+
+
+### Improved Support for the Proprietary Nvidia Drivers
+
+The XLibre Xserver 25.0 series already supports the Nvidia v570+ drivers. Since version 25.0.0.16, you can just use the proprietary Nvidia driver without having to configure the Xserver "ServerFlags" to "IgnoreABI".
+
+In the new 25.1 series, we added support for the proprietary legacy Nvidia drivers v340, v370, and v470 too. To enable it, you have to pass the `FIXME` flag to the Xserver Meson build. Please be advised that this raises the Video ABI to version `28.1` and you may need to recompile other XLibre DDX drivers as well. No fear, your distribution of choice will very likely take care of this.
+
+For those interested in using the proprietary legacy Nvidia drivers on Linux, we recommend having a look at [the patches to newer Linux kernels](https://aur.archlinux.org/packages?O=0&SeB=nd&K=nvidia+dkms) living in the Arch Linux User Repository (AUR). These patches are also available in the third-party [XLibre Overlay for Gentoo](https://github.com/X11Libre/ports-gentoo) and [ONykyf/nvidia-340-390-470-slackbuilds](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds) repositories.
+
+Besides all that, we also enabled glamor with modesetting on Nvidia cards.
+
+References:
+
+* [Readd support for proprietary Nvidia driver v340 · Issue #1330 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/1330)
+* [Fix support for proprietary Nvidia driver v390 · Issue #311 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/311)
+* [Fix support for proprietary Nvidia driver v470 · Issue #310 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/310)
+* [Fix support for proprietary Nvidia driver v57x · Issue #158 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/158)
+* [glamor: enable glamor with modesetting on Nvidia by stefan11111 · Pull Request #373 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/373)
+* [Implicitly ignore ABI when using the Nvidia proprietary DDX driver · Issue #1720 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/1720)
+
+
+### Bring back Xfbdev
+
+Xfbdev is a kdrive-based generic framebuffer Xserver for Linux. Its main purpose is providing an X server on embedded or otherwise resource-restricted systems. Xfbdev uses the framebuffer provided by the Linux framebuffer device and therefore doesn't need any particular drivers.
+
+Reference: [Bring back Xfbdev · Issue #19 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/19)
+
+
+### Infrastructure Improvements and Platform Support
+
+* [Check for availability of the udev library at build time #478](https://github.com/X11Libre/xserver/issues/478)
+* [sdk: install xlibre-server.pc in addition to xorg-server.pc #1591](https://github.com/X11Libre/xserver/pull/1591)
+* [glx: include: meson\_options.txt: Allow disabling DRI glx backends by stefan11111 · Pull Request #1661 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/1661)
+* CI: added DragonFLy BSD, FreeBSD, NetBSD, and Win32 (mingw32) builds
+  * [Add DragonFly BSD to the Xserver CI build pipeline · Issue #945 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/945)
+  * [.github: add FreeBSD build by metux · Pull Request #544 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/544)
+  * [Add NetBSD to the Xserver CI build pipeline #936](https://github.com/X11Libre/xserver/issues/936)
+  * [CI: add windows / mingw support #479](https://github.com/X11Libre/xserver/pull/479)
+* CI: build with `-Werror` on DragonFly BSD, FreeBSD, NetBSD, mingw32, and Ubuntu
+  * [.github: enable -Werror on Dragonfly BSD #1647](https://github.com/X11Libre/xserver/pull/1647)
+  * [.github: enable -Werror on FreeBSD #1646](https://github.com/X11Libre/xserver/pull/1646)
+  * [.gitub: add NetBSD 10.1 build #1670](https://github.com/X11Libre/xserver/pull/1670)
+  * [.github: enable -Werror on mingw32 #1648](https://github.com/X11Libre/xserver/pull/1648)
+  * [.github: enable -Werror on Ubuntu #1600](https://github.com/X11Libre/xserver/pull/1600)
+* various WIN32/MINGW build fixes
+* building all drivers in CI (except NetBSD-only wsfb)
+* mirror our build dependencies on GitHub
+* enabled tests on CI builds
+
+
+### More Features
+
+* [Add per-monitor DPI property · Issue #208 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/208)
+* config: pattern matching for device classes and MatchLayout in
+OutputClass
+* configurable search paths for certain modules
+* [Check for availability of the udev library at build time · Issue #478 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/478)
+
+
+## Bug Fixes
+
+* various bugfixes (also in 25.0.x)
+* modesetting: fixed cursor size probing
+* fbdev module fixes and improved probing
+
+
+## Code Cleanups
+
+* xfree86: cleaned more unused exported SDK functions
+* incorporated xtrans and heavily trimmed it down
+* replaced XACE hooks by simple callbacks
+* many, many code cleanups again (eg. reducing ifdef-zoo)
+* simplified (most of) reply send pathes to new rpcbuf helpers
+* added x_rpcbuf_t for easier RPC reply payload assembly -- now used in most places
+* simplified huge part of the request handlers, eg. macros for common simple things
+* incorporate and radically simplify (formerly external) Xtrans
+* several fixes of code quality alerts
+* various WIN32/MINGW build fixes
+* compile-time asserts for reply struct size checking
+* moved in-tree drivers to separate directories (video vs input), and moved meson logic there
+* several CI improvements, eg. garbage collection on old build jobs
+* inlined many SProc*() functions, simplifying request parsing
+* cleaned lots of int-signess issues
+* simplified lots of Xinerama-related code pathes
+* simplified screen interation by lambda-esque macros
+* simplified Xkb code flow
+* move more extensions to use screen hooks instead of wrapping screen procs directly
+* various code formatting cleanups and using C99 style declarations
+* simplifications ins reply/event write paths
+* dropped lots of dead code
+
+
+## Deprecations and Removals
+
+* dropped ancient (non-functional) DGA-1.0
+* dropped internal server reset
+
+
+## Documentation Updates
+
+* [Add mission statement and other good things to the README · Issue #148 · X11Libre/misc](https://github.com/X11Libre/misc/issues/148)
+* [Add a Compatibility page to the wiki · Issue #436 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/436)
+* [Add overview of the distributions supporting XLibre to the wiki · Issue #301 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/301)
+* Improved Xi documentation [`d71ca037`](https://github.com/X11Libre/xserver/commit/d71ca0375698cfdcd3c93463fa5d9f5180c4eb88)
+
+
+## Organizational Changes
+
+* [Use Semantic Versioning instead of 25.0.x.x · Issue #646 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/646)
+* [Tracker: Release all XLibre drivers as version 25.0.0 · Issue #442 · X11Libre/misc](https://github.com/X11Libre/misc/issues/442)
+* [Rename maint-25.0 branch to release/25.0 · Issue #1722 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/1722)
