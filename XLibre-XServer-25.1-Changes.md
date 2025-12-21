@@ -67,9 +67,8 @@ Reference: [Bring back Xfbdev · Issue #19 · X11Libre/xserver](https://github.c
 ### More Features
 
 * [Add per-monitor DPI property · Issue #208 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/208)
-* config: pattern matching for device classes and MatchLayout in
-OutputClass
-* configurable search paths for certain modules
+* [hw/xfree86/parser: Refactor InputClass/OutputClass matching code and allow regular expressions by ONykyf · Pull Request #440 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/440)
+* [Run-time configurable module search paths for Nvidia and others by ONykyf · Pull Request #658 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/658)
 * [Check for availability of the udev library at build time · Issue #478 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/478)
 
 
