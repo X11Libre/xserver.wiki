@@ -47,6 +47,7 @@ Reference: [Bring back Xfbdev · Issue #19 · X11Libre/xserver](https://github.c
 * [Check for availability of the udev library at build time #478](https://github.com/X11Libre/xserver/issues/478)
 * [sdk: install xlibre-server.pc in addition to xorg-server.pc #1591](https://github.com/X11Libre/xserver/pull/1591)
 * [glx: include: meson\_options.txt: Allow disabling DRI glx backends by stefan11111 · Pull Request #1661 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/1661)
+* [Add Cygwin support #1590](https://github.com/X11Libre/xserver/pull/1590)
 * CI: added DragonFLy BSD, FreeBSD, NetBSD, Win32 (mingw32) and Cygwin (x86-64) builds
   * [Add DragonFly BSD to the Xserver CI build pipeline · Issue #945 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/945)
   * [.github: add FreeBSD build by metux · Pull Request #544 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/544)
