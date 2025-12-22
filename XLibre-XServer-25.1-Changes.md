@@ -47,11 +47,12 @@ Reference: [Bring back Xfbdev · Issue #19 · X11Libre/xserver](https://github.c
 * [Check for availability of the udev library at build time #478](https://github.com/X11Libre/xserver/issues/478)
 * [sdk: install xlibre-server.pc in addition to xorg-server.pc #1591](https://github.com/X11Libre/xserver/pull/1591)
 * [glx: include: meson\_options.txt: Allow disabling DRI glx backends by stefan11111 · Pull Request #1661 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/1661)
-* CI: added DragonFLy BSD, FreeBSD, NetBSD, and Win32 (mingw32) builds
+* CI: added DragonFLy BSD, FreeBSD, NetBSD, Win32 (mingw32) and Cygwin (x86-64) builds
   * [Add DragonFly BSD to the Xserver CI build pipeline · Issue #945 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/945)
   * [.github: add FreeBSD build by metux · Pull Request #544 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/544)
   * [Add NetBSD to the Xserver CI build pipeline #936](https://github.com/X11Libre/xserver/issues/936)
   * [CI: add windows / mingw support #479](https://github.com/X11Libre/xserver/pull/479)
+  * [CI: add Cygwin support #1590](https://github.com/X11Libre/xserver/pull/1590)
 * CI: build with `-Werror` on DragonFly BSD, FreeBSD, NetBSD, mingw32, and Ubuntu
   * [.github: enable -Werror on Dragonfly BSD #1647](https://github.com/X11Libre/xserver/pull/1647)
   * [.github: enable -Werror on FreeBSD #1646](https://github.com/X11Libre/xserver/pull/1646)
