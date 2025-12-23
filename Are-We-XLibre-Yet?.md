@@ -226,7 +226,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **Mutter** | [Homepage](https://mutter.gnome.org) [GNOME/mutter - GitLab](https://gitlab.gnome.org/GNOME/mutter), default since GNOME 3 |
 | :question: | **Notion** | [Homepage](https://notionwm.net/) [raboof/notion - GitHub](https://github.com/raboof/notion), should work |
 | :white_check_mark: | **openbox** | [Homepage](https://openbox.org) [Mikachu/openbox - GitHub](https://github.com/mikachu/openbox) |
-| :question: | **Qtile** | [Homepage](https://qtile.org) [qtile/qtile - GitHub](https://github.com/qtile/qtile/), should work |
+| :white_check_mark: | **Qtile** | [Homepage](https://qtile.org) [qtile/qtile - GitHub](https://github.com/qtile/qtile/) |
 | :question: | **ragnarwm** | [Homepage](https://ragnar-website.vercel.app/) [cococry/ragnar - GitHub](https://github.com/cococry/ragnar), should work |
 | :question: | **ratpoison** | [Homepage](https://www.nongnu.org/ratpoison/) [ratpoison - Savannah](https://savannah.nongnu.org/git/?group=ratpoison), should work |
 | :question: | **spectrwm** | [conformal/spectrwm - GitHub](https://github.com/conformal/spectrwm), should work |
