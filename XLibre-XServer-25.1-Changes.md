@@ -125,3 +125,5 @@ Reference: [Bring back Xfbdev · Issue #19 · X11Libre/xserver](https://github.c
 * [Use Semantic Versioning instead of 25.0.x.x · Issue #646 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/646)
 * [Tracker: Release all XLibre drivers as version 25.0.0 · Issue #442 · X11Libre/misc](https://github.com/X11Libre/misc/issues/442)
 * [Rename maint-25.0 branch to release/25.0 · Issue #1722 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/1722)
+
+If you compile XLibre yourself, you may also want to see [XLibre Xserver 25.1.0 released, first beta of the 25.1 series · X11Libre/packaging · Discussion #59](https://github.com/X11Libre/packaging/discussions/59#discussioncomment-15316037).
