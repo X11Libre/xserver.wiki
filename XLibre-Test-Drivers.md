@@ -30,6 +30,7 @@ To become a test driver, please add your Github handle, short description of har
 | [@hendrack](https://github.com/hendrack) | Intel 620, Nvidia |  FreeBSD, Gentoo | Nvidia CUDA ||
 | [@soccera1](https://github.com/soccera1) | Intel 1255u + Iris Xe | Gentoo | Touchscreen with pen and finger support ||
 | [@tseli0s](https://github.com/tseli0s) | AMD Radeon RX 550 | Artix | clang compiler ||
+| [@barthess](https://github.com/barthess) | AMD Radeon RX 7600 | Gentoo | VRR, 3D games, Steam, Proton/Wine ||
 
 ## Ending the Test Driving
 
