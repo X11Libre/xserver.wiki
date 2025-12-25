@@ -26,9 +26,9 @@ Those that are working with several drivers shall have separate entries. If you 
 | Geforce 210 (Tesla, GT218) | Nvidia 340 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 340 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works well with [patched](https://github.com/X11Libre/xserver/pull/658) [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) |
 | Geforce GTX 560 (Fermi, GF114) | Nvidia 390 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 390 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works well with [patched](https://github.com/X11Libre/xserver/pull/658) [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) |
 | Geforce GT 710 | nouveau | xlibre-video-nouveau | |
-| | Nvidia Proprietary | Nvidia 470 | works with patch (not yet merged) |
+| | Nvidia Proprietary | Nvidia 470 | |
 | Geforce GTX 760 (Kepler, GK104) | Nvidia 470 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 470 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works well with [patched](https://github.com/X11Libre/xserver/pull/658) [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) |
-| Quadro K1000m (Kepler) | Nvidia Proprietary | Nvidia 470 | works with patch (not yet merged) |
+| Quadro K1000m (Kepler) | Nvidia Proprietary | Nvidia 470 | |
 | GTX 970 (Maxwell 2.0) | Nvidia Proprietary | Nvidia 550.144.03 | everything works perfectly, including all display outputs |
 | Geforce GTX 1050/1070 (Pascal) | Nvidia Proprietary | Nvidia 570-575 |
 | RTX 30 mobile series (Ampere) | Nvidia Proprietary | Nvidia | |
