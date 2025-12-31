@@ -110,8 +110,6 @@ Reference: [Bring back Xfbdev · Issue #19 · X11Libre/xserver](https://github.c
 
 * [xfree86: dga: drop support for old DGA 1.0 protocol by metux · Pull Request #842 · X11Libre/xserver](https://github.com/X11Libre/xserver/pull/842)
 * [Drop server generations · X11Libre · Discussion #424](https://github.com/orgs/X11Libre/discussions/424)
-* armsoc [README: retire the driver · X11Libre/xf86-video-armsoc@2ad1472](https://github.com/X11Libre/xf86-video-armsoc/commit/2ad14728c069c391fba12f1f6a4fb5e020d030ac)
-
 
 ## Documentation Updates
 
@@ -124,7 +122,16 @@ Reference: [Bring back Xfbdev · Issue #19 · X11Libre/xserver](https://github.c
 ## Organizational Changes
 
 * [Use Semantic Versioning instead of 25.0.x.x · Issue #646 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/646)
-* [Tracker: Release all XLibre drivers as version 25.0.0 · Issue #442 · X11Libre/misc](https://github.com/X11Libre/misc/issues/442)
 * [Rename maint-25.0 branch to release/25.0 · Issue #1722 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/1722)
+
+## XLibre Drivers
+
+The XLibre drivers have their own release cycles. Nevertheless we like to mention noteworthy changes since the last XLibre Xserver 25.0.0.0 release.
+
+* [Adopt the SCFB and eGalax drivers · Issue #447 · X11Libre/misc](https://github.com/X11Libre/misc/issues/447#issuecomment-3697231369)
+* [Release all XLibre drivers as version 25.0.0 · Issue #442 · X11Libre/misc](https://github.com/X11Libre/misc/issues/442)
+* armsoc [README: retire the driver · X11Libre/xf86-video-armsoc@2ad1472](https://github.com/X11Libre/xf86-video-armsoc/commit/2ad14728c069c391fba12f1f6a4fb5e020d030ac)
+
+## Further Comments
 
 If you compile XLibre yourself, you may also want to see [XLibre Xserver 25.1.0 released, first beta of the 25.1 series · X11Libre/packaging · Discussion #59](https://github.com/X11Libre/packaging/discussions/59).
