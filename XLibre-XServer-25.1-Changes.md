@@ -128,6 +128,7 @@ Reference: [Bring back Xfbdev · Issue #19 · X11Libre/xserver](https://github.c
 
 The XLibre drivers have their own release cycles. Nevertheless we like to mention noteworthy changes since the last XLibre Xserver 25.0.0.0 release.
 
+* Adoption of [X11Libre/xf86-video-openchrome](https://github.com/X11Libre/xf86-video-openchrome)
 * [Adopt the SCFB and eGalax drivers · Issue #447 · X11Libre/misc](https://github.com/X11Libre/misc/issues/447#issuecomment-3697231369)
 * [Release all XLibre drivers as version 25.0.0 · Issue #442 · X11Libre/misc](https://github.com/X11Libre/misc/issues/442)
 * armsoc [README: retire the driver · X11Libre/xf86-video-armsoc@2ad1472](https://github.com/X11Libre/xf86-video-armsoc/commit/2ad14728c069c391fba12f1f6a4fb5e020d030ac)
