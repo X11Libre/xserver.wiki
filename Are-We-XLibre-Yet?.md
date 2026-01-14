@@ -233,6 +233,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **StumpWM** | [Homepage](https://stumpwm.github.io/) [stumpwm/stumpwm - GitHub](https://github.com/stumpwm/stumpwm) |
 | :white_check_mark: | **SxWM** | [Homepage](https://mallocd.com/projects/sxwm.html) [uint23/sxwm - GitHub](https://github.com/uint23/sxwm) |
 | :white_check_mark: | **TWin** | [Homepage](https://www.trinitydesktop.org/faq/windowmanager.php) [tdebase/twin - TDE Gitea Workspace](https://mirror.git.trinitydesktop.org/gitea/TDE/tdebase/src/branch/master/twin), default on Trinity desktop |
+| :white_check_mark: | **TWM** | Tom's Window Manager, a.k.a. Tabbed Window Manager is the most basic X11 WM and widely used as fallback if other X session can't be started. |
 | :white_check_mark: | **xfwm4** | [Homepage](https://docs.xfce.org/xfce/xfwm4/start) [Xfce/xfwm4 - GitLab](https://gitlab.xfce.org/xfce/xfwm4), default on XFCE |
 | :white_check_mark: | **xmonad** | [Homepage](https://xmonad.org/) [xmonad/xmonad - GitHub](https://github.com/xmonad/xmonad) |
 | :question: | ... | should work |
