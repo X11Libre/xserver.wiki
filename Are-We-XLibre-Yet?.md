@@ -195,7 +195,6 @@ A side note: Please feel free to change the status accordingly if you use one of
 
 | &nbsp; | DM | DE | Remarks |
 | - | - | - | - |
-| :question: | SDDM | KDE | to be replaced by Plasma Login Manager (PLM) in KDE Plasma 7, but PLM may support X11 sessions (Sources [1](https://blog.davidedmundson.co.uk/blog/a-roadmap-for-a-modern-plasma-login-manager/) [2](https://invent.kde.org/plasma/plasma-login-manager/-/blob/752fcbd2bc8e1009601b798668ea74447b771c47/CMakeLists.txt#L127)) |
 | :question: | ... | ... | ... |
 
 ## Window Managers
