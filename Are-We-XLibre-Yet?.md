@@ -218,7 +218,6 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **IceWM** | [Homepage](https://ice-wm.org) [bbidulock/icewm - GitHub](https://github.com/bbidulock/icewm) |
 | :white_check_mark: | **JWM** | [Homepage](https://joewing.net/projects/jwm) [joewing/jwm - GitHub](https://github.com/joewing/jwm) |
 | :white_check_mark: | **KWin** | [KDE/kwin - GitHub](https://github.com/KDE/kwin), default on KDE |
-| :white_check_mark: | **KWin/X11 sonic** | [Sonic-DE/kwin-x11-sonic](https://github.com/Sonic-DE/kwin-x11-sonic), X11-centric fork of KWin |
 | :question: | **LeftWM** | [Homepage](https://leftwm.org/) [leftwm/leftwm - GitHub](https://github.com/leftwm/leftwm) , should work |
 | :white_check_mark: | **Marco** | [Homepage](https://wiki.mate-desktop.org/mate-desktop/components/marco/) [mate-desktop/marco - GitHub](https://github.com/mate-desktop/marco), default on Mate Desktop |
 | :white_check_mark: | **Moksha** | [Homepage](https://www.bodhilinux.com/moksha-desktop) [JeffHoogland/moksha - GitHub](https://github.com/JeffHoogland/moksha) |
@@ -229,6 +228,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **Qtile** | [Homepage](https://qtile.org) [qtile/qtile - GitHub](https://github.com/qtile/qtile/) |
 | :question: | **ragnarwm** | [Homepage](https://ragnar-website.vercel.app/) [cococry/ragnar - GitHub](https://github.com/cococry/ragnar), should work |
 | :question: | **ratpoison** | [Homepage](https://www.nongnu.org/ratpoison/) [ratpoison - Savannah](https://savannah.nongnu.org/git/?group=ratpoison), should work |
+| :white_check_mark: | **sonic-win** | [Sonic-DE/sonic-win](https://github.com/Sonic-DE/sonic-win), X11-centric fork of KWin |
 | :question: | **spectrwm** | [conformal/spectrwm - GitHub](https://github.com/conformal/spectrwm), should work |
 | :white_check_mark: | **StumpWM** | [Homepage](https://stumpwm.github.io/) [stumpwm/stumpwm - GitHub](https://github.com/stumpwm/stumpwm) |
 | :white_check_mark: | **SxWM** | [Homepage](https://mallocd.com/projects/sxwm.html) [uint23/sxwm - GitHub](https://github.com/uint23/sxwm) |
