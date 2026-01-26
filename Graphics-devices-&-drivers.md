@@ -6,9 +6,9 @@ Those that are working with several drivers shall have separate entries. If you 
 | Model | Kernel driver | X driver | Remarks |
 |-|-|-|-|
 | Radeon RX 5000 series || [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) ||
-| Radeon R7 (Carizzo) APU + R7 M340 (Volcanic islands) dGPU | amdgpu + amdgpu | [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) + [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) | 25.0.0.16: works |
-| Radeon R7 (Carizzo) APU + R7 M340 (Volcanic islands) dGPU | amdgpu + amdgpu | modesetting + [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) | 25.0.0.16: works |
-| Radeon R7 (Carizzo) APU + R7 M340 (Volcanic islands) dGPU | amdgpu + amdgpu | modesetting + modesetting | 25.0.0.16: crashes (Xorg works) |
+| Radeon R7 (Carizzo) APU + R7 M340 (Volcanic islands) dGPU | amdgpu + amdgpu | [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) + [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) | 25.0.x: works, 25.1.x: works |
+| Radeon R7 (Carizzo) APU + R7 M340 (Volcanic islands) dGPU | amdgpu + amdgpu | modesetting + [amdgpu](https://github.com/X11Libre/xf86-video-amdgpu) | 25.0.x: works, 25.1.x: works |
+| Radeon R7 (Carizzo) APU + R7 M340 (Volcanic islands) dGPU | amdgpu + amdgpu | modesetting + modesetting | 25.0.x: crashes, 25.1.x: works |
 
 ## Intel
 
@@ -17,7 +17,7 @@ Those that are working with several drivers shall have separate entries. If you 
 |UHD Graphics 620|modesetting||
 |HD Graphics 4000|modesetting|Performs better than the DDX intel driver below and has no tearing.|
 |HD Graphics 4000|[intel](https://github.com/X11Libre/xf86-video-intel)||
-|HD Graphics 3000|modesetting| 25.0.0.16: works |
+|HD Graphics 3000|modesetting| 25.0.x: works, 25.1.x: works |
 
 ## Nvidia
 
