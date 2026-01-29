@@ -144,7 +144,7 @@ A side note: Please feel free to change the status accordingly if you use one of
 | :white_check_mark: | **Moksha** | X11 by default, supports Wayland clients ([Source](https://github.com/JeffHoogland/moksha/blob/ccc2f64f37aad28b72aea14c14bbfdda5dd11cf1/configure.ac#L861)) |
 | :white_check_mark: | **SonicDE** | X11 by default, no public plans for Wayland support |
 | :white_check_mark: | **TDE** | X11 by default, no public plans for Wayland support |
-| :white_check_mark: | **XFCE** | X11 by default, Wayland support WIP ([Source](https://wiki.xfce.org/releng/wayland_roadmap)) |
+| :white_check_mark: | **XFCE** | X11 will stay, Wayland support WIP (Sources: [1](https://wiki.xfce.org/releng/wayland_roadmap) [2](https://matrix.to/#/!lhGQfSoqXljRjKiRMt:matrix.org/$lR0iU5OGX1BQpEXS5kijpgcO5AkDiR6q8K640rvdvT0?via=matrix.org&via=nope.chat&via=tchncs.de)) |
 | :white_check_mark: | **...** | ... |
 
 ### No future support for X11
