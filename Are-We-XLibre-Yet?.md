@@ -228,7 +228,7 @@ This section lists X11 window managers and their support for XLibre.
 | :question: | **ragnarwm** | [Homepage](https://ragnar-website.vercel.app/) [cococry/ragnar - GitHub](https://github.com/cococry/ragnar), should work |
 | :question: | **ratpoison** | [Homepage](https://www.nongnu.org/ratpoison/) [ratpoison - Savannah](https://savannah.nongnu.org/git/?group=ratpoison), should work |
 | :white_check_mark: | **sonic-win** | [Sonic-DE/sonic-win](https://github.com/Sonic-DE/sonic-win), X11-centric fork of KWin |
-| :question: | **spectrwm** | [conformal/spectrwm - GitHub](https://github.com/conformal/spectrwm), should work |
+| :white_check_mark: | **spectrwm** | [conformal/spectrwm - GitHub](https://github.com/conformal/spectrwm) |
 | :white_check_mark: | **StumpWM** | [Homepage](https://stumpwm.github.io/) [stumpwm/stumpwm - GitHub](https://github.com/stumpwm/stumpwm) |
 | :white_check_mark: | **SxWM** | [Homepage](https://mallocd.com/projects/sxwm.html) [uint23/sxwm - GitHub](https://github.com/uint23/sxwm) |
 | :white_check_mark: | **TWin** | [Homepage](https://www.trinitydesktop.org/faq/windowmanager.php) [tdebase/twin - TDE Gitea Workspace](https://mirror.git.trinitydesktop.org/gitea/TDE/tdebase/src/branch/master/twin), default on Trinity desktop |
