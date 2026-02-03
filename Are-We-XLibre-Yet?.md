@@ -54,7 +54,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **macOS** | Builds (XQuartz) [X11Libre/xserver@f40afc8 - Github](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
 | :white_check_mark: | **Manjaro Linux** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **NixOS** | [takagemacoed/xlibre-overlay - Codeberg](https://codeberg.org/takagemacoed/xlibre-overlay) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/12) |
-| | **OpenWRT** | Wanted in https://github.com/openwrt/video |
+| :white_check_mark: | **OpenWRT** | [probonopd/openwrt-video-feed - GitHub](https://github.com/probonopd/openwrt-video-feed/) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/65)|
 | :white_check_mark: | **Raspberry&nbsp;Pi&nbsp;OS** | [xlibre-debian/debian - Github](https://github.com/xlibre-debian/debian) [:speech_balloon: Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=391786) |
 | :white_check_mark: | **RebornOS** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/27) |
