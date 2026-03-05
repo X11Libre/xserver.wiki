@@ -23,8 +23,8 @@ Those that are working with several drivers shall have separate entries. If you 
 
 | Model | Kernel Driver | X Driver | Remarks |
 |-|-|-|-|
-| Geforce 210 (Tesla, GT218) | Nvidia 340 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 340 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works well with [patched](https://github.com/X11Libre/xserver/pull/658) [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) |
-| Geforce GTX 560 (Fermi, GF114) | Nvidia 390 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 390 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works well with [patched](https://github.com/X11Libre/xserver/pull/658) [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) |
+| Geforce 210 (Tesla, GT218) | Nvidia 340 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 340 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works well out of the box well with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and kernels up to 6.19.5 |
+| Geforce GTX 560 (Fermi, GF114) | Nvidia 390 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 390 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works well out of the box well with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and kernels up to 6.19.5 |
 | Geforce GT 710 | nouveau | xlibre-video-nouveau | |
 | | Nvidia Proprietary | Nvidia 470 | |
 | Geforce GTX 760 (Kepler, GK104) | Nvidia 470 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 470 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works well with [patched](https://github.com/X11Libre/xserver/pull/658) [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) |
