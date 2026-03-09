@@ -10,7 +10,6 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
 | :white_check_mark: | **Artix Linux** | [XlibreOnArtix - artix Wiki](https://wiki.artixlinux.org/Site/XlibreOnArtix) [:speech_balloon: Artix Linux Forum](https://forum.artixlinux.org/index.php?action=search;sa=results;search=xlibre) |
-| :white_check_mark: | **CuerdOS** | [CuerdOS Homepage](https://cuerdos.github.io/) [:speech_balloon: Feedback (Telegram)](https://t.me/+GibSWjFc89Q2ODU8) |
 | :white_check_mark: | **DeLinuxCo** | [DeLinuxCo Workstation Homepage](https://www.delinuxco.com/) [:speech_balloon: Support](https://www.delinuxco.com/support/) |
 | :building_construction: | **Devuan** | [seatd support](https://github.com/X11Libre/xserver/issues/202) has been upstreamed, testing is next|
 | :building_construction: | **FreeBSD** | WIP, please use [b-aaz/xlibre-ports](https://github.com/b-aaz/xlibre-ports) until further notice |
@@ -94,6 +93,7 @@ There has been some discussion whether to create packages for XLibre but there i
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
+| :question: | CuerdOS | Their Xfce spin runs on XLibre, but they've also announced the transition to Wayland. ([Source](https://bsky.app/profile/cuerdoslinux.bsky.social/post/3mfezbezyec2k)) |
 | :question: | Debian | Discussions on their forums indicate they will take a wait and see approach ([Source](https://forums.debian.net/viewtopic.php?t=162963)) |
 | :question: | helloSystem | Consideration of XLibre requested ([Source](https://github.com/helloSystem/iso/issues/575)) |
 | :question: | Linux From Scratch | "It's all a matter of maturity and reliability... Give one or two years..." ([Source](https://lists.linuxfromscratch.org/sympa/arc/blfs-dev/2025-06/msg00045.html)) |
