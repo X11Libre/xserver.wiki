@@ -13,7 +13,7 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | :white_check_mark: | **DeLinuxCo** | [DeLinuxCo Workstation Homepage](https://www.delinuxco.com/) [:speech_balloon: Support](https://www.delinuxco.com/support/) |
 | :building_construction: | **Devuan** | [seatd support](https://github.com/X11Libre/xserver/issues/202) has been upstreamed, testing is next|
 | :building_construction: | **FreeBSD** | WIP, please use [b-aaz/xlibre-ports](https://github.com/b-aaz/xlibre-ports) until further notice |
-| :building_construction: | **GhostBSD** | [Testing ISOs at GhostBSD Jenkins](https://ci.ghostbsd.org/jenkins/job/unstable/job/Verify%20The%20ISO%20Build%20With%20Unstable%20Packages/) [:speech_balloon: Discussion](https://forums.ghostbsd.org/d/597-testing-xlibre-on-ghostbsd) |
+| :building_construction: | **GhostBSD** | [Testing ISOs at GhostBSD Jenkins](https://ci.ghostbsd.org/jenkins/job/stable-15/job/Build%20ISO%20For%20Testing%20Packages) [:speech_balloon: Discussion](https://forums.ghostbsd.org/d/597-testing-xlibre-on-ghostbsd) |
 | :white_check_mark: | **HomeServerHQ** | [HomeServerHQ](https://www.homeserverhq.com/) [:speech_balloon: HomeServerHQ Forum](https://forum.homeserverhq.com) |
 | :mega: | **Illumarine** | Announced [port of XLibre to illumos - X](https://x.com/IllumarineOS/status/1987576033231634844) |
 | :white_check_mark: | **Nemesis** | [:speech_balloon: Nemesis Arch based Porteus - Porteus Forum](https://forum.porteus.org/viewforum.php?f=137) |
