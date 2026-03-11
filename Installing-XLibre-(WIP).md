@@ -21,18 +21,18 @@ Please check the [Arch Wiki page](https://wiki.archlinux.org/title/Xorg#Configur
 ### Keyboard and mouse
 After installing XLibre, you will need to install the modules to use your keyboard and mouse. There are two packages for it.
 
-- xlibre-input-libinput
-- xlibre-input-evdev
+- `xlibre-input-libinput`
+- `xlibre-input-evdev`
 
-libinput is the recommended module to be able to use your keyboard and mouse, everything should run fine after installing it.  
-evdev is the generic module, it should work and behave in the same way as the libinput module.
+`libinput` is the recommended module to be able to use your keyboard and mouse, everything should run fine after installing it.  
+`evdev` is the generic module, it should work and behave in the same way as the `libinput` module.
 
 There is also the input-mouse and input-keyboard modules, they are usually not required and are recommended to use in systems other than Linux.
 
-**Note**: Modules without the xlibre prefix should be avoided since they belong to the original X server and might not work with XLibre
+**Note**: Modules without the `xlibre` prefix should be avoided since they belong to the original X server and might not work with XLibre
 
 ### Video
-XLibre offers modules for a lot of graphics card. Visit the (Graphics devices & drivers)[https://github.com/X11Libre/xserver/wiki/Graphics-devices-&-drivers] page to install the correct one for you.
+XLibre offers modules for a lot of graphics cards. Visit the (Graphics devices & drivers)[https://github.com/X11Libre/xserver/wiki/Graphics-devices-&-drivers] page to install the correct one for your hardware.
 
 ## Usage
 ### Running XLibre
@@ -41,11 +41,13 @@ There is two ways to start XLibre:
 1. Xinit
 2. Display manager
 
-**Through Xinit**: install the xinit package on your system and create a file in your home directory called `.xinitrc`.  
-In this file you will type the softwares that you want to initialize with xlibre. from window managers to desktop environment, it all depends on what you are using and what you want to use.
+**Through Xinit**: Install the `xinit` package on your system and create a file in your home directory called `.xinitrc`.  
+In this file you will type the software that you want to initialize with XLibre as an sh script*. From window managers to desktop environment, it all depends on what you are using and what you want to use.
+
+*It's usually bash, as `/bin/sh` is symlinked to `/bin/bash` on most systems but for compatibility reasons, it's best to use plain Bourne shell.
 
 Check for instructions on how to start your window manager or desktop environment, usually all that is required to `.xinitrc` to have as content is `exec your_window_manager_or_desktop_environment`
 
-**Through a display manager**: depending on which display manager you are using or have installed, you need to visit its configuration guide on how to properly set things up.
+**Through a display manager**: Depending on which display manager you are using or have installed, you need to visit its configuration guide on how to properly set things up.
 
 ## Troubleshooting
