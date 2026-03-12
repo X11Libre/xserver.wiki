@@ -37,6 +37,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **CachyOS** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **Chimera Linux** | [x86_64/arm64 binary packages - xlibre-alpine.github.io](https://xlibre-alpine.github.io/website) |
 | :white_check_mark: | **Debian** | [xlibre-debian/debian - Github](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
+| :white_check_mark: | **LMDE** | [xlibre-debian/debian - Github](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **Devuan** | [xlibre-debian/devuan - Github](https://github.com/xlibre-debian/devuan) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/6) |
 | :white_check_mark: | **DragonFly BSD** | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/22) |
 | :white_check_mark: | **EndeavourOS** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
@@ -49,7 +50,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **Kali Linux** | [xlibre-debian/debian - Github](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **KDE neon** | [xlibre-debian/ubuntu - Github](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
 | :white_check_mark: | **Lilidog** | [xlibre-debian/debian - Github](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
-| :white_check_mark: | **Linux Mint** | [:speech_balloon: Tutorial and Discussion](https://forums.linuxmint.com/viewtopic.php?t=451711) |
+| :white_check_mark: | **Linux Mint** | [xlibre-debian/ubuntu - Github](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Tutorial and Discussion](https://forums.linuxmint.com/viewtopic.php?t=451711) |
 | :white_check_mark: | **macOS** | Builds (XQuartz) [X11Libre/xserver@f40afc8 - Github](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
 | :white_check_mark: | **Manjaro Linux** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **MX Linux** | [xlibre-debian/debian - Github](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
