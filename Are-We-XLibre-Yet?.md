@@ -129,7 +129,7 @@ This section lists desktop environments and their support for X11 and XLibre.
 | :white_check_mark: | **LXQt** | - |
 | :white_check_mark: | **MATE** | - |
 | :white_check_mark: | **Moksha** | - |
-| :white_check_mark: | **SonicDE** | [SonicDE - GitHub](https://github.com/Sonic-DE), X11-specific KWin and Plasma Desktop |
+| :white_check_mark: | **SonicDE** | [SonicDE - GitHub](https://github.com/Sonic-DE), fork of KDE Plasma 6 |
 | :white_check_mark: | **TDE** | - |
 | :white_check_mark: | **XFCE** | - |
 | :question: | ... | should work |
