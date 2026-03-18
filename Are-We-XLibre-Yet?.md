@@ -237,6 +237,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **SxWM** | [Homepage](https://mallocd.com/projects/sxwm.html) [uint23/sxwm - GitHub](https://github.com/uint23/sxwm) |
 | :white_check_mark: | **TWin** | [Homepage](https://www.trinitydesktop.org/faq/windowmanager.php) [tdebase/twin - TDE Gitea Workspace](https://mirror.git.trinitydesktop.org/gitea/TDE/tdebase/src/branch/master/twin), default on Trinity desktop |
 | :white_check_mark: | **TWM** | [xorg/app/twm - GitLab](https://gitlab.freedesktop.org/xorg/app/twm) |
+| :white_check_mark: | **WindowMaker** | [Homepage](https://www.windowmaker.org) [wmaker-crm.git - repo.or.cz](https://repo.or.cz/w/wmaker-crm.git) |
 | :white_check_mark: | **xfwm4** | [Homepage](https://docs.xfce.org/xfce/xfwm4/start) [Xfce/xfwm4 - GitLab](https://gitlab.xfce.org/xfce/xfwm4), default on XFCE |
 | :white_check_mark: | **xmonad** | [Homepage](https://xmonad.org/) [xmonad/xmonad - GitHub](https://github.com/xmonad/xmonad) |
 | :question: | ... | should work |
