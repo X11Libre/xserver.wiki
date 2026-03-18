@@ -174,7 +174,7 @@ This section lists display managers and their support for X11 and XLibre.
 | &nbsp; | DM | DE | Remarks |
 | - | - | - | - |
 | :white_check_mark: | dtlogin | CDE | works at least in FreeBSD, rarely packaged by distributions, systemd logind free |
-| :question: | Entrance | Enlightenment | should work, systemd logind free |
+| :white_check_mark: | **Entrance** | Enlightenment | systemd logind free |
 | :white_check_mark: | **GDM** | GNOME | - |
 | :white_check_mark: | **LightDM** | (agnostic) | - |
 | :white_check_mark: | **LXDM** | LXDE | - |
@@ -211,6 +211,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **AwesomeWM** | [Homepage](https://awesomewm.org) [awesomeWM/awesome - GitHub](https://github.com/awesomeWM/awesome) |
 | :white_check_mark: | **bspwm** | [baskerville/bspwm - GitHub](https://github.com/baskerville/bspwm) |
 | :white_check_mark: | **dwm** | [Homepage](https://dwm.suckless.org/) [dwm - git.suckless.org](https://git.suckless.org/dwm) |
+| :white_check_mark: | **Enlightenment** | [Homepage](https://www.enlightenment.org) [enlightenment/enlightenment - Enlightenment GIT](https://git.enlightenment.org/enlightenment/enlightenment) |
 | :white_check_mark: | **EXWM** | [emacs-exwm/exwm - GitHub](https://github.com/emacs-exwm/exwm) |
 | :white_check_mark: | **Fluorite** | [l0wigh/Fluorite - GitHub](https://github.com/l0wigh/Fluorite) |
 | :question: | **Fluxbox** | [Homepage](https://fluxbox.org) [fluxbox/fluxbox - GitHub](https://github.com/fluxbox/fluxbox), should work |
