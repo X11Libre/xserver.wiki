@@ -156,7 +156,7 @@ A side note: Please feel free to change the status accordingly if you use one of
 | &nbsp; | DE | Remarks |
 | - | - | - |
 | :no_entry: | Budgie | Budgie 10.10+ will be Wayland only ([Source](https://github.com/BuddiesOfBudgie/budgie-desktop/discussions/733#discussioncomment-13546905)) |
-| :no_entry: | GNOME | GNOME 50+ will be Wayland only ([Source](https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/)) |
+| :no_entry: | GNOME | GNOME 50+ will be Wayland only ([Source](https://blogs.gnome.org/alatiera/2025/06/08/the-x11-session-removal/)), please see [gnome-x11](https://git.the-wired.club/gnome-x11) for a WIP of bringing back X11 support onto GNOME 50+ |
 | :no_entry: | KDE | KDE Plasma 6.8+ will be Wayland only ([Source](https://blogs.kde.org/2025/11/26/going-all-in-on-a-wayland-future/)), please see [SonicDE](https://github.com/Sonic-DE) for the X11-specific aspects of KDE Plasma 6 |
 | :no_entry: | ... | ... |
 
