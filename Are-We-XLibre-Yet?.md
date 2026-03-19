@@ -21,6 +21,7 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | :mega: | **Stormux** | Announced [Migration to XLibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre) |
 | :white_check_mark: | **Vendefoul&nbsp;Wolf** | [Vendefoul Wolf - Sourceforge](https://vendefoul-wolf-linux.sourceforge.io) [:speech_balloon: Discussion](https://t.me/vendefoulwolf) |
 | :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - Github](https://github.com/vipnix/livecd) |
+| :white_check_mark: | **AcreetionOS** | [AcreetionOS-Xlibre - GitHub](https://github.com/AcreetionOS-Code/AcreetionOS-Xlibre) / [AcreetionOS-Xlibre - GitLab](https://gitlab.acreetionos.org/cobra3282000/acreetionos-xlibre) [:speech_balloon: ISOs](https://acreetionos.org) |
 | :white_check_mark: | ... |  ... |
 
 
