@@ -229,6 +229,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **Muffin** | [linuxmint/muffin - GitHub](https://github.com/linuxmint/muffin), default on Cinnamon desktop |
 | :white_check_mark: | **Mutter** | [Homepage](https://mutter.gnome.org) [GNOME/mutter - GitLab](https://gitlab.gnome.org/GNOME/mutter), default since GNOME 3 |
 | :question: | **Notion** | [Homepage](https://notionwm.net/) [raboof/notion - GitHub](https://github.com/raboof/notion), should work |
+| :white_check_mark: | **NWM** | [Homepage](https://nwm-omega.vercel.app) [Mr-Emacs/nwm - GitHub](https://github.com/Mr-Emacs/nwm) |
 | :white_check_mark: | **openbox** | [Homepage](https://openbox.org) [Mikachu/openbox - GitHub](https://github.com/mikachu/openbox) |
 | :white_check_mark: | **OXWM**  | [Homepage](https://github.com/tonybanters/oxwm), A dynamic WM written in Zig, inspired by dwm. |
 | :white_check_mark: | **Qtile** | [Homepage](https://qtile.org) [qtile/qtile - GitHub](https://github.com/qtile/qtile/) |
