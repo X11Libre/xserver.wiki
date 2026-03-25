@@ -21,6 +21,8 @@ Those that are working with several drivers shall have separate entries. If you 
 
 ## Nvidia
 
+Nvidia drivers starting with 580.119.02 introduced an issue of flickering with compositors like picom or Xfwm, which is not an issue of XLibre. Use 580.105.08 on older cards or try 580.142, which according to Nvidia also fixed it. 595.58.03 also includes that bugfix.
+
 | Model | Kernel Driver | X Driver | Remarks |
 |-|-|-|-|
 | Geforce 210 (Tesla, GT218) | Nvidia 340 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 340 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works well out of the box with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and Linux kernels up to 6.19.5 |
