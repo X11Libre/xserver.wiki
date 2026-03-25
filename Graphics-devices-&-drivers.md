@@ -21,7 +21,7 @@ Those that are working with several drivers shall have separate entries. If you 
 
 ## Nvidia
 
-Nvidia drivers starting with 580.119.02 introduced an issue of flickering with compositors like picom or Xfwm, which is not an issue of XLibre. Use 580.105.08 on older cards or try 580.142, which according to Nvidia also fixed it. 595.58.03 also includes that bugfix.
+Nvidia drivers starting with 580.119.02 introduced an issue of flickering with compositors like picom or Xfwm, which is not an issue of XLibre. 580.105.08, 580.142 or 595.58.03 recommended. 
 
 | Model | Kernel Driver | X Driver | Remarks |
 |-|-|-|-|
