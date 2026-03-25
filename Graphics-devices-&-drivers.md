@@ -32,9 +32,9 @@ Nvidia drivers starting with 580.119.02 introduced an issue of flickering with c
 | Geforce GTX 760 (Kepler, GK104) | Nvidia 470 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) |  Nvidia 470 ([patched](https://github.com/ONykyf/nvidia-340-390-470-slackbuilds)) | works well out of the box with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and Linux kernels up to 6.19.5 |
 | Quadro K1000m (Kepler) | Nvidia Proprietary | Nvidia 470 | works out of the box with xlibre-25.1 on Linux/FreeBSD |
 | GTX 970 (Maxwell 2.0) | Nvidia Proprietary | Nvidia 550.144.03 | everything works perfectly, including all display outputs |
-| Geforce GTX 1050/1070 (Pascal) | Nvidia Proprietary | Nvidia 570-575 |
+| Geforce GTX 1050/1070 (Pascal) | Nvidia Proprietary | Nvidia 570-580 |
 | RTX 30 mobile series (Ampere) | Nvidia Proprietary | Nvidia | |
-| RTX 3070 (Ampere) | Nvidia Proprietary | Nvidia | |
+| RTX 3070 (Ampere) | Nvidia Proprietary | Nvidia 595.58.03 | |
 | RTX 40 series (Ada Lovelace) | Nvidia Open Kernel Module | Nvidia | |
 | | | modesetting | buggy |
 | | Nvidia Proprietary | Nvidia | |
