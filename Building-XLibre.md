@@ -45,6 +45,37 @@ libxcb-shape0-dev libxcb-util-dev libxcb-icccm4-dev
 
 One some older Debian versions you need to build `xorgproto` from source as well.
 
+#### Dependencies for XLibre Xserver on Void Linux
+
+Build tools:
+```shell
+xbps-install -S \
+  meson ninja gcc pkg-config
+```
+
+X11 development libraries and headers:
+```shell
+xbps-install -S \
+  xorgproto xtrans pixman-devel libX11-devel \
+  libxkbcommon-devel libXfont2-devel libxcvt-devel libdrm-devel \
+  libepoxy-devel libxkbfile-devel eudev-libudev-devel libxshmfence-devel \
+  libbsd-devel MesaLib-devel libgbm-devel libpciaccess-devel \
+  libXau-devel libXdmcp-devel xcb-util-devel xcb-util-wm-devel \
+  nettle-devel font-util libXext-devel libXrender-devel \
+  libXrandr-devel libXi-devel libXtst-devel libXt-devel \
+  libXmu-devel libXpm-devel libXaw-devel libXres-devel \
+  libXv-devel libXinerama-devel libdmx-devel libXfixes-devel
+```
+
+xf86-input-libinput and xf86-video-intel drivers:
+```shell
+xbps-install -S \
+  libinput-devel \
+  libXvMC-devel valgrind-devel libXdamage-devel \
+  libXcursor-devel libXScrnSaver-devel libXxf86vm-devel
+```
+
+
 ### Building and Installing
 
 After cloning the [Xserver repository](https://github.com/X11Libre/xserver.git) or unpacking the sources, change into the Xserver source directory and run [Meson](https://mesonbuild.com) to configure the build:
