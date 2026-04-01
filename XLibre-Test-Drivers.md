@@ -33,7 +33,7 @@ To become a test driver, please add your Github handle, short description of har
 | [@barthess](https://github.com/barthess) | AMD Radeon RX 7600 | Gentoo | VRR, 3D games, Steam, Proton/Wine ||
 | [@maydeafmute](https://github.com/maydeafmute) | Intel Raptor Lake i9-13900KF + Nvidia RTX 3060OC | Archlinux | Steam, Proton/Wine ||
 | [@kiyoshispreclerg](https://github.com/kiyoshispreclerg) | AMD Radeon Vega + Nvidia Gtx 1650 | Kubuntu | Games, Vtubing, Livestreaming ||
-
+| [@Radeon897](https://github.com/Radeon897) | AMD 9800x3D + Asus 9070XT | CachyOS | Steam, Proton, Zig & gcc compiler ||
 ## Ending the Test Driving
 
 We all know that life's focus may shift, priorities change, and time slots become smaller in favor of other things. No problem. To leave the XLibre Test drivers program, simply remove the row with your name and other data from the table above. We would also appreciate it if you could leave a comment at the [discussion of this page](https://github.com/orgs/X11Libre/discussions/347) so that we can thank you warmly and say goodbye. Maybe until next time.
