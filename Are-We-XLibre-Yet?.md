@@ -212,6 +212,7 @@ This section lists X11 window managers and their support for XLibre.
 | - | - | - |
 | :white_check_mark: | **AwesomeWM** | [Homepage](https://awesomewm.org) [awesomeWM/awesome - GitHub](https://github.com/awesomeWM/awesome) |
 | :white_check_mark: | **bspwm** | [baskerville/bspwm - GitHub](https://github.com/baskerville/bspwm) |
+| :white_check_mark: | **compiz** | [compiz - Launchpad](https://launchpad.net/compiz) |
 | :white_check_mark: | **dwm** | [Homepage](https://dwm.suckless.org/) [dwm - git.suckless.org](https://git.suckless.org/dwm) |
 | :white_check_mark: | **Enlightenment** | [Homepage](https://www.enlightenment.org) [enlightenment/enlightenment - Enlightenment GIT](https://git.enlightenment.org/enlightenment/enlightenment) |
 | :white_check_mark: | **EXWM** | [emacs-exwm/exwm - GitHub](https://github.com/emacs-exwm/exwm) |
