@@ -217,7 +217,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **Enlightenment** | [Homepage](https://www.enlightenment.org) [enlightenment/enlightenment - Enlightenment GIT](https://git.enlightenment.org/enlightenment/enlightenment) |
 | :white_check_mark: | **EXWM** | [emacs-exwm/exwm - GitHub](https://github.com/emacs-exwm/exwm) |
 | :white_check_mark: | **Fluorite** | [l0wigh/Fluorite - GitHub](https://github.com/l0wigh/Fluorite) |
-| :question: | **Fluxbox** | [Homepage](https://fluxbox.org) [fluxbox/fluxbox - GitHub](https://github.com/fluxbox/fluxbox), should work |
+| :white_check_mark: | **Fluxbox** | [Homepage](https://fluxbox.org) [fluxbox/fluxbox - GitHub](https://github.com/fluxbox/fluxbox) |
 | :white_check_mark: | **FVWM** | [Homepage](https://www.fvwm.org) [fvwmorg/fvwm3 - GitHub](https://github.com/fvwmorg/fvwm3) |
 | :white_check_mark: | **herbstluftwm** | [Homepage](https://herbstluftwm.org/) [herbstluftwm/herbstluftwm - GitHub](https://github.com/herbstluftwm/herbstluftwm) |
 | :white_check_mark: | **i3** | [Homepage](https://i3wm.org) [i3/i3 - GitHub](https://github.com/i3/i3) |
