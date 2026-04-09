@@ -3,6 +3,10 @@ This page lists distributions, operating systems and X11 software in regard to X
 
 ## Distributions
 
+### Packaging Status
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/xlibre.svg)](https://repology.org/project/xlibre/versions)
+
 ### First-party support
 
 The maintainers of these distributions created packages for XLibre or intend to create them.
