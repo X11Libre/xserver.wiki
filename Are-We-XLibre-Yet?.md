@@ -65,6 +65,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **SteamOS** | [AMD x86_64 PC](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Steam Forums](https://steamcommunity.com/discussions/forum/11/524225948489404412/) |
 | :white_check_mark: | **Tuxedo OS** | [xlibre-debian/ubuntu - Github](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
 | :white_check_mark: | **Ubuntu** | [xlibre-debian/ubuntu - Github](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
+| :white_check_mark: | **Void Linux** | [x86_64 binary packages - Jipok's Repo](https://void-repo.jipok.ru/) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
 | :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
 | :white_check_mark: | **Void Linux** | [xlibre-void/xlibre - GitHub](https://github.com/xlibre-void/xlibre) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
 | :white_check_mark: | **Zorin OS** | [xlibre-debian/ubuntu - Github](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
