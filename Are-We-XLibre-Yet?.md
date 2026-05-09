@@ -1,4 +1,4 @@
-This page lists distributions, operating systems and X11 software in regard to XLibre support so that you can make an informed choice. If you wish to edit this page due to political events or you are unsure about your intended changes, please first [talk about it](https://github.com/orgs/X11Libre/discussions/268).
+This page lists distributions, operating systems, and X11 software in regard to XLibre support so that you can make an informed choice. If you wish to edit this page due to political events or you are unsure about your intended changes, please first [talk about it](https://github.com/orgs/X11Libre/discussions/268).
 
 
 ## Distributions
@@ -19,11 +19,11 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | :mega: | **Illumarine** | Announced [port of XLibre to illumos - X](https://x.com/IllumarineOS/status/1987576033231634844) |
 | :white_check_mark: | **Netrunner** | [Homepage](https://www.netrunner.com) [@GitHub](https://github.com/netrunner-desktop) [:speech_balloon: Netrunner Forums](https://support.blue-systems.com) |
 | :white_check_mark: | **Nemesis** | [:speech_balloon: Nemesis Arch based Porteus - Porteus Forum](https://forum.porteus.org/viewforum.php?f=137) |
-| :white_check_mark: | **OpenMandriva** | [Homepage](https://www.openmandriva.org) [@Github](https://github.com/OpenMandrivaAssociation/xlibre) [:speech_balloon: OpenMandriva Forum](https://forum.openmandriva.org/search?q=xlibre) |
+| :white_check_mark: | **OpenMandriva** | [Homepage](https://www.openmandriva.org) [@GitHub](https://github.com/OpenMandrivaAssociation/xlibre) [:speech_balloon: OpenMandriva Forum](https://forum.openmandriva.org/search?q=xlibre) |
 | :white_check_mark: | **PrismLinux** | [Homepage](https://prismlinux.org) [@GitLab](https://gitlab.com/prismlinux) [:speech_balloon: PrismLinux Discussion](https://prismlinux.org/discord/link) |
 | :mega: | **Stormux** | Announced [Migration to XLibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre) |
 | :white_check_mark: | **Vendefoul&nbsp;Wolf** | [Vendefoul Wolf - Sourceforge](https://vendefoul-wolf-linux.sourceforge.io) [:speech_balloon: Discussion](https://t.me/vendefoulwolf) |
-| :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - Github](https://github.com/vipnix/livecd) |
+| :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - GitHub](https://github.com/vipnix/livecd) |
 | :white_check_mark: | ... |  ... |
 
 
@@ -39,37 +39,37 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **ArchCraft** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **CachyOS** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **Chimera Linux** | [x86_64/arm64 binary packages - xlibre-alpine.github.io](https://xlibre-alpine.github.io/website) |
-| :white_check_mark: | **Debian** | [xlibre-debian/debian - Github](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
-| :white_check_mark: | **Devuan** | [xlibre-debian/devuan - Github](https://github.com/xlibre-debian/devuan) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/6) |
-| :white_check_mark: | **DragonFly BSD** | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/22) |
+| :white_check_mark: | **Debian** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
+| :white_check_mark: | **Devuan** | [xlibre-debian/devuan - GitHub](https://github.com/xlibre-debian/devuan) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/6) |
+| :white_check_mark: | **DragonFly BSD** | [b-aaz/xlibre-ports - GitHub](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/22) |
 | :white_check_mark: | **EndeavourOS** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **Fedora** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
-| :white_check_mark: | **FreeBSD** | [b-aaz/xlibre-ports - Github](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
+| :white_check_mark: | **FreeBSD** | [b-aaz/xlibre-ports - GitHub](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
 | :white_check_mark: | **Garuda Linux** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
-| :white_check_mark: | **Gentoo** | [X11Libre/ports-gentoo - Github](https://github.com/X11Libre/ports-gentoo) [:speech_balloon: Gentoo Forums](https://forums.gentoo.org/search.php?mode=results&search_keywords=xlibre&show_results=topics) |
+| :white_check_mark: | **Gentoo** | [X11Libre/ports-gentoo - GitHub](https://github.com/X11Libre/ports-gentoo) [:speech_balloon: Gentoo Forums](https://forums.gentoo.org/search.php?mode=results&search_keywords=xlibre&show_results=topics) |
 | :white_check_mark: | **GNU Guix** | [:speech_balloon: Tutorial and Discussion](https://github.com/X11Libre/packaging/discussions/8) |
 | :building_construction: | **GNU Hurd** | Contribute to [:speech_balloon: XLibre on Hurd](https://github.com/X11Libre/packaging/discussions/41#discussioncomment-14725003)
-| :white_check_mark: | **Kali Linux** | [xlibre-debian/debian - Github](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
-| :white_check_mark: | **KDE neon** | [xlibre-debian/ubuntu - Github](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
-| :white_check_mark: | **Lilidog** | [xlibre-debian/debian - Github](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
-| :white_check_mark: | **Linux Mint** | [xlibre-debian/ubuntu - Github](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Tutorial and Discussion](https://forums.linuxmint.com/viewtopic.php?t=451711) |
-| :white_check_mark: | **LMDE** | [xlibre-debian/debian - Github](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
-| :white_check_mark: | **macOS** | Builds (XQuartz) [X11Libre/xserver@f40afc8 - Github](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
+| :white_check_mark: | **Kali Linux** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
+| :white_check_mark: | **KDE neon** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
+| :white_check_mark: | **Lilidog** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
+| :white_check_mark: | **Linux Mint** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Tutorial and Discussion](https://forums.linuxmint.com/viewtopic.php?t=451711) |
+| :white_check_mark: | **LMDE** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
+| :white_check_mark: | **macOS** | Builds (XQuartz) [X11Libre/xserver@f40afc8 - GitHub](https://github.com/X11Libre/xserver/commit/f40afc89832d1faf19beb4d394956208a98462cc) |
 | :white_check_mark: | **Manjaro Linux** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
-| :white_check_mark: | **MX Linux** | [xlibre-debian/debian - Github](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
+| :white_check_mark: | **MX Linux** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **NixOS** | [takagemacoed/xlibre-overlay - Codeberg](https://codeberg.org/takagemacoed/xlibre-overlay) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/12) |
 | :building_construction: | **OpenWRT** | [probonopd/openwrt-video-feed - GitHub](https://github.com/probonopd/openwrt-video-feed/) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/65)|
-| :white_check_mark: | **Raspberry&nbsp;Pi&nbsp;OS** | [xlibre-debian/debian - Github](https://github.com/xlibre-debian/debian) [:speech_balloon: Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=391786) |
+| :white_check_mark: | **Raspberry&nbsp;Pi&nbsp;OS** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=391786) |
 | :white_check_mark: | **RebornOS** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **RHEL/Rocky/Alma** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
-| :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - Github](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/27) |
+| :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - GitHub](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/27) |
 | :white_check_mark: | **SteamOS** | [AMD x86_64 PC](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Steam Forums](https://steamcommunity.com/discussions/forum/11/524225948489404412/) |
-| :white_check_mark: | **Tuxedo OS** | [xlibre-debian/ubuntu - Github](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
-| :white_check_mark: | **Ubuntu** | [xlibre-debian/ubuntu - Github](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
+| :white_check_mark: | **Tuxedo OS** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
+| :white_check_mark: | **Ubuntu** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
 | :white_check_mark: | **Void Linux** | [x86_64 binary packages - Jipok's Repo](https://void-repo.jipok.ru/) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
 | :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
 | :white_check_mark: | **Void Linux** | [xlibre-void/xlibre - GitHub](https://github.com/xlibre-void/xlibre) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
-| :white_check_mark: | **Zorin OS** | [xlibre-debian/ubuntu - Github](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
+| :white_check_mark: | **Zorin OS** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
 | :white_check_mark: | ... | ... |
 
 #### How to use the above sections
@@ -85,7 +85,7 @@ The maintainers of the distribution expressed concerns about packaging XLibre, d
 | :no_entry: | Aeryn OS | "Hell no." and "Very unlikely." ([Source](https://web.archive.org/web/20250705031120/https://github.com/orgs/AerynOS/discussions/50#discussioncomment-13550829))
 | :no_entry: | Alpine Linux | Rejected for political reasons (Sources: [1](https://irclogs.alpinelinux.org/%23alpine-devel-2025-06.log) [2](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/86092) [3](https://social.treehouse.systems/@ariadne/114768921289154195) [4](https://ariadne.space/2025/07/07/two-weeks-of-wayback.html)) |
 | :no_entry: | Bazzite | "X11 has been removed, ... not coming back..." ([Source](https://www.reddit.com/r/Bazzite/comments/1k069ru/comment/mncggbg/)) |
-| :no_entry: | Chimera&nbsp;Linux | They have called XLibre maintainers names aswell as on the third party package maintainers for Xlibre. (Sources: [1](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF) [2](https://gts.q66.moe/@q66/statuses/01KCGZ33XYS5XBN1N95JGP6197)) |
+| :no_entry: | Chimera&nbsp;Linux | They have called XLibre maintainers names as well as the third-party package maintainers for XLibre. (Sources: [1](https://gts.chimera-linux.org/@chimera/statuses/01JYYNAB4GFQ8Q5JZZ92TRM4WF) [2](https://gts.q66.moe/@q66/statuses/01KCGZ33XYS5XBN1N95JGP6197)) |
 | :no_entry: | Kubuntu | Removed X11 default session for new installs ([Source](https://www.neowin.net/news/end-of-an-era-kubuntu-is-removing-default-support-for-x11-in-new-installs/)) |
 | :no_entry: | MidnightBSD | "It has absolutely nothing to do with DEI..." ([Source](https://xcancel.com/midnightbsd/status/1939122911303909876)) |
 | :no_entry: | NixOS | The maintainers have little to no support for it. ([Source](https://github.com/nixos/nixpkgs/issues/419940)) |
@@ -96,7 +96,7 @@ If your distribution of choice does not support XLibre, you may resort to the [t
 
 ### Unclear
 
-There has been some discussion whether to create packages for XLibre but there is no decision yet.
+There has been some discussion about whether to create packages for XLibre, but there is no decision yet.
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
@@ -129,30 +129,30 @@ This section lists desktop environments and their support for X11 and XLibre.
 | :white_check_mark: | **Cinnamon** | - |
 | :question: | Enlightenment | should work |
 | :white_check_mark: | **GNOME** | up to version 48 |
-| :white_check_mark: | **KDE** | KDE lists XLibre as [Packages to avoid installing](https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing) |
+| :white_check_mark: | **KDE** | KDE lists XLibre as [packages to avoid installing](https://community.kde.org/Distributions/Packaging_Recommendations#Packages_to_avoid_installing) |
 | :white_check_mark: | **LXDE** | - |
 | :white_check_mark: | **LXQt** | - |
 | :white_check_mark: | **MATE** | - |
 | :white_check_mark: | **Moksha** | - |
 | :white_check_mark: | **SonicDE** | [SonicDE - GitHub](https://github.com/Sonic-DE), fork of KDE Plasma 6 |
 | :white_check_mark: | **TDE** | - |
-| :white_check_mark: | **XFCE** | - |
+| :white_check_mark: | **Xfce** | - |
 | :question: | ... | should work |
 
-A side note: Please feel free to change the status accordingly if you use one of the above mentioned desktop environments with XLibre.
+A side note: Please feel free to change the status accordingly if you use one of the above-mentioned desktop environments with XLibre.
 
 ### Future support for X11
 
 | &nbsp; | DE | Remarks |
 | - | - | - |
 | :white_check_mark: | **Cinnamon** | X11 by default, Wayland support WIP ([Source](https://forums.linuxmint.com/viewtopic.php?t=411761)) |
-| :white_check_mark: | **Enlightenment** | X11 by default, Wayland support WIP. Website implies X11 deprecation, but this information is outdated reportedly in the advent of XLibre. (Sources [1](https://www.enlightenment.org) [2](https://www.enlightenment.org/about-wayland) [3](https://www.enlightenment.org/about)) |
+| :white_check_mark: | **Enlightenment** | X11 by default, Wayland support WIP. Website implies X11 deprecation, but this information is reportedly outdated in the advent of XLibre. (Sources [1](https://www.enlightenment.org) [2](https://www.enlightenment.org/about-wayland) [3](https://www.enlightenment.org/about)) |
 | :white_check_mark: | **MATE** | X11 by default, Wayland support WIP ([Source](https://github.com/mate-desktop/mate-wayland-session)) |
 | :white_check_mark: | **LXQt** | X11 by default, Wayland support WIP (Sources: [1](https://lxqt-project.org/blog/2024/04/15/wayland_faq/) [2](https://lxqt-project.org/release/2024/11/05/release-lxqt-2-1-0/)) |
 | :white_check_mark: | **Moksha** | X11 by default, supports Wayland clients ([Source](https://github.com/JeffHoogland/moksha/blob/ccc2f64f37aad28b72aea14c14bbfdda5dd11cf1/configure.ac#L861)) |
 | :white_check_mark: | **SonicDE** | X11 by default, no public plans for Wayland support |
 | :white_check_mark: | **TDE** | X11 by default, no public plans for Wayland support |
-| :white_check_mark: | **XFCE** | X11 will stay, Wayland support WIP (Sources: [1](https://wiki.xfce.org/releng/wayland_roadmap) [2](https://matrix.to/#/!lhGQfSoqXljRjKiRMt:matrix.org/$lR0iU5OGX1BQpEXS5kijpgcO5AkDiR6q8K640rvdvT0?via=matrix.org&via=nope.chat&via=tchncs.de)) |
+| :white_check_mark: | **Xfce** | X11 will stay, Wayland support WIP (Sources: [1](https://wiki.xfce.org/releng/wayland_roadmap) [2](https://matrix.to/#/!lhGQfSoqXljRjKiRMt:matrix.org/$lR0iU5OGX1BQpEXS5kijpgcO5AkDiR6q8K640rvdvT0?via=matrix.org&via=nope.chat&via=tchncs.de)) |
 | :white_check_mark: | **...** | ... |
 
 ### No future support for X11
@@ -190,7 +190,7 @@ This section lists display managers and their support for X11 and XLibre.
 | :white_check_mark: | **LY** | (agnostic) | ncurses-like TUI display manager: https://github.com/fairyglade/ly |
 | :question: | ... | ... | should work |
 
-A side note: Please feel free to change the status accordingly if you use one of the above mentioned display managers with XLibre.
+A side note: Please feel free to change the status accordingly if you use one of the above-mentioned display managers with XLibre.
 
 ### No future support for X11
 
@@ -246,11 +246,11 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **TWin** | [Homepage](https://www.trinitydesktop.org/faq/windowmanager.php) [tdebase/twin - TDE Gitea Workspace](https://mirror.git.trinitydesktop.org/gitea/TDE/tdebase/src/branch/master/twin), default on Trinity desktop |
 | :white_check_mark: | **TWM** | [xorg/app/twm - GitLab](https://gitlab.freedesktop.org/xorg/app/twm) |
 | :white_check_mark: | **WindowMaker** | [Homepage](https://www.windowmaker.org) [wmaker-crm.git - repo.or.cz](https://repo.or.cz/w/wmaker-crm.git) |
-| :white_check_mark: | **xfwm4** | [Homepage](https://docs.xfce.org/xfce/xfwm4/start) [Xfce/xfwm4 - GitLab](https://gitlab.xfce.org/xfce/xfwm4), default on XFCE |
+| :white_check_mark: | **xfwm4** | [Homepage](https://docs.xfce.org/xfce/xfwm4/start) [Xfce/xfwm4 - GitLab](https://gitlab.xfce.org/xfce/xfwm4), default on Xfce |
 | :white_check_mark: | **xmonad** | [Homepage](https://xmonad.org/) [xmonad/xmonad - GitHub](https://github.com/xmonad/xmonad) |
 | :question: | ... | should work |
 
-A side note: Please feel free to change the status accordingly if you use one of the above mentioned window managers with XLibre or add anything missing.
+A side note: Please feel free to change the status accordingly if you use one of the above-mentioned window managers with XLibre or add anything missing.
 
 ## Legend for the Icons Used
 
