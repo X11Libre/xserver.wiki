@@ -20,6 +20,7 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | :white_check_mark: | **Netrunner** | [Homepage](https://www.netrunner.com) [@GitHub](https://github.com/netrunner-desktop) [:speech_balloon: Netrunner Forums](https://support.blue-systems.com) |
 | :white_check_mark: | **Nemesis** | [:speech_balloon: Nemesis Arch based Porteus - Porteus Forum](https://forum.porteus.org/viewforum.php?f=137) |
 | :white_check_mark: | **OpenMandriva** | [Homepage](https://www.openmandriva.org) [@Github](https://github.com/OpenMandrivaAssociation/xlibre) [:speech_balloon: OpenMandriva Forum](https://forum.openmandriva.org/search?q=xlibre) |
+| :white_check_mark: | **PrismLinux** | [Homepage](https://prismlinux.org) [@GitLab](https://gitlab.com/prismlinux) [:speech_balloon: PrismLinux Discussion](https://prismlinux.org/discord/link) |
 | :mega: | **Stormux** | Announced [Migration to XLibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre) |
 | :white_check_mark: | **Vendefoul&nbsp;Wolf** | [Vendefoul Wolf - Sourceforge](https://vendefoul-wolf-linux.sourceforge.io) [:speech_balloon: Discussion](https://t.me/vendefoulwolf) |
 | :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - Github](https://github.com/vipnix/livecd) |
