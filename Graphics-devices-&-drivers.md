@@ -25,13 +25,13 @@ Nvidia drivers starting with 580.119.02 introduced an issue of flickering with c
 
 | Model | Kernel Driver | X Driver | Remarks |
 |-|-|-|-|
-| Geforce 210 (Tesla, GT218) | Nvidia 340.108 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) |  Nvidia 340.108 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) | works well out of the box with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and Linux kernels up to 6.19.5 |
-| Geforce GTX 560 (Fermi, GF114) | Nvidia 390.157 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) |  Nvidia 390.157 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) | works well out of the box with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and Linux kernels up to 6.19.5 |
+| Geforce 210 (Tesla, GT218) | Nvidia 340.108 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) |  Nvidia 340.108 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) | works well out of the box with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and Linux kernels up to 7.0.3 |
+| Geforce GTX 560 (Fermi, GF114) | Nvidia 390.157 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) |  Nvidia 390.157 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) | works well out of the box with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and Linux kernels up to 7.0.3 |
 | Geforce GT 710 | nouveau | xlibre-video-nouveau | |
 | | Nvidia Proprietary | Nvidia 470 | |
-| Geforce GTX 760 (Kepler, GK104) | Nvidia 470.256.02 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) |  Nvidia 470.256.02 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) | works well out of the box with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and Linux kernels up to 6.19.5 |
+| Geforce GTX 760 (Kepler, GK104) | Nvidia 470.256.02 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) |  Nvidia 470.256.02 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) | works well out of the box with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and Linux kernels up to 7.0.3 |
 | Quadro K1000m (Kepler) | Nvidia Proprietary | Nvidia 470 | works out of the box with xlibre-25.1 on Linux/FreeBSD |
-| Geforce GTX 750 (Maxwell, GM107A) | Nvidia 580.159.03 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) |  Nvidia 580.159.03 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) | works well out of the box with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and Linux kernels up to 6.19.5 |
+| Geforce GTX 750 (Maxwell, GM107A) | Nvidia 580.159.03 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) |  Nvidia 580.159.03 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) | works well out of the box with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and Linux kernels up to 7.0.3 |
 | GTX 970 (Maxwell 2.0) | Nvidia Proprietary | Nvidia 550.144.03 | everything works perfectly, including all display outputs |
 | Geforce GTX 1050/1070 (Pascal) | Nvidia Proprietary | Nvidia 570-580 |
 | RTX 30 mobile series (Ampere) | Nvidia Proprietary | Nvidia | |
