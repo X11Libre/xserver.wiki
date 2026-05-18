@@ -34,6 +34,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
 | :white_check_mark: | **All Arch Distros** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
+| :white_check_mark: | **Alma Linux** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
 | :white_check_mark: | **Alpine Linux** | [x86_64/arm64 binary packages - xlibre-alpine.github.io](https://xlibre-alpine.github.io/website) |
 | :white_check_mark: | **Arch Linux AUR** | PKGBUILDS only, [xlibre-xserver - AUR](https://aur.archlinux.org/packages/xlibre-xserver) |
 | :white_check_mark: | **ArchCraft** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
@@ -61,7 +62,8 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :building_construction: | **OpenWRT** | [probonopd/openwrt-video-feed - GitHub](https://github.com/probonopd/openwrt-video-feed/) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/65)|
 | :white_check_mark: | **Raspberry&nbsp;Pi&nbsp;OS** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=391786) |
 | :white_check_mark: | **RebornOS** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
-| :white_check_mark: | **RHEL/Rocky/Alma** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
+| :white_check_mark: | **RHEL** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
+| :white_check_mark: | **Rocky Linux** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
 | :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - GitHub](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/27) |
 | :white_check_mark: | **SteamOS** | [AMD x86_64 PC](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Steam Forums](https://steamcommunity.com/discussions/forum/11/524225948489404412/) |
 | :white_check_mark: | **Tuxedo OS** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
