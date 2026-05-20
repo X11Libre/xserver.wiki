@@ -62,6 +62,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **NixOS** | [takagemacoed/xlibre-overlay - Codeberg](https://codeberg.org/takagemacoed/xlibre-overlay) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/12) |
 | :building_construction: | **OpenWRT** | [probonopd/openwrt-video-feed - GitHub](https://github.com/probonopd/openwrt-video-feed/) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/65)|
 | :white_check_mark: | **Oracle Linux** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
+| :white_check_mark: | **postmarketOS** | [x86_64/arm64 binary packages - xlibre-alpine.github.io](https://xlibre-alpine.github.io/website) (use Alpine installation instructions) |
 | :white_check_mark: | **Raspberry&nbsp;Pi&nbsp;OS** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=391786) |
 | :white_check_mark: | **RebornOS** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **RHEL** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
@@ -111,6 +112,7 @@ There has been some discussion about whether to create packages for XLibre, but 
 | :question: | MX Linux | "Topic Locked - out of control" ([Source](https://forum.mxlinux.org/viewtopic.php?p=823169#p823169)) |
 | :question: | OpenBSD | They have Xenocara, a X.Org 7.7 variant ([Source](https://www.xenocara.org/)) |
 | :question: | openSUSE | There were discussions on their forums. (Sources: [1](https://forums.opensuse.org/t/xlibre-is-a-fork-of-the-xorg-xserver-with-lots-of-code-cleanups-and-enhanced-functionality/185990) [2](https://forums.opensuse.org/t/official-stance-on-dropping-x11-from-major-release-16/182102/11)) |
+| :question: | postmarketOS | Upstream (Alpine) has rejected the idea of including XLibre, may also continue into postmarketOS. |
 | :question: | Raspberry Pi OS | Packages could be added if XLibre gets into Debian stable, but unsupported. ([Source](https://forums.raspberrypi.com/viewtopic.php?p=2338134&#p2338134)) |
 | :question: | Slackware | Patrick Volkerding: "I try to keep an open mind." ([Source](https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522)) |
 | :question: | Solus OS | "We will wait and see..." ([Source](https://discuss.getsol.us/d/11738-switch-to-x11libre)) |
