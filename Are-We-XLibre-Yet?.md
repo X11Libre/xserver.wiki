@@ -229,6 +229,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **Fluxbox** | [Homepage](https://fluxbox.org) [fluxbox/fluxbox - GitHub](https://github.com/fluxbox/fluxbox) |
 | :white_check_mark: | **FVWM** | [Homepage](https://www.fvwm.org) [fvwmorg/fvwm3 - GitHub](https://github.com/fvwmorg/fvwm3) |
 | :white_check_mark: | **herbstluftwm** | [Homepage](https://herbstluftwm.org/) [herbstluftwm/herbstluftwm - GitHub](https://github.com/herbstluftwm/herbstluftwm) |
+| :question: | **Hypr** | [Homepage](https://hyprland.org/) [hyprwm/Hypr - GitHub](https://github.com/hyprwm/hypr), should work |
 | :white_check_mark: | **i3** | [Homepage](https://i3wm.org) [i3/i3 - GitHub](https://github.com/i3/i3) |
 | :white_check_mark: | **IceWM** | [Homepage](https://ice-wm.org) [bbidulock/icewm - GitHub](https://github.com/bbidulock/icewm) |
 | :white_check_mark: | **JWM** | [Homepage](https://joewing.net/projects/jwm) [joewing/jwm - GitHub](https://github.com/joewing/jwm) |
