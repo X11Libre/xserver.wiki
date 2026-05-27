@@ -27,7 +27,7 @@ To become a test driver, please add your Github handle, short description of har
 | [@AmerXz](https://github.com/AmerXz) | Intel hd 4600 + Nvidia Gtx 765M | CachyOS | Nvidia 470 hybrid , master branch , 3D Games ||
 | [@callmetango](https://github.com/callmetango) | Intel Alder Lake-P GT2 | Gentoo | musl libc ||
 | [@kake26](https://github.com/kake26) | Intel Kaby Lake i5-8350U | Devuan | Touchscreen ||
-| [@hendrack](https://github.com/hendrack) | Intel 620, Nvidia |  FreeBSD, Gentoo | Nvidia CUDA ||
+| [@hendrack](https://github.com/hendrack) | Intel 620, Nvidia |  FreeBSD, Gentoo | Nvidia CUDA, Wine-WoW64 ||
 | [@soccera1](https://github.com/soccera1) | Intel 1255u + Iris Xe | Gentoo | Touchscreen with pen and finger support ||
 | [@tseli0s](https://github.com/tseli0s) | AMD Radeon RX 550 | Artix | clang compiler ||
 | [@barthess](https://github.com/barthess) | AMD Radeon RX 7600 | Gentoo | VRR, 3D games, Steam, Proton/Wine ||
