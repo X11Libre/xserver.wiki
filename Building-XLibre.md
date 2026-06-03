@@ -169,12 +169,12 @@ Shutdown other Xservers, change into the `<prefix>` directory and create a simpl
 
 ```shell
 #!/bin/sh
-./bin/X :1 vt8 &
+./bin/X :1 vt8 -logfile /dev/stdout &
 _pid=$!
 sleep 10 && kill $_pid
 ```
 
-You can adjust the `:1 vt8` and other options in the `testx.sh` file as detailed in [`man Xorg`](https://linux.die.net/man/1/xorg). Make the `testx.sh` executable and run it:
+You can adjust the `:1 vt8`, `-logfile`, and other options in the `testx.sh` file as detailed in [`man Xorg`](https://linux.die.net/man/1/xorg). Make the `testx.sh` executable and run it:
 
 ```shell
 chmod 0770 testx.sh
