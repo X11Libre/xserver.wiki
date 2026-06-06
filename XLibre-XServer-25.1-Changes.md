@@ -1,6 +1,4 @@
-This page documents the changes in the XLibre Xserver 25.1 and its accompanying drivers. At the moment this document is in **DRAFT status**.
-
-Our plan is to release 25.1.0 on 2025-12-21 as the first beta of the 25.1 series. We expect two more betas, 25.1.1 and 25.1.2, until the first stable release in approximately version 25.1.3. This document will be finalized and there'll be an official press release when we reach 25.1 stable.
+We released the stable version of our 25.1 series as [25.1.6](https://github.com/X11Libre/xserver/releases/tag/xlibre-xserver-25.1.6) on Jun 5, 2026. Please see the announcement at [XLibre's first anniversary, Xserver version 25.1.6 stabilized, 25.0.0.22 and 25.1.6 released containing security fixes · X11Libre · Discussion #513](https://github.com/orgs/X11Libre/discussions/513). This document is final as of Jun 6, 2026, besides corrections.
 
 
 ## New Features
