@@ -35,6 +35,7 @@ To become a test driver, please add your Github handle, short description of har
 | [@kiyoshispreclerg](https://github.com/kiyoshispreclerg) | AMD Radeon Vega + Nvidia Gtx 1650 | Kubuntu | Games, Vtubing, Livestreaming ||
 | [@Radeon897](https://github.com/Radeon897) | AMD 9800x3D + Asus 9070XT | CachyOS | Steam, Proton, RDNA 4 + radv , HDR, FSR4 ||
 | [@ironswordX](https://github.com/ironswordX) | Intel Celeron N4020 + Intel UHD Graphics 600 | Alpine | Chromebook running Linux + musl libc ||
+| [@r1w1s1](https://github.com/r1w1s1) | Intel HD 3000 + Iris Xe Graphics | Slackware-current | Slackware packaging, legacy & modern Intel GPUs |
 ## Ending the Test Driving
 
 We all know that life's focus may shift, priorities change, and time slots become smaller in favor of other things. No problem. To leave the XLibre Test drivers program, simply remove the row with your name and other data from the table above. We would also appreciate it if you could leave a comment at the [discussion of this page](https://github.com/orgs/X11Libre/discussions/347) so that we can thank you warmly and say goodbye. Maybe until next time.
