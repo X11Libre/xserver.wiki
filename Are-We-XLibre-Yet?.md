@@ -116,7 +116,7 @@ There has been some discussion about whether to create packages for XLibre, but 
 | :question: | Raspberry Pi OS | Packages could be added if XLibre gets into Debian stable, but unsupported. ([Source](https://forums.raspberrypi.com/viewtopic.php?p=2338134&#p2338134)) |
 | :question: | Slackware | Patrick Volkerding: "I try to keep an open mind." ([Source](https://www.linuxquestions.org/questions/slackware-14/xlibre-xserver-4175751344/page11.html#post6579522)) |
 | :question: | Solus OS | "We will wait and see..." ([Source](https://discuss.getsol.us/d/11738-switch-to-x11libre)) |
-| :question: | Void Linux | "Let's wait for some dust to settle..." (Sources: [1](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994251545) [2](https://github.com/void-linux/void-packages/issues/58254)) |
+| :question: | Void Linux | "Let's wait for some dust to settle..." (Source: [1](https://github.com/void-linux/void-packages/issues/55923#issuecomment-2994251545)) |
 | :question: | Ubuntu&nbsp;MATE | "X11/Xorg will still be available for 25.10 & is expected for 26.04 LTS if you're using other desktop/WMs." ([Source](https://ubuntu-mate.community/t/ubuntu-joins-the-movement-x11-officially-being-phased-out/29460/4)) |
 | :question: | ... | ... |
 
