@@ -21,6 +21,7 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | :white_check_mark: | **Nemesis** | [:speech_balloon: Nemesis Arch based Porteus - Porteus Forum](https://forum.porteus.org/viewforum.php?f=137) |
 | :white_check_mark: | **OpenMandriva** | [Homepage](https://www.openmandriva.org) [@GitHub](https://github.com/OpenMandrivaAssociation/xlibre) [:speech_balloon: OpenMandriva Forum](https://forum.openmandriva.org/search?q=xlibre) |
 | :white_check_mark: | **PrismLinux** | [Homepage](https://prismlinux.org) [@GitLab](https://gitlab.com/prismlinux) [:speech_balloon: PrismLinux Discussion](https://prismlinux.org/discord/link) |
+| :building_construction: | **Slackware** | In testing for -current [@Slackware64-current RSS](https://mirrors.slackware.com/slackware/slackware64-current/ChangeLog.txt#src=feeds&time=1781221928)
 | :mega: | **Stormux** | Announced [Migration to XLibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre) |
 | :white_check_mark: | **Vendefoul&nbsp;Wolf** | [Vendefoul Wolf - Sourceforge](https://vendefoul-wolf-linux.sourceforge.io) [:speech_balloon: Discussion](https://t.me/vendefoulwolf) |
 | :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - GitHub](https://github.com/vipnix/livecd) |
@@ -67,7 +68,6 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **RebornOS** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **RHEL** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
 | :white_check_mark: | **Rocky Linux** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
-| :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - GitHub](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/27) |
 | :white_check_mark: | **SteamOS** | [AMD x86_64 PC](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Steam Forums](https://steamcommunity.com/discussions/forum/11/524225948489404412/) |
 | :white_check_mark: | **Tuxedo OS** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
 | :white_check_mark: | **Ubuntu** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
