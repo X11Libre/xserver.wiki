@@ -64,7 +64,9 @@ This release includes approximately 976 commits since 25.1.0 with many important
 - **render**: Multiple memory leaks on error paths
 - **Xext/sync**: Use-after-free in miSyncTriggerFence()
 - **Xext/shm**: Fix ShmGetImage()
-- **Xext/damage**: Protect against NULL screen priv/funcs
+- **Xext/damage**: Protect against NULL screen priv/funcs, fix missing include of windowstr.h
+- **record**: Parentheses around macro argument symbols
+- **xfree86**: Zero gamma ramp reply padding in vidmode
 - **randr**: Byte swaps, SetScreenSize transformation check ([#2159](https://github.com/X11Libre/xserver/issues/2159)), primaryOutput delete, request size check
 - **dix**: Infinite loop on server teardown, null ptr deref in doListFontsAndAliases, inttype mismatches ([#683](https://github.com/X11Libre/xserver/pull/683)), zero padding in ProcQueryColors reply
 - **os/auth**: Error paths on /dev/urandom, switch to getrandom(), sha1 with Nettle 4.0, MUSL compat ([#2890](https://github.com/X11Libre/xserver/issues/2890))
@@ -72,8 +74,9 @@ This release includes approximately 976 commits since 25.1.0 with many important
 - **dri2**: Deduplicate attachments in do_get_buffer ([#2885](https://github.com/X11Libre/xserver/pull/2885)) (prevents OOB/crash)
 - **glamor**: Modifier handling fixes, error path cleanup ([#2910](https://github.com/X11Libre/xserver/pull/2910))
 - **rootless**: Protect alpha channel for Render operations ([#2907](https://github.com/X11Libre/xserver/pull/2907))
-- **xwin**: Multiwindow mode focus handling, WM_ACTIVE fix ([#2903](https://github.com/X11Libre/xserver/pull/2903)), realloc failure catch ([#2915](https://github.com/X11Libre/xserver/pull/2915))
+- **xwin**: Multiwindow mode focus handling, WM_ACTIVE fix ([#2903](https://github.com/X11Libre/xserver/pull/2903)), realloc failure catch ([#2915](https://github.com/X11Libre/xserver/pull/2915)), prevent sprintf overflow in glxWinErrorMessage
 - **xquartz**: Fix remaining non-portable code ([#2832](https://github.com/X11Libre/xserver/pull/2832))
+- **meson**: Fix features requiring >= 1.0.0 ([#2946](https://github.com/X11Libre/xserver/pull/2946)), fix boolean option value type ([#2947](https://github.com/X11Libre/xserver/pull/2947))
 
 Long-standing issues resolved:
 - X server crash at exit with radeon and modesetting drivers ([#1848](https://github.com/X11Libre/xserver/issues/1848))
@@ -91,8 +94,10 @@ Long-standing issues resolved:
 
 ## Infrastructure / CI / Build System
 
-- CI: parallel driver builds, Ubuntu apt caching action, Arch build job switched to callmetango's archlinux-build-package-action ([#2954](https://github.com/X11Libre/xserver/pull/2954)), Cygwin mirror fixes, signed-off check, driver builds restructured
+- CI: parallel driver builds, Ubuntu apt caching action, Cygwin mirror fixes, signed-off check, driver builds restructured
+- CI: Arch build job switched to callmetango's archlinux-build-package-action ([#2954](https://github.com/X11Libre/xserver/pull/2954))
 - CI: job for automatically restarting jobs on transient failure with automatic cleanup
+- CI: retry-transient-failed: clean up old jobs
 - CI: added Alpine Linux build job
 - meson: `-Dgbm` option, xorg-sdk-only install, separate Xephyr/Xfbdev options, lower libdrm requirement
 - Test suite: backport new pytest-based test suite (pyxtest) from X.Org ([#2909](https://github.com/X11Libre/xserver/pull/2909))
@@ -105,8 +110,12 @@ Long-standing issues resolved:
 - dri2: moved to Xext/ for all X servers, devprivates access macros
 - Toplevel extensions moved into Xext/: glx, randr, render, record, composite, present, dri3, xkb, Xi, xfixes, pseudoramiX
 - Existing Xext/ extensions reorganized into their own subdirectories: xres, xtest, shape, saver, sync, security, geext, xcmisc, bigreq, xf86bigfont, dbe, panoramiX, shm, dpms, Xv, xselinux
-- Xext: dpms entrypoints refactored for DIX/DDX
+- Xext: dpms entrypoints refactored for DIX/DDX, composite drop ancient unused debug code
+- Xext: shape EventType resource by devPrivate
 - os: unexport SeatId, move to dix settings, drop CLIENTIDS ifdef, rename `__size_assert()` to `__SIZE_ASSERT()`
+- include: extnsionst.h: drop unnecessary includes
+- meson: replace explicit -Wall with warning_level=1 in default_options
+- xnest: no longer needs DISABLE_EXT_DPMS
 - xf86: drop no longer needed entries from default driver list for Intel ([#2908](https://github.com/X11Libre/xserver/pull/2908))
 
 ## Documentation
