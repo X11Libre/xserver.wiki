@@ -1,4 +1,4 @@
-We released the stable version of our 25.2 series as **25.2.0** on Jun 21, 2026. For the announcement, please see the discussion thread.
+We released the first beta version of our 25.2 series as **25.2.0** on Jun 21, 2026. For the announcement, please see the discussion thread.
 
 ## New Features
 
