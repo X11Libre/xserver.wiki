@@ -15,3 +15,4 @@ Welcome to the XLibre Server wiki! If you have an idea for a new page for the wi
 * [RPC refactoring and new (message‐based) transports](https://github.com/X11Libre/xserver/wiki/RPC-refactoring-and-new-(message%E2%80%90based)-transports)
 * [XLibre Test Drivers](https://github.com/X11Libre/xserver/wiki/XLibre-Test-Drivers)
 * [XLibre XServer 25.1 Changes](https://github.com/X11Libre/xserver/wiki/XLibre-XServer-25.1-Changes)
+* [XLibre XServer 25.2 Changes](https://github.com/X11Libre/xserver/wiki/XLibre-XServer-25.2-Changes)
