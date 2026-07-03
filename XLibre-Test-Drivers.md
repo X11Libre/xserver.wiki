@@ -24,7 +24,7 @@ To become a test driver, please add your Github handle, short description of har
 
 | Tester | Hardware | Distro | special use case |
 | - | - | - | - |
-| [@AmerXz](https://github.com/AmerXz) | Intel hd 4600 + Nvidia Gtx 765M | CachyOS and Gentoo | Nvidia 470 hybrid , master branch , 3D Games ||
+| [@AmerXz](https://github.com/AmerXz) | Intel hd 4600 + Nvidia Gtx 765M | Gentoo | Nvidia 470 hybrid , 3D Games ||
 | [@callmetango](https://github.com/callmetango) | Intel Alder Lake-P GT2 | Gentoo | musl libc ||
 | [@kake26](https://github.com/kake26) | Intel Kaby Lake i5-8350U | Devuan | Touchscreen ||
 | [@hendrack](https://github.com/hendrack) | Intel 620, Nvidia |  FreeBSD, Gentoo | Nvidia CUDA, Wine-WoW64 ||
