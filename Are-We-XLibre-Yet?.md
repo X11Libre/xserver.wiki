@@ -54,6 +54,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :building_construction: | **GNU Hurd** | Contribute to [:speech_balloon: XLibre on Hurd](https://github.com/X11Libre/packaging/discussions/41#discussioncomment-14725003)
 | :white_check_mark: | **Kali Linux** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **KDE neon** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
+| :white_check_mark: | **Kiro** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **Lilidog** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **Linux Mint** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Tutorial and Discussion](https://forums.linuxmint.com/viewtopic.php?t=451711) |
 | :white_check_mark: | **LMDE** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
