@@ -34,27 +34,27 @@ There is a third-party repository with XLibre packages for these distributions. 
 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
-| :white_check_mark: | **All Arch Distros** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
+| :white_check_mark: | **All Arch Distros** | [packages.xlibre.net/arch](https://packages.xlibre.net/arch/stable/x86_64/) [@GitHub](https://github.com/xlibre-arch) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **Alma Linux** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
 | :white_check_mark: | **Alpine Linux** | [x86_64/arm64 binary packages - xlibre-alpine.github.io](https://xlibre-alpine.github.io/website) |
 | :white_check_mark: | **Arch Linux AUR** | PKGBUILDS only, [xlibre-xserver - AUR](https://aur.archlinux.org/packages/xlibre-xserver) |
-| :white_check_mark: | **ArchCraft** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
-| :white_check_mark: | **CachyOS** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
+| :white_check_mark: | **ArchCraft** | [packages.xlibre.net/arch](https://packages.xlibre.net/arch/stable/x86_64/) [@GitHub](https://github.com/xlibre-arch) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
+| :white_check_mark: | **CachyOS** | [packages.xlibre.net/arch](https://packages.xlibre.net/arch/stable/x86_64/) [@GitHub](https://github.com/xlibre-arch) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **CentOS Stream** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
 | :white_check_mark: | **Chimera Linux** | [x86_64/arm64 binary packages - xlibre-alpine.github.io](https://xlibre-alpine.github.io/website) |
 | :white_check_mark: | **Debian** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **Devuan** | [xlibre-debian/devuan - GitHub](https://github.com/xlibre-debian/devuan) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/6) |
 | :white_check_mark: | **DragonFly BSD** | [b-aaz/xlibre-ports - GitHub](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/22) |
-| :white_check_mark: | **EndeavourOS** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
+| :white_check_mark: | **EndeavourOS** | [packages.xlibre.net/arch](https://packages.xlibre.net/arch/stable/x86_64/) [@GitHub](https://github.com/xlibre-arch) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **Fedora** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
 | :white_check_mark: | **FreeBSD** | [b-aaz/xlibre-ports - GitHub](https://github.com/b-aaz/xlibre-ports) [:speech_balloon: The FreeBSD Forums](https://forums.freebsd.org/threads/porting-x11libre-to-freebsd.98455/) |
-| :white_check_mark: | **Garuda Linux** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
+| :white_check_mark: | **Garuda Linux** | [packages.xlibre.net/arch](https://packages.xlibre.net/arch/stable/x86_64/) [@GitHub](https://github.com/xlibre-arch) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **Gentoo** | [X11Libre/ports-gentoo - GitHub](https://github.com/X11Libre/ports-gentoo) [:speech_balloon: Gentoo Forums](https://forums.gentoo.org/search.php?mode=results&search_keywords=xlibre&show_results=topics) |
 | :white_check_mark: | **GNU Guix** | [:speech_balloon: Tutorial and Discussion](https://github.com/X11Libre/packaging/discussions/8) |
 | :building_construction: | **GNU Hurd** | Contribute to [:speech_balloon: XLibre on Hurd](https://github.com/X11Libre/packaging/discussions/41#discussioncomment-14725003)
 | :white_check_mark: | **Kali Linux** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **KDE neon** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
-| :white_check_mark: | **Kiro** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
+| :white_check_mark: | **Kiro** | [packages.xlibre.net/arch](https://packages.xlibre.net/arch/stable/x86_64/) [@GitHub](https://github.com/xlibre-arch) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **Lilidog** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **Linux Mint** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Tutorial and Discussion](https://forums.linuxmint.com/viewtopic.php?t=451711) |
 | :white_check_mark: | **LMDE** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
@@ -66,7 +66,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **Oracle Linux** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
 | :white_check_mark: | **postmarketOS** | [x86_64/arm64 binary packages - xlibre-alpine.github.io](https://xlibre-alpine.github.io/website) |
 | :white_check_mark: | **Raspberry&nbsp;Pi&nbsp;OS** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Raspberry Pi Forums](https://forums.raspberrypi.com/viewtopic.php?t=391786) |
-| :white_check_mark: | **RebornOS** | [x86_64 binary packages - x11libre.net](https://x11libre.net/repo/arch_based/x86_64/README.html) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
+| :white_check_mark: | **RebornOS** | [packages.xlibre.net/arch](https://packages.xlibre.net/arch/stable/x86_64/) [@GitHub](https://github.com/xlibre-arch) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **RHEL** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
 | :white_check_mark: | **Rocky Linux** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
 | :white_check_mark: | **Slackware** | [ONykyf/X11Libre-SlackBuild - GitHub](https://github.com/ONykyf/X11Libre-SlackBuild) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/27) |
