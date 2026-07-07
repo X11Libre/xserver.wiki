@@ -30,7 +30,7 @@ The `IgnoreABI`option forces the Nvidia driver to be loaded, even if it was comp
 
 Starting with [**version 25.0.0.16**](https://github.com/X11Libre/xserver/releases/tag/xlibre-xserver-25.0.0.16), the proprietary Nvidia driver is autodetected and handled internally without any special configuration.
 
-In the upcoming [**version 25.1.0**](https://github.com/X11Libre/xserver/milestone/3) we will significantly improve the XLibre support for the proprietary Nvidia driver. Please see [25.1.0 Release planning · Issue #526 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/526) for more on this.
+In [**version 25.1.0**](https://github.com/X11Libre/xserver/milestone/3) we have significantly improved XLibre's support for the proprietary Nvidia driver. Please see [25.1.0 Release planning · Issue #526 · X11Libre/xserver](https://github.com/X11Libre/xserver/issues/526) for more on this.
 
 ### A note from the XLibre developers
 
