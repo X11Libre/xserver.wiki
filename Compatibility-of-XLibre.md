@@ -50,7 +50,7 @@ If you run into trouble using the proprietary Nvida driver with XLibre, please s
 
 ## Open source drivers for Nvidia
 
-There are two open source drivers for Nvidia grapic cards: [X11Libre/xf86-video-nouveau - Github](https://github.com/X11Libre/xf86-video-nouveau) and the older deprecated [X11Libre/xf86-video-nv - Github](https://github.com/X11Libre/xf86-video-nv).
+There are two open source drivers for Nvidia graphics cards: [X11Libre/xf86-video-nouveau - Github](https://github.com/X11Libre/xf86-video-nouveau) and the older deprecated [X11Libre/xf86-video-nv - Github](https://github.com/X11Libre/xf86-video-nv).
 
 ### nouveau driver for Nvidia cards
 
