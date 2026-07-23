@@ -104,7 +104,7 @@ You for sure want to install some [XLibre Drivers](https://github.com/orgs/X11Li
 
 On a more modern Linux system you'll probably need `xf86-input-libinput` to use your mouse and keyboard. On other systems the recommendation is to either go with `xf86-input-evdev` or the `xf86-input-keyboard` and `xf86-input-mouse` combination.
 
-Regarding support for graphics cards, XLibre comes with the `xf86-video-modesetting` driver built-in. That one works for the most modern graphics cards on, for example, Linux. Please look up the appropriate video driver if you have a more specialized setup, e.g. when using Nivida cards or older cards or other operating systems.
+Regarding support for graphics cards, XLibre comes with the `xf86-video-modesetting` driver built-in. That one works for the most modern graphics cards on, for example, Linux. Please look up the appropriate video driver if you have a more specialized setup, e.g. when using Nvidia cards or older cards or other operating systems.
 
 ### Getting the Source
 
