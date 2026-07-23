@@ -2,7 +2,6 @@ Welcome to the XLibre Server wiki! If you have an idea for a new page for the wi
 
 ## Table of Contents
 
-* [EGLStreams-(WIP)](https://github.com/X11Libre/xserver/wiki/(WIP)-EGLStreams-init-on-proprietary-nvidia-driver-(chatgpt-reply))
 * [2DO Wishlist](https://github.com/X11Libre/xserver/wiki/2DO---Wishlist)
 * [Are We XLibre Yet?](https://github.com/X11Libre/xserver/wiki/Are-We-XLibre-Yet%3F)
 * [Building XLibre](https://github.com/X11Libre/xserver/wiki/Building-XLibre)
