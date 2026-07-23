@@ -22,7 +22,7 @@ Each window be either "unmapped" or "mapped" onto a particular X11 screen. Unmap
 
 In a multi-*screen* configuration (rare today, in contrast to multi-*output* on one *screen*), window managers can use (un)mapping to move a window from one screen to another.
 
-### Xinarama
+### Xinerama
 
 An X11 protocol extension for mapping multiple *screens* into one. It works by replicating all windows on all secondary screens and tweaking their positions so that the user has the impression of all screens being just one.
 
