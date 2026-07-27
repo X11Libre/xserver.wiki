@@ -17,6 +17,7 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | :white_check_mark: | **GhostBSD** | [Homepage](https://www.ghostbsd.org) [@GitHub](https://github.com/ghostbsd/ghostbsd-ports) [:speech_balloon: GhostBSD Forums](https://forums.ghostbsd.org/all?q=xlibre) |
 | :white_check_mark: | **HomeServerHQ** | [HomeServerHQ](https://www.homeserverhq.com/) [:speech_balloon: HomeServerHQ Forum](https://forum.homeserverhq.com) |
 | :mega: | **Illumarine** | Announced [port of XLibre to illumos - X](https://x.com/IllumarineOS/status/1987576033231634844) |
+| :building_construction: | **LCOS** | [@GitHub](https://github.com/BryanLunduke/LCOS) [:speech_balloon: The Lunduke Journal Forum](https://forum.lunduke.com) |
 | :white_check_mark: | **Netrunner** | [Homepage](https://www.netrunner.com) [@GitHub](https://github.com/netrunner-desktop) [:speech_balloon: Netrunner Forums](https://support.blue-systems.com) |
 | :white_check_mark: | **Nemesis** | [:speech_balloon: Nemesis Arch based Porteus - Porteus Forum](https://forum.porteus.org/viewforum.php?f=137) |
 | :mega: | **Obarun** | Announced to [ship ISOs with XLibre instead of Xorg](https://news.obarun.org/2026/05/17/xlibre-packages-move-from-obcommunity-to-obextra.html) |
