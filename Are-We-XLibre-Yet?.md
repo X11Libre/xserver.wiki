@@ -41,6 +41,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **Alpine Linux** | [x86_64/arm64 binary packages - xlibre-alpine.github.io](https://xlibre-alpine.github.io/website) |
 | :white_check_mark: | **Arch Linux AUR** | PKGBUILDS only, [xlibre-meta - AUR](https://aur.archlinux.org/packages/xlibre-meta) |
 | :white_check_mark: | **ArchCraft** | [packages.xlibre.net/arch](https://packages.xlibre.net/arch/stable/x86_64/) [@GitHub](https://github.com/xlibre-arch) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
+| :white_check_mark: | **Artix Linux** | [xlibre-artix/xlibre-artix - GitHub](https://github.com/xlibre-artix/xlibre-artix) [ :speech_balloon: Discussion](https://github.com/orgs/xlibre-artix/discussions) |
 | :white_check_mark: | **CachyOS** | [packages.xlibre.net/arch](https://packages.xlibre.net/arch/stable/x86_64/) [@GitHub](https://github.com/xlibre-arch) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
 | :white_check_mark: | **CentOS Stream** | [@xlibre/xlibre-xserver - Copr](https://copr.fedorainfracloud.org/coprs/g/xlibre/xlibre-xserver) [:speech_balloon: Fedora Discussion](https://discussion.fedoraproject.org/t/xlibre-xlibre-xserver/180890) |
 | :white_check_mark: | **Chimera Linux** | [x86_64/arm64 binary packages - xlibre-alpine.github.io](https://xlibre-alpine.github.io/website) |
