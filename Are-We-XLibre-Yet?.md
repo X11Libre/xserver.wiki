@@ -27,6 +27,7 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | :mega: | **Stormux** | Announced [Migration to XLibre - Stormux](https://stormux.org/posts/2025-06-18-migration-to-xlibre) |
 | :white_check_mark: | **Vendefoul&nbsp;Wolf** | [Vendefoul Wolf - Sourceforge](https://vendefoul-wolf-linux.sourceforge.io) [:speech_balloon: Discussion](https://t.me/vendefoulwolf) |
 | :white_check_mark: | **Vipnix Linux** | [vipnix/livecd - GitHub](https://github.com/vipnix/livecd) |
+| :white_check_mark: | **PCLinuxOS Debian Edition** |  [PCLinuxOS Debian Edition Forums](https://pclosdebian.forumgratuit.ro/t446-xlibre-to-replace-x11) |
 | :white_check_mark: | ... |  ... |
 
 
