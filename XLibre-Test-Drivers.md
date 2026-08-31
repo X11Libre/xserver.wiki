@@ -29,7 +29,6 @@ To become a test driver, please add your Github handle, short description of har
 | [@kake26](https://github.com/kake26) | Intel Kaby Lake i5-8350U | Devuan | Touchscreen ||
 | [@hendrack](https://github.com/hendrack) | Intel 620, Nvidia |  FreeBSD, Gentoo | Nvidia CUDA, Wine-WoW64 ||
 | [@soccera1](https://github.com/soccera1) | Intel 1255u + Iris Xe | Gentoo | Touchscreen with pen and finger support ||
-| [@tseli0s](https://github.com/tseli0s) | AMD Radeon RX 550 | Artix | clang compiler ||
 | [@barthess](https://github.com/barthess) | AMD Radeon RX 7600 | Gentoo | VRR, 3D games, Steam, Proton/Wine ||
 | [@maydeafmute](https://github.com/maydeafmute) | Intel Raptor Lake i9-13900KF + Nvidia RTX 3060OC | Archlinux | Steam, Proton/Wine ||
 | [@kiyoshispreclerg](https://github.com/kiyoshispreclerg) | AMD Radeon Vega + Nvidia Gtx 1650 | Kubuntu | Games, Vtubing, Livestreaming ||
