@@ -1,4 +1,5 @@
-Welcome to the XLibre Test Drivers! This program is designed to get us all involved in making XLibre better software for everyone.
+# Welcome to the XLibre Test Drivers! 
+## This program is designed to get us all involved in making XLibre better software for everyone.
 
 If you already know the program, you may want to skip to the [List of Test Drivers](#list-of-test-drivers). If you are unsure whether to add something or make a change to this page, just [talk about it](https://github.com/orgs/X11Libre/discussions/347).
 
@@ -22,23 +23,30 @@ To become a test driver, please add your Github handle, short description of har
 
 ## List of Test Drivers
 
-| Tester | Hardware | Distro | special use case |
-| - | - | - | - |
-| [@AmerXz](https://github.com/AmerXz) | Intel hd 4600 + Nvidia Gtx 765M | Gentoo | Nvidia 470 hybrid , 3D Games ||
-| [@callmetango](https://github.com/callmetango) | Intel Alder Lake-P GT2 | Gentoo | musl libc ||
-| [@kake26](https://github.com/kake26) | Intel Kaby Lake i5-8350U | Devuan | Touchscreen ||
-| [@hendrack](https://github.com/hendrack) | Intel 620, Nvidia |  FreeBSD, Gentoo | Nvidia CUDA, Wine-WoW64 ||
-| [@soccera1](https://github.com/soccera1) | Intel 1255u + Iris Xe | Gentoo | Touchscreen with pen and finger support ||
-| [@barthess](https://github.com/barthess) | AMD Radeon RX 7600 | Gentoo | VRR, 3D games, Steam, Proton/Wine ||
-| [@maydeafmute](https://github.com/maydeafmute) | Intel Raptor Lake i9-13900KF + Nvidia RTX 3060OC | Archlinux | Steam, Proton/Wine ||
-| [@kiyoshispreclerg](https://github.com/kiyoshispreclerg) | AMD Radeon Vega + Nvidia Gtx 1650 | Kubuntu | Games, Vtubing, Livestreaming ||
-| [@Radeon897](https://github.com/Radeon897) | AMD 9800x3D + Asus 9070XT | CachyOS | Steam, Proton, RDNA 4 + radv , HDR, FSR4 ||
-| [@ironswordX](https://github.com/ironswordX) | Intel Celeron N4020 + Intel UHD Graphics 600 | Alpine | Chromebook running Linux + musl libc ||
-| [@r1w1s1](https://github.com/r1w1s1) | Intel HD 3000 + Iris Xe Graphics | Slackware-current | Slackware packaging, legacy & modern Intel GPUs |
-| [@drewbinomicon](https://github.com/drewbinomicon) | AMD Ryzen 7 5700U + AMD Radeon Integrated GPU + 64 gb of RA. Orange pi5b, Orange Pi Zero W, Rasberry Pi5, etc.| Devuan Excalibur, Raspberry PiOS, Armbian | Lightweight Window Managers like Fluxbox and Window Maker, QGIS, PDF/TXT parsing, deep historical research, little python, light gaming. ||
-| [@GrandBIRDLizard](https://github.com/GrandBIRDLizard) | Intel Quad Core, 8th gen i5-8265U+Intel WhiskeyLake-UGT2[UHD 620]  usually used as a "proving ground for performance", & mobile coding. | Void, Arch, Mint, | Using C(libc am learning musl), Zig, Bash, OpenGL, Fragments, various shader engines, Systems-level implementations and Kernel tweaking, Scheduling Policies, I've got old, Intel(CPU+iGPU), old Intel+Nvidia(i7-7700HQ+1060), New AMD(9900X3D+9070xt) ||   
-| [@TUX369](https://github.com/TUX369) | Dell Inspiron 16 5620 Laptop with an Intel Core i7 1255U and iGPU Intel Iris Xe | Arch Linux with xfce, switched from pure wayland, xorg and xwayland setup to xlibre | Proton, Steam and Wine usage. Light gaming (Minecraft(ChristopherHX) with Vibrant Visuals*). Maintenance of my AUR packages(rust-git and and other rust packages). VM management with QEMU/KVM. Some docker usage on an xfce based system. Management of my web articles and blog post. Some browsing for light researching. PDF/TXT parsing, and I am also learning bash on my machine alongside my rust learning so that I can maintain the packages in the best manner possible. ||
-| [@GonzSs](https://github.com/GonzSs) | Intel UHD 620 (Kaby Lake-R), ThinkPad T480 | Artix (runit) | elogind seat management (not systemd-logind/seatd), lightdm, single eDP-1 1080p60 ||
+| Tester | R | PR | GDB | Hardware | Distro | special use case |
+| --- | --- | --- | --- | --- | --- | --- |
+| [@AmerXz](https://github.com/AmerXz) | ✅ |  |  | Intel hd 4600 + Nvidia Gtx 765M | Gentoo | Nvidia 470 hybrid , 3D Games |
+| [@barthess](https://github.com/barthess) |  |  |  | AMD Radeon RX 7600 | Gentoo | VRR, 3D games, Steam, Proton/Wine |
+| [@callmetango](https://github.com/callmetango) | ✅ |  |  | Intel Alder Lake-P GT2 | Gentoo | musl libc |
+| [@drewbinomicon](https://github.com/drewbinomicon) | ✅ | ✅ |  | AMD Ryzen 7 5700U + AMD Radeon Integrated GPU + 64 gb of RA. Orange pi5b, Orange Pi Zero W, Rasberry Pi5, etc. | Devuan Excalibur, Raspberry PiOS, Armbian | Lightweight Window Managers like Fluxbox and Window Maker, QGIS, PDF/TXT parsing, deep historical research, little python, light gaming. |
+| [@GonzSs](https://github.com/GonzSs) |  |  |  | Intel UHD 620 (Kaby Lake-R), ThinkPad T480 | Artix (runit) | elogind seat management (not systemd-logind/seatd), lightdm, single eDP-1 1080p60 |
+| [@GrandBIRDLizard](https://github.com/GrandBIRDLizard) | ✅ | ✅ | ✅ | Intel Quad Core, 8th gen i5-8265U+Intel WhiskeyLake-[UHD 620], I've got old, Intel(CPU+iGPU_Mentioned), old Intel+Nvidia(i7-7700HQ+1060), New AMD(9900X3D+9070xt) | Arch, Mint, Void. | Using C(libc & musl), Zig, Bash, OpenGL, Fragments, various shader engines, Systems-level implementations, Kernel patching, and Scheduling Policies.  |
+| [@hendrack](https://github.com/hendrack) |  |  |  | Intel 620, Nvidia | FreeBSD, Gentoo | Nvidia CUDA, Wine-WoW64 |
+| [@ironswordX](https://github.com/ironswordX) |  |  |  | Intel Celeron N4020 + Intel UHD Graphics 600 | Alpine | Chromebook running Linux + musl libc |
+| [@kake26](https://github.com/kake26) |  |  |  | Intel Kaby Lake i5-8350U | Devuan | Touchscreen |
+| [@kiyoshispreclerg](https://github.com/kiyoshispreclerg) | ✅ | ✅ |  | AMD Radeon Vega + Nvidia Gtx 1650 | Kubuntu | Games, Vtubing, Livestreaming |
+| [@maydeafmute](https://github.com/maydeafmute) |  |  |  | Intel Raptor Lake i9-13900KF + Nvidia RTX 3060OC | Archlinux | Steam, Proton/Wine |
+| [@r1w1s1](https://github.com/r1w1s1) | ✅ | ✅ | ✅ | Intel HD 3000 + Iris Xe Graphics | Slackware-current | Slackware packaging, legacy & modern Intel GPUs |
+| [@Radeon897](https://github.com/Radeon897) |  |  |  | AMD 9800x3D + Asus 9070XT | CachyOS | Steam, Proton, RDNA 4 + radv , HDR, FSR4 |
+| [@soccera1](https://github.com/soccera1) |  |  |  | Intel 1255u + Iris Xe | Gentoo | Touchscreen with pen and finger support |
+| [@TUX369](https://github.com/TUX369) |  |  |  | Dell Inspiron 16 5620 Laptop with an Intel Core i7 1255U and iGPU Intel Iris Xe | Arch Linux  | Proton, Steam and Wine usage. Light gaming, Minecraft with Vibrant Visuals. Maintenance of AUR packages. QEMU/KVM VM management. Docker on xfce. Management of web Services/browsing for light research. PDF/TXT parsing. Currently learning Bash, alongside Rust. So I can maintain packages efficiently. |
+
+**R**   - willing to test releases through package manager. (before hitting stable repository in distro)
+**PR**  - have time to compile Xlibre and apply pull request if requested (mentioned) in https://github.com/X11Libre/xserver/pull/ discussions 
+**GDB** - not afraid to start XLibre though gdb or using `gdb -p 1234` and help provide backtraces of running session. 
+
+---
+
 ## Ending the Test Driving
 
 We all know that life's focus may shift, priorities change, and time slots become smaller in favor of other things. No problem. To leave the XLibre Test drivers program, simply remove the row with your name and other data from the table above. We would also appreciate it if you could leave a comment at the [discussion of this page](https://github.com/orgs/X11Libre/discussions/347) so that we can thank you warmly and say goodbye. Maybe until next time.
