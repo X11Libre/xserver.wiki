@@ -31,7 +31,7 @@ To become a test driver, please add your Github handle, short description of har
 | [@drewbinomicon](https://github.com/drewbinomicon) | ✅ | ✅ |  | AMD Ryzen 7 5700U + AMD Radeon Integrated GPU + 64 gb of RA. Orange pi5b, Orange Pi Zero W, Rasberry Pi5, etc. | Devuan Excalibur, Raspberry PiOS, Armbian | Lightweight Window Managers like Fluxbox and Window Maker, QGIS, PDF/TXT parsing, deep historical research, little python, light gaming. |
 | [@GonzSs](https://github.com/GonzSs) |  |  |  | Intel UHD 620 (Kaby Lake-R), ThinkPad T480 | Artix (runit) | elogind seat management (not systemd-logind/seatd), lightdm, single eDP-1 1080p60 |
 | [@GrandBIRDLizard](https://github.com/GrandBIRDLizard) | ✅ | ✅ | ✅ | Intel Quad Core, 8th gen i5-8265U+Intel WhiskeyLake-[UHD 620], I've got old, Intel(CPU+iGPU_Mentioned), old Intel+Nvidia(i7-7700HQ+1060), New AMD(9900X3D+9070xt) | Arch, Mint, Void. | Using C(libc & musl), Zig, Bash, OpenGL, Fragments, various shader engines, Systems-level implementations, Kernel patching, and Scheduling Policies.  |
-| [@hendrack](https://github.com/hendrack) |  |  |  | Intel 620, Nvidia | FreeBSD, Gentoo | Nvidia CUDA, Wine-WoW64 |
+| [@hendrack](https://github.com/hendrack) | ✅ | ✅ |  | Intel UHD, Nvidia (Quadro, 1080, 3070) | FreeBSD, Gentoo | Nvidia CUDA, Wine-WoW64 |
 | [@ironswordX](https://github.com/ironswordX) |  |  |  | Intel Celeron N4020 + Intel UHD Graphics 600 | Alpine | Chromebook running Linux + musl libc |
 | [@kake26](https://github.com/kake26) |  |  |  | Intel Kaby Lake i5-8350U | Devuan | Touchscreen |
 | [@kiyoshispreclerg](https://github.com/kiyoshispreclerg) | ✅ | ✅ |  | AMD Radeon Vega + Nvidia Gtx 1650 | Kubuntu | Games, Vtubing, Livestreaming |
