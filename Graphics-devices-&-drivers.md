@@ -33,7 +33,7 @@ Nvidia drivers starting with 580.119.02 introduced an issue of flickering with c
 | Quadro K1000m (Kepler) | Nvidia Proprietary | 470 | :white_check_mark: |
 | Geforce GTX 750 (Maxwell, GM107A) | Nvidia Proprietary |  580.159.03 ([patched](https://github.com/ONykyf/nvidia-340-390-470-580-slackbuilds)) | works well out of the box with stock [XLibre](https://github.com/ONykyf/X11Libre-SlackBuild) and Linux kernels up to 7.0.3 |
 | GTX 970 (Maxwell 2.0) | Nvidia Proprietary | 550.144.03 | everything works perfectly, including all display outputs |
-| Geforce GTX 1050/1070 (Pascal) | Nvidia Proprietary | 570-580 | :white_check_mark: |
+| Geforce GTX 1050/1070 (Pascal) | Nvidia Proprietary | 570-580.178.04 | :white_check_mark: |
 | RTX 30 mobile series (Ampere) | Nvidia Proprietary | | |
 | RTX 3070 (Ampere) | Nvidia Proprietary | 595.58.03 | :white_check_mark: |
 | | Nvidia Proprietary | 610.43.02 | :white_check_mark: |
