@@ -18,6 +18,7 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | :white_check_mark: | **HomeServerHQ** | [HomeServerHQ](https://www.homeserverhq.com/) [:speech_balloon: HomeServerHQ Forum](https://forum.homeserverhq.com) |
 | :mega: | **Illumarine** | Announced [port of XLibre to illumos - X](https://x.com/IllumarineOS/status/1987576033231634844) |
 | :building_construction: | **LCOS** | [@GitHub](https://github.com/BryanLunduke/LCOS) [:speech_balloon: The Lunduke Journal Forum](https://forum.lunduke.com) |
+| :white_check_mark: | **Liya&nbsp;Linux** | [Homepage](https://liyalinux.sdhsm128.workers.dev) [@GitLab](https://gitlab.com/liya5) [:speech_balloon: Liya Linux Forum](https://liyalinux.freeflarum.com) |
 | :white_check_mark: | **Netrunner** | [Homepage](https://www.netrunner.com) [@GitHub](https://github.com/netrunner-desktop) [:speech_balloon: Netrunner Forums](https://support.blue-systems.com) |
 | :white_check_mark: | **Nemesis** | [:speech_balloon: Nemesis Arch based Porteus - Porteus Forum](https://forum.porteus.org/viewforum.php?f=137) |
 | :white_check_mark: | **Obarun** | [Homepage](https://web.obarun.org) [@Obarun GitLab](https://git.obarun.org/pkg) [:speech_balloon: Obarun Forum](https://forum.obarun.org) |
