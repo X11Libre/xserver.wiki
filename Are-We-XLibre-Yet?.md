@@ -12,6 +12,7 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | :white_check_mark: | **AcreetionOS** | [Homepage](https://acreetionos.org) [@GitHub](https://github.com/AcreetionOS-Code/AcreetionOS-Xlibre) [@GitLab](https://gitlab.acreetionos.org/cobra3282000/acreetionos-xlibre) [:speech_balloon: Discussion](https://discord.acreetionos.org) |
 | :white_check_mark: | **DeLinuxCo** | [DeLinuxCo Workstation Homepage](https://www.delinuxco.com/) [:speech_balloon: Support](https://www.delinuxco.com/support/) |
 | :building_construction: | **Devuan** | [seatd support](https://github.com/X11Libre/xserver/issues/202) has been upstreamed, testing is next|
+| :white_check_mark: | **EasyOS** | [Homepage](https://easyos.org) [@GitHub](https://github.com/bkauler/woofq) [:speech_balloon: EasyOS - Puppy Linux Forum](https://forum.puppylinux.com/viewforum.php?f=63) |
 | :building_construction: | **FreeBSD** | WIP, please use [b-aaz/xlibre-ports](https://github.com/b-aaz/xlibre-ports) until further notice |
 | :white_check_mark: | **GhostBSD** | [Homepage](https://www.ghostbsd.org) [@GitHub](https://github.com/ghostbsd/ghostbsd-ports) [:speech_balloon: GhostBSD Forums](https://forums.ghostbsd.org/all?q=xlibre) |
 | :white_check_mark: | **HomeServerHQ** | [HomeServerHQ](https://www.homeserverhq.com/) [:speech_balloon: HomeServerHQ Forum](https://forum.homeserverhq.com) |
