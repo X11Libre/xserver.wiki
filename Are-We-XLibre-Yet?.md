@@ -10,6 +10,7 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | &nbsp; | Distribution | Remarks |
 | - | - | - |
 | :white_check_mark: | **AcreetionOS** | [Homepage](https://acreetionos.org) [@GitHub](https://github.com/AcreetionOS-Code/AcreetionOS-Xlibre) [@GitLab](https://gitlab.acreetionos.org/cobra3282000/acreetionos-xlibre) [:speech_balloon: Discussion](https://discord.acreetionos.org) |
+| :white_check_mark: | **antiX Linux** | [Homepage](https://antixlinux.com) [@GitLab](https://gitlab.com/users/antiX-Linux/projects) [:speech_balloon: antiX-forum](https://www.antixforum.com)
 | :white_check_mark: | **DeLinuxCo** | [DeLinuxCo Workstation Homepage](https://www.delinuxco.com/) [:speech_balloon: Support](https://www.delinuxco.com/support/) |
 | :building_construction: | **Devuan** | [seatd support](https://github.com/X11Libre/xserver/issues/202) has been upstreamed, testing is next|
 | :white_check_mark: | **EasyOS** | [Homepage](https://easyos.org) [@GitHub](https://github.com/bkauler/woofq) [:speech_balloon: EasyOS - Puppy Linux Forum](https://forum.puppylinux.com/viewforum.php?f=63) |
