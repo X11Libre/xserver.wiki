@@ -149,7 +149,7 @@ This section lists desktop environments and their support for X11 and XLibre.
 | :white_check_mark: | **Moksha** | - |
 | :white_check_mark: | **SonicDE** | [SonicDE - GitHub](https://github.com/Sonic-DE), fork of KDE Plasma 6 |
 | :white_check_mark: | **TDE** | - |
-| :white_check_mark: | **Xfce** | - |
+| :white_check_mark: | **Xfce** | works also on default Void linux XFCE .iso installation |
 | :question: | ... | should work |
 
 A side note: Please feel free to change the status accordingly if you use one of the above-mentioned desktop environments with XLibre.
