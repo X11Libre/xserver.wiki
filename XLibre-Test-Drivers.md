@@ -25,7 +25,7 @@ To become a test driver, please add your Github handle, short description of har
 
 | Tester | R | PR | GDB | Hardware | Distro | special use case |
 | --- | --- | --- | --- | --- | --- | --- |
-| [@AmerXz](https://github.com/AmerXz) | ✅ |  |  | Intel hd 4600 + Nvidia Gtx 765M | Gentoo | Nvidia (via properitery 470 and nouveau) hybrid , 3D Games |
+| [@AmerXz](https://github.com/AmerXz) | ✅ |  |  | Intel hd 4600 + Nvidia Gtx 765M | Devuan | Nvidia (via properitery 470) hybrid , 3D Games |
 | [@barthess](https://github.com/barthess) |  |  |  | AMD Radeon RX 7600 | Gentoo | VRR, 3D games, Steam, Proton/Wine |
 | [@callmetango](https://github.com/callmetango) | ✅ |  |  | Intel Alder Lake-P GT2 | Gentoo | musl libc |
 | [@drewbinomicon](https://github.com/drewbinomicon) | ✅ | ✅ |  | AMD Ryzen 7 5700U + AMD Radeon Integrated GPU + 64 gb of RA. Orange pi5b, Orange Pi Zero W, Rasberry Pi5, etc. | Devuan Excalibur, Raspberry PiOS, Armbian | Lightweight Window Managers like Fluxbox and Window Maker, QGIS, PDF/TXT parsing, deep historical research, little python, light gaming. |
