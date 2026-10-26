@@ -21,7 +21,6 @@ The maintainers of these distributions created packages for XLibre or intend to 
 | :building_construction: | **LCOS** | [@GitHub](https://github.com/BryanLunduke/LCOS) [:speech_balloon: The Lunduke Journal Forum](https://forum.lunduke.com) |
 | :white_check_mark: | **Liya&nbsp;Linux** | [Homepage](https://liyalinux.sdhsm128.workers.dev) [@GitLab](https://gitlab.com/liya5) [:speech_balloon: Liya Linux Forum](https://liyalinux.freeflarum.com) |
 | :white_check_mark: | **Netrunner** | [Homepage](https://www.netrunner.com) [@GitHub](https://github.com/netrunner-desktop) [:speech_balloon: Netrunner Forums](https://support.blue-systems.com) |
-| :white_check_mark: | **Nemesis** | [:speech_balloon: Nemesis Arch based Porteus - Porteus Forum](https://forum.porteus.org/viewforum.php?f=137) |
 | :white_check_mark: | **Obarun** | [Homepage](https://web.obarun.org) [@Obarun GitLab](https://git.obarun.org/pkg) [:speech_balloon: Obarun Forum](https://forum.obarun.org) |
 | :white_check_mark: | **OpenMandriva** | [Homepage](https://www.openmandriva.org) [@GitHub](https://github.com/OpenMandrivaAssociation/xlibre) [:speech_balloon: OpenMandriva Forum](https://forum.openmandriva.org/search?q=xlibre) |
 | :white_check_mark: | **PCLinuxOS&nbsp;Debian** | [Homepage](https://www.pclosdebian.com) [:speech_balloon: PCLinuxOS Debian Edition Forums](https://pclosdebian.forumgratuit.ro) |
