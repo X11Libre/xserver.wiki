@@ -254,6 +254,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **Qtile** | [Homepage](https://qtile.org) [qtile/qtile - GitHub](https://github.com/qtile/qtile/) |
 | :question: | **ragnarwm** | [Homepage](https://ragnar-website.vercel.app/) [cococry/ragnar - GitHub](https://github.com/cococry/ragnar), should work |
 | :question: | **ratpoison** | [Homepage](https://www.nongnu.org/ratpoison/) [ratpoison - Savannah](https://savannah.nongnu.org/git/?group=ratpoison), should work |
+| :white_check_mark: | **skarwm**  | [Homepage](https://github.com/nerdyslacker/skarwm), A tiling + scrollable X11/XLibre WM written in Odin. |
 | :white_check_mark: | **sonic-win** | [Sonic-DE/sonic-win](https://github.com/Sonic-DE/sonic-win), X11-centric fork of KWin |
 | :white_check_mark: | **spectrwm** | [conformal/spectrwm - GitHub](https://github.com/conformal/spectrwm) |
 | :white_check_mark: | **StumpWM** | [Homepage](https://stumpwm.github.io/) [stumpwm/stumpwm - GitHub](https://github.com/stumpwm/stumpwm) |
