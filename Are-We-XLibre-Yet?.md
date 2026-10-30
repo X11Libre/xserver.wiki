@@ -60,6 +60,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **Kali Linux** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **KDE neon** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
 | :white_check_mark: | **Kiro** | [packages.xlibre.net/arch](https://packages.xlibre.net/arch/stable/x86_64/) [@GitHub](https://github.com/xlibre-arch) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/4) |
+| :white_check_mark: | **LazyLinux** | [xlibre-void/xlibre - GitHub](https://github.com/xlibre-void/xlibre) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
 | :white_check_mark: | **Lilidog** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
 | :white_check_mark: | **Linux Mint** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Tutorial and Discussion](https://forums.linuxmint.com/viewtopic.php?t=451711) |
 | :white_check_mark: | **LMDE** | [xlibre-debian/debian - GitHub](https://github.com/xlibre-debian/debian) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/5) |
@@ -80,6 +81,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **Ubuntu** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
 | :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
 | :white_check_mark: | **Void Linux** | [xlibre-void/xlibre - GitHub](https://github.com/xlibre-void/xlibre) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
+| :white_check_mark: | **Vyrm Linux** | [xlibre-void/xlibre - GitHub](https://github.com/xlibre-void/xlibre) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
 | :white_check_mark: | **Zorin OS** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
 | :white_check_mark: | ... | ... |
 
