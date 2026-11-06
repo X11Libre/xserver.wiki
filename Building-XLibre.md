@@ -40,7 +40,7 @@ libxfont-dev libxcvt-dev libdrm-dev libepoxy-dev \
 x11proto-present-dev x11proto-dev libxkbfile-dev libudev-dev libxshmfence-dev \
 libbsd-dev x11proto-xf86dri-dev libgl1-mesa-dev libglu1-mesa-dev \
 libglu1-mesa-dev libgl-dev libdrm-dev xutils-dev mesa-common-dev libgbm-dev \
-libxcb-shape0-dev libxcb-util-dev libxcb-icccm4-dev
+libxcb-shape0-dev libxcb-util-dev libxcb-icccm4-dev meson pkg-config
 ```
 
 One some older Debian versions you need to build `xorgproto` from source as well.
