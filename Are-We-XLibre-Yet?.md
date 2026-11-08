@@ -82,6 +82,7 @@ There is a third-party repository with XLibre packages for these distributions. 
 | :white_check_mark: | **Ubuntu** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
 | :white_check_mark: | **Void Linux** | [RotaryBoot58/vpim - Codeberg](https://codeberg.org/RotaryBoot58/vpim) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
 | :white_check_mark: | **Void Linux** | [xlibre-void/xlibre - GitHub](https://github.com/xlibre-void/xlibre) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
+| :white_check_mark: | **VoidStation** | XLibre by default, packages from [xlibre-void/xlibre - GitHub](https://github.com/xlibre-void/xlibre) [Homepage](https://voidstation.de) [@GitHub](https://github.com/Panther92/VoidStation) [:speech_balloon: Discussions](https://github.com/Panther92/VoidStation/discussions) |
 | :white_check_mark: | **Vyrm Linux** | [xlibre-void/xlibre - GitHub](https://github.com/xlibre-void/xlibre) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/31) |
 | :white_check_mark: | **Zorin OS** | [xlibre-debian/ubuntu - GitHub](https://github.com/xlibre-debian/ubuntu) [:speech_balloon: Discussion](https://github.com/X11Libre/packaging/discussions/30) |
 | :white_check_mark: | ... | ... |
