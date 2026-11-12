@@ -40,6 +40,7 @@ To become a test driver, please add your Github handle, short description of har
 | [@Radeon897](https://github.com/Radeon897) |  |  |  | AMD 9800x3D + Asus 9070XT | CachyOS | Steam, Proton, RDNA 4 + radv , HDR, FSR4 |
 | [@soccera1](https://github.com/soccera1) |  |  |  | Intel 1255u + Iris Xe | Gentoo | Touchscreen with pen and finger support |
 | [@TUX369](https://github.com/TUX369) |  |  |  | Dell Inspiron 16 5620 Laptop with an Intel Core i7 1255U and iGPU Intel Iris Xe | Arch Linux  | Proton, Steam and Wine usage. Light gaming, Minecraft with Vibrant Visuals. Maintenance of AUR packages. QEMU/KVM VM management. Docker on xfce. Management of web Services/browsing for light research. PDF/TXT parsing. Currently learning Bash, alongside Rust. So I can maintain packages efficiently. |
+| [@VXEggwoll](https://github.com/VXEggwoll) | ✅ | ✅ | ✅ | HP EliteBook 640 G9 Intel i5-12th gen iGPU Iris Xe | Pandemonium (NixBSD-adjacent) | Non-Wayland fork of MangoWM named "Malebolge" as default DE for Pandemonium, Steam, Proton & Wine usage |
 
 **R**   - willing to test releases through package manager. (before hitting stable repository in distro)
 **PR**  - have time to compile Xlibre and apply pull request if requested (mentioned) in https://github.com/X11Libre/xserver/pull/ discussions 
