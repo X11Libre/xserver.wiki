@@ -87,7 +87,7 @@ meson setup --prefix "$XLIBRE_PREFIX" "$XLIBRE_BUILD" <buildtype> <meson_options
 
 You may want to specify the [`<buildtype>`](https://mesonbuild.com/Builtin-options.html#details-for-buildtype) like so: `--buildtype debugoptimized` or `--buildtype release`. You may also specify the [`<meson_options>`](https://github.com/X11Libre/xserver/blob/master/meson_options.txt) like so: `-Dxnest=false`.
 
-If you decided to set `XLIBRE_PREFIX` to something like `/usr` or `/opt/xlibre`, you may want to specify the [Directories - Built-in options - Meson](https://mesonbuild.com/Builtin-options.html#directories) as well. These usually are, e.g., `--localstatedir /var` and `--sysconfdir /etc/X11` for the `/usr` prefix and `--localstatedir /var` and `--sysconfdir "${XLIBRE_PREFIX}/etc/X11"` for other prefixes.
+If you decided to set `XLIBRE_PREFIX` to something like `/usr` or `/opt/xlibre`, you may want to specify the [Directories - Built-in options - Meson](https://mesonbuild.com/Builtin-options.html#directories) as well. These usually are, e.g., `--localstatedir /var` and `--sysconfdir /etc` for the `/usr` prefix and `--localstatedir /var` and `--sysconfdir "${XLIBRE_PREFIX}/etc"` for other prefixes.
 
 Now run the build and install the resulting files:
 
