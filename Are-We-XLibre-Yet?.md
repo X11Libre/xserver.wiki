@@ -253,6 +253,7 @@ This section lists X11 window managers and their support for XLibre.
 | :white_check_mark: | **NWM** | [Homepage](https://nwm-omega.vercel.app) [Mr-Emacs/nwm - GitHub](https://github.com/Mr-Emacs/nwm) |
 | :white_check_mark: | **openbox** | [Homepage](https://openbox.org) [Mikachu/openbox - GitHub](https://github.com/mikachu/openbox) |
 | :white_check_mark: | **OXWM**  | [Homepage](https://github.com/tonybanters/oxwm), A dynamic WM written in Zig, inspired by dwm. |
+| :question: | **pekwm** | [Homepage](https://www.pekwm.se/pekwm/home) [pekwm - www.pekwm.se](https://www.pekwm.se/pekwm/dir?ci=trunk), should work |
 | :white_check_mark: | **Qtile** | [Homepage](https://qtile.org) [qtile/qtile - GitHub](https://github.com/qtile/qtile/) |
 | :question: | **ragnarwm** | [Homepage](https://ragnar-website.vercel.app/) [cococry/ragnar - GitHub](https://github.com/cococry/ragnar), should work |
 | :question: | **ratpoison** | [Homepage](https://www.nongnu.org/ratpoison/) [ratpoison - Savannah](https://savannah.nongnu.org/git/?group=ratpoison), should work |
