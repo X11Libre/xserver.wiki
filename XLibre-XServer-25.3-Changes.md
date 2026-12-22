@@ -93,18 +93,24 @@ See also the [complete list of CI PRs assigned to the 25.3.0 milestone](https://
 
 Since the release of 25.2.0, we have addressed 21 publicly identified vulnerabilities affecting components of the Xserver. These include fixes for memory corruption, buffer overflows, use-after-free conditions and information disclosure. The applicable fixes have also been backported to earlier XLibre Xserver release series.
 
-### July 2026 Security Advisory
+### July 2026 Security Advisories
 
-* CVE-2026-55999 - [glamor: reject fonts with per-glyph metrics exceeding maxbounds #3292](https://github.com/X11Libre/xserver/pull/3292)
-* CVE-2026-56000 - [glx: free old context tag before allocating new one in CommonMakeCurrent #3294](https://github.com/X11Libre/xserver/pull/3294)
+* [CVE-2026-55999: X Server Glamor Font Atlas Heap Buffer Overflow #4891](https://github.com/X11Libre/xserver/issues/4891)
+* [CVE-2026-56000: X Server GLX ContextTags Use-After-Free in CommonMakeCurrent() #4892](https://github.com/X11Libre/xserver/issues/4892)
 
-### October 2026 Security Advisory
+### October 2026 Security Advisories
 
-* CVE-2026-88812, CVE-2026-93518, CVE-2026-93520 and CVE-2026-93524 - [XKB memory management and bounds-checking fixes #4027](https://github.com/X11Libre/xserver/pull/4027)
-* CVE-2026-93515, CVE-2026-93517 and CVE-2026-93522 - [Present, GLX and Glamor memory safety fixes #4028](https://github.com/X11Libre/xserver/pull/4028)
-* CVE-2026-93516, CVE-2026-93519 and CVE-2026-93523 - [Input device, pointer barrier and passive grab fixes #4035](https://github.com/X11Libre/xserver/pull/4035)
-* CVE-2026-93521 - [randr: fix heap overflow and size tracking in RRChangeProviderProperty #3094](https://github.com/X11Libre/xserver/pull/3094)
-* [Xi: clean up gesture sprite traces in WindowGone (CVE-2026-93536) #4198](https://github.com/X11Libre/xserver/pull/4198)
+* [CVE-2026-88812: X Server XKB SetGeometry TextDoodad Double Free #4893](https://github.com/X11Libre/xserver/issues/4893)
+* [CVE-2026-93515: X Server Present Extension Cross-Window Notify Use-After-Free #4894](https://github.com/X11Libre/xserver/issues/4894)
+* [CVE-2026-93516: X Server XInput Passive Grab Use-After-Free #4895](https://github.com/X11Libre/xserver/issues/4895)
+* [CVE-2026-93517: X Server GLX RenderLarge Heap Buffer Overflow #4896](https://github.com/X11Libre/xserver/issues/4896)
+* [CVE-2026-93518: X Server XKB ResizeKeyType Numeric Truncation #4897](https://github.com/X11Libre/xserver/issues/4897)
+* [CVE-2026-93519: X Server XFixes Pointer Barrier Event List Buffer Overflow #4898](https://github.com/X11Libre/xserver/issues/4898)
+* [CVE-2026-93520: X Server XKB ChangeKeycodeRange Heap Out-of-Bounds Write #4899](https://github.com/X11Libre/xserver/issues/4899)
+* [CVE-2026-93521: X Server RandR ChangeProviderProperty Heap Buffer Overflow #4900](https://github.com/X11Libre/xserver/issues/4900)
+* [CVE-2026-93522: X Server Glamor CopyArea CPU-FBO Heap Buffer Overflow #4901](https://github.com/X11Libre/xserver/issues/4901)
+* [CVE-2026-93523: X Server XInput2 PassiveUngrabDevice Modifier Out-of-Bounds Write #4902](https://github.com/X11Libre/xserver/issues/4902)
+* [CVE-2026-93524: X Server XKB SetMap Key Width/Action Count Desync Out-of-Bounds Read #4903](https://github.com/X11Libre/xserver/issues/4903)
 
 ### November and December 2026 Security Advisories
 
