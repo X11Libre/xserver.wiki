@@ -15,3 +15,4 @@ Welcome to the XLibre Server wiki! If you have an idea for a new page for the wi
 * [XLibre Test Drivers](https://github.com/X11Libre/xserver/wiki/XLibre-Test-Drivers)
 * [XLibre XServer 25.1 Changes](https://github.com/X11Libre/xserver/wiki/XLibre-XServer-25.1-Changes)
 * [XLibre XServer 25.2 Changes](https://github.com/X11Libre/xserver/wiki/XLibre-XServer-25.2-Changes)
+* [XLibre XServer 25.3 Changes](https://github.com/X11Libre/xserver/wiki/XLibre-XServer-25.3-Changes)
