@@ -65,6 +65,19 @@ We added a lightweight alternative to Xorg based on Kdrive that makes use of the
 
 Reference: [New X server: Xmodesetting #3695](https://github.com/X11Libre/xserver/pull/3695).
 
+### Infrastructure Improvements and Platform Support
+
+* **CI platform support:** Added build coverage for Gentoo, OpenBSD, Solaris/Illumos, RHEL and GNU/Hurd ([#3132](https://github.com/X11Libre/xserver/pull/3132), [#3140](https://github.com/X11Libre/xserver/pull/3140), [#3152](https://github.com/X11Libre/xserver/pull/3152), [#3172](https://github.com/X11Libre/xserver/pull/3172), [#3179](https://github.com/X11Libre/xserver/pull/3179)).
+* **Cross-architecture CI:** Added native build lanes for foreign architectures using QEMU user-mode emulation ([#3491](https://github.com/X11Libre/xserver/pull/3491)).
+* **Driver SDK:** Introduced a dedicated Xserver SDK image and moved driver builds into that environment ([#3167](https://github.com/X11Libre/xserver/pull/3167), [#3169](https://github.com/X11Libre/xserver/pull/3170)).
+* **Driver ABI:** Added ABI-checking tools to the installed SDK ([#4100](https://github.com/X11Libre/xserver/pull/4100)).
+* **Driver coverage:** Expanded CI builds and tests to include Xfake, Xmodesetting and Xsixel ([#4728](https://github.com/X11Libre/xserver/pull/4728), [#4729](https://github.com/X11Libre/xserver/pull/4729), [#4744](https://github.com/X11Libre/xserver/pull/4744)).
+* **Build infrastructure:** Introduced reusable, content-addressed dependency images and automated builder image refreshes ([#3180](https://github.com/X11Libre/xserver/pull/3180), [#4773](https://github.com/X11Libre/xserver/pull/4773)).
+* **Test infrastructure:** Added Valgrind Memcheck testing and improved test-process failure detection ([#3225](https://github.com/X11Libre/xserver/pull/3225), [#3777](https://github.com/X11Libre/xserver/pull/3777)).
+* **Build quality:** Enabled `-Werror` across Solaris, Gentoo and OpenBSD CI builds ([#3196](https://github.com/X11Libre/xserver/pull/3196)).
+
+See also the [complete list of CI PRs assigned to the 25.3.0 milestone](https://github.com/X11Libre/xserver/pulls?q=is%3Apr+is%3Amerged+milestone%3A25.3.0+label%3ACI).
+
 ### More Features
 
 * [xserver should correctly set DPI for screens (restore ~pre-2010 behaviour) #276](https://github.com/X11Libre/xserver/issues/276)
